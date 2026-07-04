@@ -8,6 +8,7 @@ import continentSnowUrl from '../../../assets/textures/continents/continent_snow
 import continentAboutUrl from '../../../assets/textures/continents/continent_about.png';
 import { BIOMES } from './biomeConfig';
 import { normalFromLatLon, normalToQuaternion, getPointOnSphere } from './sphereUtils';
+import SafeTextureLoader from './SafeTextureLoader';
 
 const TEXTURE_URLS = [
   continentForestUrl,
@@ -214,7 +215,7 @@ function ContinentPatch({ continent, active, onHover, onLeave, onSelect }) {
   const liftAmountRef = useRef(0);
   const facingRef = useRef(false);
   const { camera } = useThree();
-  const maps = useLoader(THREE.TextureLoader, TEXTURE_URLS);
+  const maps = useLoader(SafeTextureLoader, TEXTURE_URLS);
   const sourceTexture = maps[TEXTURE_BY_BIOME[continent.biome]];
   const texture = useMemo(() => sourceTexture.clone(), [sourceTexture]);
   const biome = BIOMES[continent.biome];

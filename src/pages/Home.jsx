@@ -139,20 +139,28 @@ function Home() {
   const [hoveredBiome, setHoveredBiome] = useState(null);
 
   useEffect(() => {
-    // Preload hero background image to prevent popping
+    let cancelled = false;
+    let finished = false;
+
+    const finishLoading = () => {
+      if (cancelled || finished) return;
+      finished = true;
+      setIsPageLoading(false);
+    };
+
+    // Preload the hero background if it is fast, but never block first render on it.
     const img = new Image();
+    img.onload = finishLoading;
+    img.onerror = finishLoading;
     img.src = heroMapBackground;
-    
-    const startTime = Date.now();
-    
-    img.onload = img.onerror = () => {
-      const elapsed = Date.now() - startTime;
-      const minDelay = 1400; // 1.4s minimum delay to allow WebGL planet compilation to finish in background
-      const remaining = Math.max(0, minDelay - elapsed);
-      
-      setTimeout(() => {
-        setIsPageLoading(false);
-      }, remaining);
+
+    const fallbackTimer = setTimeout(finishLoading, 900);
+
+    return () => {
+      cancelled = true;
+      clearTimeout(fallbackTimer);
+      img.onload = null;
+      img.onerror = null;
     };
   }, []);
 

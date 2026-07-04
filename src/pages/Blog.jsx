@@ -9,12 +9,12 @@ import rehypeKatex from 'rehype-katex';
 import rehypeRaw from 'rehype-raw';
 import ImageCarousel from '../components/ImageCarousel';
 import 'katex/dist/katex.min.css';
-import mermaid from 'mermaid';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { BLOG_NEW_ASSETS } from '../constants/blogAssets';
 import { parseFrontmatter } from '../utils/frontmatter';
 import { fetchNotesIndex, fetchGraphData } from '../utils/publishData';
 import remarkHtmlBreaks from '../utils/remarkHtmlBreaks';
+import { loadMermaid } from '../utils/mermaidLoader';
 import { encodeNotePath, toNoteHref } from '../utils/notePaths';
 import { normalizeMarkdownMath } from '../utils/markdownMath';
 
@@ -3148,24 +3148,6 @@ const Portal = ({ portal, onChangeScene }) => {
   );
 };
 
-// -------------------------------------------------------------------------
-// Mermaid 流程图渲染组件 (Mermaid)
-// -------------------------------------------------------------------------
-if (typeof window !== 'undefined') {
-  mermaid.initialize({
-    startOnLoad: false,
-    suppressErrors: true,
-    theme: 'base',
-    securityLevel: 'strict',
-    themeVariables: {
-      background: 'transparent',
-      primaryColor: '#faf6eb',
-      textColor: '#4a2d1b',
-      lineColor: '#4a2d1b',
-    }
-  });
-}
-
 // ── Obsidian Callouts 解析与组件 ────────────────────────────────
 
 const CALLOUT_MAP = {
@@ -3483,6 +3465,11 @@ const Mermaid = ({ value, theme = 'light' }) => {
     };
     const renderDiagram = async () => {
       try {
+        const mermaid = await loadMermaid({
+          primaryColor: '#faf6eb',
+          textColor: '#4a2d1b',
+          lineColor: '#4a2d1b',
+        });
         await mermaid.parse(value, { suppressErrors: true });
         const { svg: renderedSvg } = await mermaid.render(elementId.current, value);
         if (active) {
@@ -4389,16 +4376,42 @@ export default function Blog() {
 
   // 1. 获取 notes-index.json 数据
   useEffect(() => {
-    fetchNotesIndex()
+    if (isPageLoading) return undefined;
+    if (notesData.length > 0) {
+      setNotesLoading(false);
+      return undefined;
+    }
+
+    let cancelled = false;
+    let idleId = null;
+    let timeoutId = null;
+
+    const loadNotesIndex = () => {
+      fetchNotesIndex()
       .then(data => {
-        setNotesData(data.notes || []);
-        setNotesLoading(false);
+        if (!cancelled) {
+          setNotesData(data.notes || []);
+          setNotesLoading(false);
+        }
       })
       .catch(err => {
         console.warn('[Blog] Failed to load notes index:', err.message);
-        setNotesLoading(false);
+        if (!cancelled) setNotesLoading(false);
       });
-  }, []);
+    };
+
+    if ('requestIdleCallback' in window) {
+      idleId = window.requestIdleCallback(loadNotesIndex, { timeout: 2200 });
+    } else {
+      timeoutId = window.setTimeout(loadNotesIndex, 600);
+    }
+
+    return () => {
+      cancelled = true;
+      if (idleId !== null && 'cancelIdleCallback' in window) window.cancelIdleCallback(idleId);
+      if (timeoutId !== null) window.clearTimeout(timeoutId);
+    };
+  }, [isPageLoading, notesData.length]);
 
   // 2. 动态加载单个 Markdown 内容
   useEffect(() => {

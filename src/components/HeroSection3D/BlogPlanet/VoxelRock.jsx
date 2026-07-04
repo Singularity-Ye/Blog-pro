@@ -2,9 +2,10 @@ import { useEffect } from 'react';
 import { useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
 import desertRockUrl from '../../../assets/textures/biomes/desert_rock_albedo.png';
+import SafeTextureLoader from './SafeTextureLoader';
 
 function RockMaterial({ color }) {
-  const map = useLoader(THREE.TextureLoader, desertRockUrl);
+  const map = useLoader(SafeTextureLoader, desertRockUrl);
 
   useEffect(() => {
     map.wrapS = THREE.RepeatWrapping;

@@ -2,9 +2,10 @@ import { useEffect } from 'react';
 import { useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
 import leafCanopyUrl from '../../../assets/textures/biomes/leaf_canopy_albedo.png';
+import SafeTextureLoader from './SafeTextureLoader';
 
 function LeafMaterial({ active, color }) {
-  const map = useLoader(THREE.TextureLoader, leafCanopyUrl);
+  const map = useLoader(SafeTextureLoader, leafCanopyUrl);
 
   useEffect(() => {
     map.wrapS = THREE.RepeatWrapping;

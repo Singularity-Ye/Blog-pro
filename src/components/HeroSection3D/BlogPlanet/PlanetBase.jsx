@@ -6,6 +6,7 @@ import oceanFoamUrl from '../../../assets/textures/ocean/ocean_foam_mask.png';
 import oceanNoiseUrl from '../../../assets/textures/ocean/ocean_noise.png';
 import { CONTINENT_PATCHES } from './planetData';
 import { normalFromLatLon } from './sphereUtils';
+import SafeTextureLoader from './SafeTextureLoader';
 
 const MAX_LAND_CENTERS = 8;
 
@@ -152,7 +153,7 @@ function createLandUniforms() {
 
 function PlanetBase({ radius = 1.72, onHover, onLeave }) {
   const materialRef = useRef();
-  const [albedoMap, noiseMap, foamMap] = useLoader(THREE.TextureLoader, [
+  const [albedoMap, noiseMap, foamMap] = useLoader(SafeTextureLoader, [
     oceanAlbedoUrl,
     oceanNoiseUrl,
     oceanFoamUrl,

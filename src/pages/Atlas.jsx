@@ -1204,9 +1204,21 @@ function useAtlasData() {
   const [loading, setLoading] = useState(!cachedGraphData || !cachedIndexData || !isBgPreloaded);
 
   useEffect(() => {
+    let cancelled = false;
+    let finished = false;
+
+    const finishLoading = () => {
+      if (cancelled || finished) return;
+      finished = true;
+      setLoading(false);
+    };
+
     // 若已有缓存，则跳过本次加载，直接展示
     if (cachedGraphData && cachedIndexData && isBgPreloaded) {
-      return;
+      finishLoading();
+      return () => {
+        cancelled = true;
+      };
     }
 
     const fetchGraph = cachedGraphData
@@ -1252,9 +1264,13 @@ function useAtlasData() {
 
     fetchGraph.catch(() => {});
 
-    Promise.all([fetchIndex, preloadBg]).then(() => {
-      setLoading(false);
-    });
+    Promise.all([fetchIndex, preloadBg]).then(finishLoading);
+    const fallbackTimer = setTimeout(finishLoading, 900);
+
+    return () => {
+      cancelled = true;
+      clearTimeout(fallbackTimer);
+    };
   }, []);
 
   return { graphData, indexData, loading };

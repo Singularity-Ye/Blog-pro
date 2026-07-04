@@ -9,12 +9,12 @@ import rehypeRaw from 'rehype-raw';
 import ImageCarousel from '../components/ImageCarousel';
 import CircularGallery from '../components/CircularGallery';
 import 'katex/dist/katex.min.css';
-import mermaid from 'mermaid';
 import styled from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
 import { parseFrontmatter } from '../utils/frontmatter';
 import { fetchGraphData } from '../utils/publishData';
 import remarkHtmlBreaks from '../utils/remarkHtmlBreaks';
+import { loadMermaid } from '../utils/mermaidLoader';
 import { encodeNotePath, safeDecodeNotePath, toNoteHref } from '../utils/notePaths';
 import { normalizeMarkdownMath } from '../utils/markdownMath';
 import MouseLeafDrift from '../components/MouseEffects/MouseLeafDrift';
@@ -2100,22 +2100,6 @@ function getDisplayValue(value) {
   return Array.isArray(value) ? value.join(' / ') : value;
 }
 
-// ── Mermaid 流程图渲染组件 ─────────────────────────────────────
-if (typeof window !== 'undefined') {
-  mermaid.initialize({
-    startOnLoad: false,
-    suppressErrors: true,
-    theme: 'base',
-    securityLevel: 'strict',
-    themeVariables: {
-      background: 'transparent',
-      primaryColor: 'rgba(231, 199, 126, 0.08)',
-      textColor: '#ffedd5',
-      lineColor: '#e7c77e',
-    }
-  });
-}
-
 const adaptMermaidSvgColorsForDarkMode = (svgHtml, isDark) => {
   if (!svgHtml) return svgHtml;
 
@@ -2292,6 +2276,11 @@ const Mermaid = ({ value, theme = 'light' }) => {
     };
     const renderDiagram = async () => {
       try {
+        const mermaid = await loadMermaid({
+          primaryColor: 'rgba(231, 199, 126, 0.08)',
+          textColor: '#ffedd5',
+          lineColor: '#e7c77e',
+        });
         await mermaid.parse(value, { suppressErrors: true });
         const { svg: renderedSvg } = await mermaid.render(elementId.current, value);
         if (active) {

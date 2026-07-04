@@ -6,10 +6,11 @@ import forestGroundUrl from '../../../assets/textures/biomes/forest_ground_albed
 import snowUrl from '../../../assets/textures/biomes/snow_albedo.png';
 import { BIOMES } from './biomeConfig';
 import { getPointOnSphere, normalToQuaternion } from './sphereUtils';
+import SafeTextureLoader from './SafeTextureLoader';
 
 function SurfaceTile({ tile, active, onHover, onLeave, onSelect }) {
   const biome = BIOMES[tile.biome];
-  const [forestMap, desertMap, snowMap] = useLoader(THREE.TextureLoader, [
+  const [forestMap, desertMap, snowMap] = useLoader(SafeTextureLoader, [
     forestGroundUrl,
     desertSandUrl,
     snowUrl,
