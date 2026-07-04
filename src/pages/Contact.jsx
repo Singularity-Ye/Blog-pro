@@ -979,6 +979,9 @@ export default function Contact() {
     let cancelled = false;
     let finished = false;
     let idleId = null;
+    let releaseTimer = null;
+    const startedAt = Date.now();
+    const minVisibleMs = 1200;
 
     const loadImage = (src) => new Promise((resolve) => {
       const img = new Image();
@@ -987,10 +990,16 @@ export default function Contact() {
       img.onerror = resolve;
     });
 
-    const finishLoading = () => {
+    const releaseLoading = () => {
       if (cancelled || finished) return;
       finished = true;
       setIsPageLoading(false);
+    };
+
+    const finishLoading = () => {
+      if (cancelled || finished || releaseTimer) return;
+      const remaining = Math.max(0, minVisibleMs - (Date.now() - startedAt));
+      releaseTimer = setTimeout(releaseLoading, remaining);
     };
 
     const preloadRest = () => {
@@ -1010,7 +1019,7 @@ export default function Contact() {
       .then(finishLoading)
       .catch(finishLoading);
 
-    const fallbackTimer = setTimeout(finishLoading, 700);
+    const fallbackTimer = setTimeout(finishLoading, 2600);
 
     if ('requestIdleCallback' in window) {
       idleId = window.requestIdleCallback(preloadRest, { timeout: 2500 });
@@ -1021,6 +1030,7 @@ export default function Contact() {
     return () => {
       cancelled = true;
       clearTimeout(fallbackTimer);
+      if (releaseTimer) clearTimeout(releaseTimer);
       if (idleId !== null && 'cancelIdleCallback' in window) window.cancelIdleCallback(idleId);
     };
   }, []);

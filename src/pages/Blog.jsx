@@ -4086,11 +4086,20 @@ export default function Blog() {
   useEffect(() => {
     let cancelled = false;
     let finished = false;
+    let releaseTimer = null;
+    const startedAt = Date.now();
+    const minVisibleMs = 1200;
 
-    const finishLoading = () => {
+    const releaseLoading = () => {
       if (cancelled || finished) return;
       finished = true;
       setIsPageLoading(false);
+    };
+
+    const finishLoading = () => {
+      if (cancelled || finished || releaseTimer) return;
+      const remaining = Math.max(0, minVisibleMs - (Date.now() - startedAt));
+      releaseTimer = setTimeout(releaseLoading, remaining);
     };
 
     const preloadImages = async () => {
@@ -4113,11 +4122,12 @@ export default function Blog() {
     };
 
     preloadImages();
-    const fallbackTimer = setTimeout(finishLoading, 650);
+    const fallbackTimer = setTimeout(finishLoading, 2600);
 
     return () => {
       cancelled = true;
       clearTimeout(fallbackTimer);
+      if (releaseTimer) clearTimeout(releaseTimer);
     };
   }, []);
   

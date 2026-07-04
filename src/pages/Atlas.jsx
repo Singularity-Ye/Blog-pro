@@ -1206,11 +1206,20 @@ function useAtlasData() {
   useEffect(() => {
     let cancelled = false;
     let finished = false;
+    let releaseTimer = null;
+    const startedAt = Date.now();
+    const minVisibleMs = 1200;
 
-    const finishLoading = () => {
+    const releaseLoading = () => {
       if (cancelled || finished) return;
       finished = true;
       setLoading(false);
+    };
+
+    const finishLoading = () => {
+      if (cancelled || finished || releaseTimer) return;
+      const remaining = Math.max(0, minVisibleMs - (Date.now() - startedAt));
+      releaseTimer = setTimeout(releaseLoading, remaining);
     };
 
     // 若已有缓存，则跳过本次加载，直接展示
@@ -1265,11 +1274,12 @@ function useAtlasData() {
     fetchGraph.catch(() => {});
 
     Promise.all([fetchIndex, preloadBg]).then(finishLoading);
-    const fallbackTimer = setTimeout(finishLoading, 900);
+    const fallbackTimer = setTimeout(finishLoading, 2600);
 
     return () => {
       cancelled = true;
       clearTimeout(fallbackTimer);
+      if (releaseTimer) clearTimeout(releaseTimer);
     };
   }, []);
 
