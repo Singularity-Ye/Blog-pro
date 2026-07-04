@@ -4097,6 +4097,15 @@ export default function Blog() {
 
   // Preload background images to prevent flash-on-load
   useEffect(() => {
+    let cancelled = false;
+    let finished = false;
+
+    const finishLoading = () => {
+      if (cancelled || finished) return;
+      finished = true;
+      setIsPageLoading(false);
+    };
+
     const preloadImages = async () => {
       const primaryImages = [
         BLOG_NEW_ASSETS.bgMain, // overview background
@@ -4113,13 +4122,16 @@ export default function Blog() {
       });
 
       await Promise.all(promises);
-      // Brief delay for smooth fade-out
-      setTimeout(() => {
-        setIsPageLoading(false);
-      }, 700);
+      finishLoading();
     };
 
     preloadImages();
+    const fallbackTimer = setTimeout(finishLoading, 650);
+
+    return () => {
+      cancelled = true;
+      clearTimeout(fallbackTimer);
+    };
   }, []);
   
   // 摘叶子与传送节点交互状态
@@ -4136,8 +4148,21 @@ export default function Blog() {
   // Pre-calculate compact opacity grids for transparent cutout assets.
   useEffect(() => {
     let cancelled = false;
+    const requiredHitKeys = new Set(
+      currentScene.items
+        .map((item) => item.hitKey)
+        .filter(Boolean)
+    );
+
+    if (requiredHitKeys.size === 0) {
+      return () => {
+        cancelled = true;
+      };
+    }
 
     Object.entries(CUTOUT_HIT_ASSETS).forEach(([key, src]) => {
+      if (!requiredHitKeys.has(key)) return;
+
       const img = new Image();
       img.src = src;
       img.onload = () => {
@@ -4169,7 +4194,7 @@ export default function Blog() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [currentScene.items]);
 
   const handleCutoutLayerMouseMove = (items, e) => {
     const sceneLayer = e.currentTarget.parentElement;
@@ -4226,12 +4251,34 @@ export default function Blog() {
   const [selectedArticleSlug, setSelectedArticleSlug] = useState(null);
   const [graphData, setGraphData] = useState(null);
 
-  // 获取图谱索引数据，用于解析 Obsidian 双链
+  // 图谱索引较大，只在打开文章阅读器后再加载，用于解析 Obsidian 双链。
   useEffect(() => {
+    if (!selectedArticleSlug || graphData) return undefined;
+
+    let cancelled = false;
+    let idleId = null;
+    let timeoutId = null;
+
+    const loadGraph = () => {
     fetchGraphData()
-      .then(data => setGraphData(data))
+        .then(data => {
+          if (!cancelled) setGraphData(data);
+        })
       .catch(err => console.warn('[Blog] Failed to load graph data:', err));
-  }, []);
+    };
+
+    if ('requestIdleCallback' in window) {
+      idleId = window.requestIdleCallback(loadGraph, { timeout: 2500 });
+    } else {
+      timeoutId = window.setTimeout(loadGraph, 900);
+    }
+
+    return () => {
+      cancelled = true;
+      if (idleId !== null && 'cancelIdleCallback' in window) window.cancelIdleCallback(idleId);
+      if (timeoutId !== null) window.clearTimeout(timeoutId);
+    };
+  }, [selectedArticleSlug, graphData]);
   
   // Article detail state
   const [articleTitle, setArticleTitle] = useState('');

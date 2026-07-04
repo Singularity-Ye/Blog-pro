@@ -936,9 +936,16 @@ export default function Contact() {
   const [activeStatus, setActiveStatus] = useState(CULTIVATION_STATES[CABIN_STATS.defaultStatusKey]);
 
   useEffect(() => {
+    let idleId = null;
+    let timeoutId = null;
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+
     const fetchStatus = async () => {
       try {
-        const res = await fetch('https://mail.oblogsidian.fun/status');
+        timeoutId = setTimeout(() => controller?.abort(), 1200);
+        const res = await fetch('https://mail.oblogsidian.fun/status', {
+          signal: controller?.signal,
+        });
         if (res.ok) {
           const data = await res.json();
           if (data.status) {
@@ -949,46 +956,73 @@ export default function Contact() {
         }
       } catch (err) {
         console.warn('无法获取实时修仙状态，已降级使用本地默认状态:', err);
+      } finally {
+        if (timeoutId) clearTimeout(timeoutId);
       }
     };
-    fetchStatus();
+
+    if ('requestIdleCallback' in window) {
+      idleId = window.requestIdleCallback(fetchStatus, { timeout: 2500 });
+    } else {
+      timeoutId = setTimeout(fetchStatus, 1200);
+    }
+
+    return () => {
+      controller?.abort();
+      if (idleId !== null && 'cancelIdleCallback' in window) window.cancelIdleCallback(idleId);
+      if (timeoutId) clearTimeout(timeoutId);
+    };
   }, []);
 
   // Preload contact backgrounds and assets to smooth out rendering transitions
   useEffect(() => {
-    const preloadAssets = async () => {
-      const assets = [
-        section01Img,
+    let cancelled = false;
+    let finished = false;
+    let idleId = null;
+
+    const loadImage = (src) => new Promise((resolve) => {
+      const img = new Image();
+      img.src = src;
+      img.onload = resolve;
+      img.onerror = resolve;
+    });
+
+    const finishLoading = () => {
+      if (cancelled || finished) return;
+      finished = true;
+      setIsPageLoading(false);
+    };
+
+    const preloadRest = () => {
+      [
         section02Img,
         section03Img,
         stoneLanternImg,
         glowingLotusImg,
         lilyPadImg,
-        cardWateryImage,
         cardBackImage,
-      ];
-
-      const promises = assets.map((src) => {
-        return new Promise((resolve) => {
-          const img = new Image();
-          img.src = src;
-          img.onload = resolve;
-          img.onerror = resolve;
-        });
+      ].forEach((src) => {
+        loadImage(src).catch(() => {});
       });
-
-      const startTime = Date.now();
-      await Promise.all(promises);
-      const elapsed = Date.now() - startTime;
-      const minDelay = 1500; // 1.5s delay to buffer lanyard canvas rendering
-      const remaining = Math.max(0, minDelay - elapsed);
-
-      setTimeout(() => {
-        setIsPageLoading(false);
-      }, remaining);
     };
 
-    preloadAssets();
+    Promise.all([loadImage(section01Img), loadImage(cardWateryImage)])
+      .then(finishLoading)
+      .catch(finishLoading);
+
+    const fallbackTimer = setTimeout(finishLoading, 700);
+
+    if ('requestIdleCallback' in window) {
+      idleId = window.requestIdleCallback(preloadRest, { timeout: 2500 });
+    } else {
+      setTimeout(preloadRest, 1000);
+    }
+
+    return () => {
+      cancelled = true;
+      clearTimeout(fallbackTimer);
+      if (idleId !== null && 'cancelIdleCallback' in window) window.cancelIdleCallback(idleId);
+    };
   }, []);
  
   const canvasRef = useRef(null);

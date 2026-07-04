@@ -17,7 +17,7 @@ import { fetchGraphData } from '../utils/publishData';
 import remarkHtmlBreaks from '../utils/remarkHtmlBreaks';
 import { encodeNotePath, safeDecodeNotePath, toNoteHref } from '../utils/notePaths';
 import { normalizeMarkdownMath } from '../utils/markdownMath';
-import { MouseLeafDrift } from '../components/MouseEffects';
+import MouseLeafDrift from '../components/MouseEffects/MouseLeafDrift';
 import { scrollPositions } from '../utils/scrollCache';
 import noteReadingBgLight from '../assets/images/atlas/note-reading-light.png';
 import noteReadingBgDark from '../assets/images/atlas/note-reading-dark.png';
@@ -2915,9 +2915,9 @@ export default function Note() {
 
   const decodedSlug = useMemo(() => safeDecodeNotePath(slug || ''), [slug]);
 
-  // 加载图谱数据
+  // 图谱数据较大，笔记正文先到达；关系、双链增强在浏览器空闲后补上。
   useEffect(() => {
-    if (graphData) return undefined;
+    if (graphData || loading) return undefined;
 
     let cancelled = false;
     let idleId = null;
@@ -2931,15 +2931,10 @@ export default function Note() {
         .catch((err) => { console.warn('[Note] Failed to load graph data:', err.message); });
     };
 
-    if (isMobile) {
-      if (loading) return undefined;
-      if ('requestIdleCallback' in window) {
-        idleId = window.requestIdleCallback(loadGraph, { timeout: 2500 });
-      } else {
-        timeoutId = window.setTimeout(loadGraph, 1500);
-      }
+    if ('requestIdleCallback' in window) {
+      idleId = window.requestIdleCallback(loadGraph, { timeout: isMobile ? 3500 : 2200 });
     } else {
-      loadGraph();
+      timeoutId = window.setTimeout(loadGraph, isMobile ? 1800 : 900);
     }
 
     return () => {

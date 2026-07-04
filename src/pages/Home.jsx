@@ -1,10 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import React, { Suspense, lazy, useState, useEffect } from 'react';
 import styled from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
-import HeroSection3D from '../components/HeroSection3D';
 import heroMapBackground from '../assets/images/home/hero-map-background.png';
-import { MouseBubbleBurst } from '../components/MouseEffects';
-import { BIOMES } from '../components/HeroSection3D/BlogPlanet/biomeConfig';
+import MouseBubbleBurst from '../components/MouseEffects/MouseBubbleBurst';
+
+const HeroSection3D = lazy(() => import('../components/HeroSection3D'));
+
+const BIOME_COLORS = {
+  ocean: '#1598d3',
+  forest: '#10b981',
+  desert: '#d97706',
+  snow: '#0284c7',
+  city: '#0d9488',
+  about: '#7c3aed',
+};
 
 const HomeWrapper = styled.main`
   position: relative;
@@ -106,6 +115,25 @@ const LoadingScreen = styled(motion.div)`
   }
 `;
 
+const HeroStaticFallback = styled.section`
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.36) 0%, rgba(238, 251, 255, 0.2) 42%, rgba(231, 249, 255, 0.06) 100%),
+    linear-gradient(180deg, rgba(245, 253, 255, 0.12), rgba(204, 242, 248, 0.02)),
+    url(${heroMapBackground});
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  @media (max-width: 768px) {
+    min-height: 100vh;
+  }
+`;
+
 function Home() {
   const [isPageLoading, setIsPageLoading] = useState(true);
   const [hoveredBiome, setHoveredBiome] = useState(null);
@@ -130,8 +158,8 @@ function Home() {
 
   // Map the active/hovered biome to its exact color
   const getBubbleColors = () => {
-    if (hoveredBiome && BIOMES[hoveredBiome]) {
-      const hex = BIOMES[hoveredBiome].color;
+    if (hoveredBiome && BIOME_COLORS[hoveredBiome]) {
+      const hex = BIOME_COLORS[hoveredBiome];
       // Convert hex (e.g. #10b981) to RGB
       const r = parseInt(hex.slice(1, 3), 16);
       const g = parseInt(hex.slice(3, 5), 16);
@@ -164,7 +192,9 @@ function Home() {
           </LoadingScreen>
         )}
       </AnimatePresence>
-      <HeroSection3D onActiveBiomeChange={setHoveredBiome} />
+      <Suspense fallback={<HeroStaticFallback aria-hidden="true" />}>
+        <HeroSection3D onActiveBiomeChange={setHoveredBiome} />
+      </Suspense>
       <MouseBubbleBurst 
         zIndex={1}
         spawnDistance={8}

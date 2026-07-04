@@ -10,7 +10,7 @@ import {
 } from '../utils/graphFilters';
 import atlasArchiveBgLight from '../assets/images/atlas/Celestial-Sands-Field-Light.png';
 import atlasArchiveBgDark from '../assets/images/atlas/Celestial-Sands-Field-Dark.png';
-import { MouseWakeRipple } from '../components/MouseEffects';
+import MouseWakeRipple from '../components/MouseEffects/MouseWakeRipple';
 import { toNoteHref } from '../utils/notePaths';
 
 const METADATA_COLLECTIONS = [
@@ -1250,10 +1250,10 @@ function useAtlasData() {
           isBgPreloaded = true;
         });
 
-    Promise.all([fetchGraph, fetchIndex, preloadBg]).then(() => {
-      setTimeout(() => {
-        setLoading(false);
-      }, 800);
+    fetchGraph.catch(() => {});
+
+    Promise.all([fetchIndex, preloadBg]).then(() => {
+      setLoading(false);
     });
   }, []);
 

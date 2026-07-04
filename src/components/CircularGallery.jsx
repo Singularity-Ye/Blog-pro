@@ -360,11 +360,9 @@ class App {
     });
   }
   createMedias(items, bend = 1, textColor, borderRadius, font) {
+    const fallbackImage = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"%3E%3Crect width="800" height="600" fill="%230f172a"/%3E%3Cpath d="M160 390 310 245l92 98 70-68 168 165H160z" fill="%23334155"/%3E%3Ccircle cx="560" cy="170" r="58" fill="%23facc15"/%3E%3C/svg%3E';
     const defaultItems = [
-      { image: `https://picsum.photos/seed/1/800/600?grayscale`, text: 'Bridge' },
-      { image: `https://picsum.photos/seed/2/800/600?grayscale`, text: 'Desk Setup' },
-      { image: `https://picsum.photos/seed/3/800/600?grayscale`, text: 'Waterfall' },
-      { image: `https://picsum.photos/seed/4/800/600?grayscale`, text: 'Strawberries' }
+      { image: fallbackImage, text: 'Gallery' },
     ];
     const galleryItems = items && items.length ? items : defaultItems;
     this.mediasImages = galleryItems.concat(galleryItems);
