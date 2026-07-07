@@ -46,6 +46,18 @@ created: 2026-06-11
 
 ![原题图片](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E5%8E%9F%E9%A2%98.png)
 
+### Table 4.4 — LL(1) Parsing Table for the grammar of Figure 4.4 / LL(1) 预测分析表
+
+|    非终结符    | `(`                   | `number`              | `)`         | `+`                      | `-`                      | `*`                          | `$`         |
+| :--------: | :-------------------- | :-------------------- | :---------- | :----------------------- | :----------------------- | :--------------------------- | :---------- |
+|  **exp**   | `exp → term exp'`     | `exp → term exp'`     |             |                          |                          |                              |             |
+|  **exp'**  |                       |                       | `exp' → ε`  | `exp' → addop term exp'` | `exp' → addop term exp'` |                              | `exp' → ε`  |
+| **addop**  |                       |                       |             | `addop → +`              | `addop → -`              |                              |             |
+|  **term**  | `term → factor term'` | `term → factor term'` |             |                          |                          |                              |             |
+| **term'**  |                       |                       | `term' → ε` | `term' → ε`              | `term' → ε`              | `term' → mulop factor term'` | `term' → ε` |
+| **mulop**  |                       |                       |             |                          |                          | `mulop → *`                  |             |
+| **factor** | `factor → ( exp )`    | `factor → number`     |             |                          |                          |                              |             |
+
 Show the actions of an LL(1) parser that uses Table 4.4 to recognize the following arithmetic expressions:
 a. `3 + 4 * 5 - 6`
 b. `3 * (4 - 5 + 6)`
@@ -66,8 +78,8 @@ c. `3 - (4 + 5 * 6)`
 
 ### 2. 教材官方标准答案 (以 b 为例)
 
-| 标准答案 (以 b 为例) |
-| :---: |
+|                               标准答案 (以 b 为例)                                |
+| :------------------------------------------------------------------------: |
 | <img src="/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.png" alt="标准答案" width="450"> |
 
 ---
@@ -96,31 +108,31 @@ c. `3 - (4 + 5 * 6)`
 ### a. 输入串 `3 + 4 * 5 - 6$` 的分析步骤
 输入串 Token 化为：`number + number * number - number $`
 
-| 步骤 | Parsing Stack | Input | Action |
-|:---:| :--- | :--- | :--- |
-| 1 | `$ exp` | `3 + 4 * 5 - 6 $` | `exp → term exp'` |
-| 2 | `$ exp' term` | `3 + 4 * 5 - 6 $` | `term → factor term'` |
-| 3 | `$ exp' term' factor` | `3 + 4 * 5 - 6 $` | `factor → number` |
-| 4 | `$ exp' term' number` | `3 + 4 * 5 - 6 $` | `match` (匹配数字 `3`) |
-| 5 | `$ exp' term'` | `+ 4 * 5 - 6 $` | `term' → ε` |
-| 6 | `$ exp'` | `+ 4 * 5 - 6 $` | `exp' → addop term exp'` |
-| 7 | `$ exp' term addop` | `+ 4 * 5 - 6 $` | `match` (匹配加号 `+`) |
-| 8 | `$ exp' term` | `4 * 5 - 6 $` | `term → factor term'` |
-| 9 | `$ exp' term' factor` | `4 * 5 - 6 $` | `factor → number` |
-| 10 | `$ exp' term' number` | `4 * 5 - 6 $` | `match` (匹配数字 `4`) |
-| 11 | `$ exp' term'` | `* 5 - 6 $` | `term' → mulop factor term'` |
-| 12 | `$ exp' term' factor mulop` | `* 5 - 6 $` | `match` (匹配乘号 `*`) |
-| 13 | `$ exp' term' factor` | `5 - 6 $` | `factor → number` |
-| 14 | `$ exp' term' number` | `5 - 6 $` | `match` (匹配数字 `5`) |
-| 15 | `$ exp' term'` | `- 6 $` | `term' → ε` |
-| 16 | `$ exp'` | `- 6 $` | `exp' → addop term exp'` |
-| 17 | `$ exp' term addop` | `- 6 $` | `match` (匹配减号 `-`) |
-| 18 | `$ exp' term` | `6 $` | `term → factor term'` |
-| 19 | `$ exp' term' factor` | `6 $` | `factor → number` |
-| 20 | `$ exp' term' number` | `6 $` | `match` (匹配数字 `6`) |
-| 21 | `$ exp' term'` | `$` | `term' → ε` |
-| 22 | `$ exp'` | `$` | `exp' → ε` |
-| 23 | `$` | `$` | `accept` |
+| 步骤  | Parsing Stack               | Input             | Action                       |
+| :-: | :-------------------------- | :---------------- | :--------------------------- |
+|  1  | `$ exp`                     | `3 + 4 * 5 - 6 $` | `exp → term exp'`            |
+|  2  | `$ exp' term`               | `3 + 4 * 5 - 6 $` | `term → factor term'`        |
+|  3  | `$ exp' term' factor`       | `3 + 4 * 5 - 6 $` | `factor → number`            |
+|  4  | `$ exp' term' number`       | `3 + 4 * 5 - 6 $` | `match` (匹配数字 `3`)           |
+|  5  | `$ exp' term'`              | `+ 4 * 5 - 6 $`   | `term' → ε`                  |
+|  6  | `$ exp'`                    | `+ 4 * 5 - 6 $`   | `exp' → addop term exp'`     |
+|  7  | `$ exp' term addop`         | `+ 4 * 5 - 6 $`   | `match` (匹配加号 `+`)           |
+|  8  | `$ exp' term`               | `4 * 5 - 6 $`     | `term → factor term'`        |
+|  9  | `$ exp' term' factor`       | `4 * 5 - 6 $`     | `factor → number`            |
+| 10  | `$ exp' term' number`       | `4 * 5 - 6 $`     | `match` (匹配数字 `4`)           |
+| 11  | `$ exp' term'`              | `* 5 - 6 $`       | `term' → mulop factor term'` |
+| 12  | `$ exp' term' factor mulop` | `* 5 - 6 $`       | `match` (匹配乘号 `*`)           |
+| 13  | `$ exp' term' factor`       | `5 - 6 $`         | `factor → number`            |
+| 14  | `$ exp' term' number`       | `5 - 6 $`         | `match` (匹配数字 `5`)           |
+| 15  | `$ exp' term'`              | `- 6 $`           | `term' → ε`                  |
+| 16  | `$ exp'`                    | `- 6 $`           | `exp' → addop term exp'`     |
+| 17  | `$ exp' term addop`         | `- 6 $`           | `match` (匹配减号 `-`)           |
+| 18  | `$ exp' term`               | `6 $`             | `term → factor term'`        |
+| 19  | `$ exp' term' factor`       | `6 $`             | `factor → number`            |
+| 20  | `$ exp' term' number`       | `6 $`             | `match` (匹配数字 `6`)           |
+| 21  | `$ exp' term'`              | `$`               | `term' → ε`                  |
+| 22  | `$ exp'`                    | `$`               | `exp' → ε`                   |
+| 23  | `$`                         | `$`               | `accept`                     |
 
 ---
 

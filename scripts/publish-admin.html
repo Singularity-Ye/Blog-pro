@@ -366,7 +366,13 @@
         <h1>发布控制台</h1>
       </div>
       <div class="side-label">分类列表</div>
-      <div id="colls"></div>
+      <div id="colls" style="margin-bottom: 12px;"></div>
+      <div class="side-label">云端收集箱</div>
+      <div style="padding: 0 8px; margin-bottom: 16px;">
+        <label class="toggle-label" style="font-size: .8rem; font-weight: 600;" title="关闭后，重爬网页无需再使用强制重爬书签，直接用普通书签即可覆盖最近1小时内的记录">
+          <input id="dedupLockToggle" type="checkbox" /> 禁用 1h 去重锁
+        </label>
+      </div>
       <div class="side-actions">
         <button class="btn btn-ghost" id="addCollBtn">+ 新增分类</button>
         <button class="btn btn-primary" id="syncBtn">
@@ -1074,6 +1080,25 @@
       $('selectAllBtn').onclick = function() { batchToggle('include'); };
       $('selectNoneBtn').onclick = function() { batchToggle('exclude'); };
 
+      $('dedupLockToggle').onchange = function() {
+        var disabled = $('dedupLockToggle').checked;
+        api('/api/dedup-lock', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ disabled: disabled })
+        }).then(function(data) {
+          if (data.ok) {
+            showToast(data.disabled ? '已禁用 1h 去重锁，可以直接用普通书签覆盖记录' : '已开启 1h 去重锁，去重缓存已激活', 'info');
+          } else {
+            showToast('修改去重锁状态失败: ' + data.error, 'error');
+            $('dedupLockToggle').checked = !disabled;
+          }
+        }).catch(function(err) {
+          showToast('修改去重锁异常: ' + err.message, 'error');
+          $('dedupLockToggle').checked = !disabled;
+        });
+      };
+
       document.querySelectorAll('.panel-tab').forEach(function(tab) {
         tab.onclick = function() { switchTab(tab.dataset.tab); };
       });
@@ -1100,9 +1125,18 @@
       }).catch(function(err) { console.error('Failed to load vault dirs', err); });
     }
 
+    function loadDedupLockState() {
+      api('/api/dedup-lock').then(function(data) {
+        if (data.ok) {
+          $('dedupLockToggle').checked = !!data.disabled;
+        }
+      }).catch(function(err) { console.error('Failed to load dedup lock state', err); });
+    }
+
     function init() {
       bindGlobalEvents();
       loadVaultDirs();
+      loadDedupLockState();
       loadManifest().then(function() {
         /* Auto-expand root-level folders */
         return render();

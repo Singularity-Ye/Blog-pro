@@ -12,6 +12,24 @@ const PORT = Number(process.env.PUBLISH_ADMIN_PORT || 4177);
 const AUTH_TOKEN = process.env.PUBLISH_ADMIN_TOKEN || null;
 const HOST = process.env.PUBLISH_ADMIN_HOST || '127.0.0.1';
 
+// Parse hamaxiang-system/.env to communicate with the Cloudflare Worker
+const systemEnvPath = path.resolve(__dirname, '../../../hamaxiang-system/.env');
+let workerUrl = '';
+let workerToken = '';
+if (fs.existsSync(systemEnvPath)) {
+  const content = fs.readFileSync(systemEnvPath, 'utf-8');
+  const lines = content.split('\n');
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('AUTOCLI_WORKER_URL=')) {
+      workerUrl = trimmed.slice('AUTOCLI_WORKER_URL='.length).trim();
+    }
+    if (trimmed.startsWith('AUTOCLI_WORKER_TOKEN=')) {
+      workerToken = trimmed.slice('AUTOCLI_WORKER_TOKEN='.length).trim();
+    }
+  }
+}
+
 /* ── Utilities ─────────────────────────────────────────────── */
 
 function readJson(file) {
@@ -371,6 +389,54 @@ const server = http.createServer(async (req, res) => {
     }
 
     /* ── New API endpoints ── */
+
+    if (req.method === 'GET' && url.pathname === '/api/dedup-lock') {
+      if (!workerUrl || !workerToken) {
+        send(res, 200, { ok: false, error: '未找到 hamaxiang-system/.env 配置文件' });
+        return;
+      }
+      try {
+        const toggleUrl = workerUrl.replace(/\/inbox$/, '/toggle-dedup');
+        const cfRes = await fetch(toggleUrl, {
+          headers: { 'Authorization': workerToken }
+        });
+        if (cfRes.ok) {
+          const data = await cfRes.json();
+          send(res, 200, { ok: true, disabled: data.disabled });
+        } else {
+          send(res, 200, { ok: false, error: `Worker HTTP ${cfRes.status}` });
+        }
+      } catch (err) {
+        send(res, 200, { ok: false, error: err.message });
+      }
+      return;
+    }
+
+    if (req.method === 'POST' && url.pathname === '/api/dedup-lock') {
+      const body = JSON.parse(await readBody(req));
+      const disabled = body.disabled;
+      if (!workerUrl || !workerToken) {
+        send(res, 200, { ok: false, error: '未找到配置文件' });
+        return;
+      }
+      try {
+        const toggleUrl = workerUrl.replace(/\/inbox$/, '/toggle-dedup');
+        const cfRes = await fetch(toggleUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Authorization': workerToken },
+          body: JSON.stringify({ disabled })
+        });
+        if (cfRes.ok) {
+          const data = await cfRes.json();
+          send(res, 200, { ok: true, disabled: data.disabled });
+        } else {
+          send(res, 200, { ok: false, error: `Worker HTTP ${cfRes.status}` });
+        }
+      } catch (err) {
+        send(res, 200, { ok: false, error: err.message });
+      }
+      return;
+    }
 
     if (req.method === 'POST' && url.pathname === '/api/toggle') {
       const body = JSON.parse(await readBody(req));

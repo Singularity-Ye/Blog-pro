@@ -25,7 +25,7 @@ related_recipes:
 status: complete
 created: 2026-06-12
 ---
-
+	
 # Ex2.14 子集构造法：NFA 转 DFA
 
 ## Original Question

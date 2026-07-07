@@ -293,12 +293,12 @@ lab2-scientific-calculator/
 
 | Section               | Content                                                                                                 |                                                                                                  |
 | --------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| **Introduction**      | Problem statement; why YACC/Bison was chosen; relation to [[LR家族的华山论剑（LR0、SLR、LR1与LALR的终极对比）\|LALR theory]] |                                                                                                  |
+| **Introduction**      | Problem statement; why YACC/Bison was chosen; relation to [[LR家族的华山论剑（LR0、SLR、LR1与LALR的终极对比）|LALR theory]] |                                                                                                  |
 | **Grammar Design**    | Full BNF grammar; key production rules explained; precedence declarations rationale                     |                                                                                                  |
 | **Conflict Analysis** | State numbers, lookahead tokens, competing rules, root causes, resolution strategies (see [[#四、冲突分析（重点） | Section 4]])                                                                                     |
 | **AST Design**        | Node structure, `%union`/`%type` declarations, memory management, `printTree()` algorithm               |                                                                                                  |
 | **Testing**           | Test cases and actual vs. expected results                                                              |                                                                                                  |
-| **Conclusion**        | Parser correctness; grammar hypothesis validation; [[Bison工程落地（从设计图纸到能跑的生产线）\|LALR parsing]] observations; error sources (conflicts, integration bugs, semantic action errors) |                                                                                                  |
+| **Conclusion**        | Parser correctness; grammar hypothesis validation; [[Bison工程落地（从设计图纸到能跑的生产线）|LALR parsing]] observations; error sources (conflicts, integration bugs, semantic action errors) |                                                                                                  |
 
 ### Conflict Analysis Report
 

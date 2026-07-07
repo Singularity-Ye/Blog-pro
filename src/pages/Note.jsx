@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useMemo, useRef, useCallback } from 'react';
+import React, { useEffect, useLayoutEffect, useState, useMemo, useRef, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import { useParams, Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
@@ -18,7 +18,7 @@ import { loadMermaid } from '../utils/mermaidLoader';
 import { encodeNotePath, safeDecodeNotePath, toNoteHref } from '../utils/notePaths';
 import { normalizeMarkdownMath } from '../utils/markdownMath';
 import MouseLeafDrift from '../components/MouseEffects/MouseLeafDrift';
-import { scrollPositions } from '../utils/scrollCache';
+import { jumpToScrollPosition, scrollPositions } from '../utils/scrollCache';
 import noteReadingBgLight from '../assets/images/atlas/note-reading-light.png';
 import noteReadingBgDark from '../assets/images/atlas/note-reading-dark.png';
 const normalizeComparePath = (p) => {
@@ -808,21 +808,21 @@ const ParallaxBg = styled.div`
 
 const MobileFloatingDock = styled(motion.div)`
   position: fixed;
-  bottom: 1.5rem;
-  left: 50%;
-  transform: translateX(-50%) !important;
+  bottom: calc(0.85rem + env(safe-area-inset-bottom, 0px));
+  left: 0.75rem;
+  right: 5.15rem;
   z-index: 9999;
-  height: 46px;
-  padding: 0 1.2rem;
-  border-radius: 23px;
-  border: 1.5px solid var(--glass-border);
-  background: var(--glass-bg);
-  backdrop-filter: blur(16px) saturate(1.1);
-  -webkit-backdrop-filter: blur(16px) saturate(1.1);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.24), var(--glass-inset);
-  display: flex;
+  height: 52px;
+  max-width: 430px;
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border-highlight);
+  background: color-mix(in srgb, var(--bg-primary) 94%, transparent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2), var(--glass-inset);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 0.8rem;
+  gap: 4px;
   pointer-events: auto;
 
   @media (min-width: 901px) {
@@ -830,37 +830,82 @@ const MobileFloatingDock = styled(motion.div)`
   }
 
   .dock-btn {
+    min-width: 44px;
+    height: 42px;
     background: transparent;
     border: none;
+    border-radius: 6px;
     color: var(--text-primary);
     cursor: pointer;
-    padding: 6px;
+    padding: 0 9px;
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 5px;
     outline: none;
-    transition: transform 0.2s ease, opacity 0.2s ease;
+    font-size: 0.74rem;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: transform 0.18s ease, background 0.18s ease;
 
     &:active {
-      transform: scale(0.85);
-      opacity: 0.7;
+      transform: scale(0.96);
+      background: var(--button-hover-bg);
     }
   }
 
-  .dock-divider {
-    width: 1.5px;
-    height: 16px;
+  .dock-context {
+    min-width: 0;
+    height: 38px;
+    padding: 0 8px;
+    border-left: 1px solid var(--glass-border);
+    border-right: 1px solid var(--glass-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .dock-section-title {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--text-primary);
+    font-size: 0.72rem;
+    font-weight: 750;
+    line-height: 1.2;
+  }
+
+  .dock-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+  }
+
+  .dock-progress-track {
+    flex: 1;
+    height: 2px;
+    overflow: hidden;
     background: var(--glass-border);
-    opacity: 0.6;
+  }
+
+  .dock-progress-fill {
+    width: 100%;
+    height: 100%;
+    background: var(--text-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    will-change: transform;
   }
 
   .dock-progress {
-    font-size: 0.75rem;
+    font-size: 0.62rem;
     color: var(--text-accent);
     font-weight: 800;
     font-family: monospace;
-    min-width: 32px;
-    text-align: center;
+    min-width: 27px;
+    text-align: right;
     user-select: none;
   }
 `;
@@ -889,6 +934,16 @@ const TocDrawer = styled(motion.div)`
   box-shadow: 0 -12px 40px rgba(0,0,0,0.3);
   box-sizing: border-box;
 
+  &::before {
+    content: '';
+    width: 34px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--glass-border-highlight);
+    opacity: 0.7;
+    margin: -0.65rem auto 0.9rem;
+  }
+
   .drawer-header {
     display: flex;
     align-items: center;
@@ -904,6 +959,14 @@ const TocDrawer = styled(motion.div)`
     font-weight: 850;
     margin: 0;
     letter-spacing: 0.04em;
+  }
+
+  .drawer-count {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--text-muted);
+    font-size: 0.68rem;
+    font-weight: 600;
   }
 
   .drawer-close {
@@ -928,9 +991,21 @@ const TocDrawer = styled(motion.div)`
 `;
 
 const DrawerTocItem = styled.div`
-  padding: 0.7rem 0;
-  border-bottom: 1px solid rgba(231, 199, 126, 0.05);
-  padding-left: ${props => Math.min((props.$level - 1) * 1.2, 3.6)}rem;
+  position: relative;
+  padding: 0.72rem 0.55rem 0.72rem ${props => 2.35 + Math.min((props.$level - 1) * 0.85, 2.55)}rem;
+  border-left: 2px solid ${props => props.$active ? 'var(--text-accent)' : 'transparent'};
+  border-bottom: 1px solid rgba(231, 199, 126, 0.07);
+  background: ${props => props.$active ? 'var(--button-hover-bg)' : 'transparent'};
+
+  .toc-index {
+    position: absolute;
+    left: ${props => 0.65 + Math.min((props.$level - 1) * 0.85, 2.55)}rem;
+    top: 0.78rem;
+    width: 1.15rem;
+    color: ${props => props.$active ? 'var(--text-accent)' : 'var(--text-muted)'};
+    font: 700 0.64rem/1.4 monospace;
+    opacity: ${props => props.$active ? 1 : 0.72};
+  }
 
   a {
     color: ${props => props.$level === 1 ? 'var(--text-accent)' : 'var(--text-primary)'};
@@ -1357,6 +1432,25 @@ const MarkdownBody = styled.div`
   line-height: 1.85;
   font-size: 0.96rem;
   transition: color 0.5s ease;
+
+  @keyframes note-content-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 900px) {
+    animation: note-content-reveal 160ms ease-out both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
 
   h1, h2, h3, h4, h5, h6 {
     color: var(--text-accent);
@@ -2802,12 +2896,14 @@ export default function Note() {
   const [isMobile, setIsMobile] = useState(() => typeof window !== 'undefined' ? window.innerWidth <= 900 : false);
   const [isMobileTocOpen, setIsMobileTocOpen] = useState(false);
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
+  const [activeHeadingId, setActiveHeadingId] = useState('');
   const [previewTarget, setPreviewTarget] = useState(null);
   const [previewContent, setPreviewContent] = useState('');
   const [previewLoading, setPreviewLoading] = useState(false);
 
   const progressBarRef = useRef(null);
   const progressTextRef = useRef(null);
+  const dockProgressFillRef = useRef(null);
   const bgRef = useRef(null);
 
   // 移动端弹窗/目录打开时锁住 body 滚动，防止背景穿透滚动
@@ -2903,6 +2999,15 @@ export default function Note() {
   }, []);
 
   const decodedSlug = useMemo(() => safeDecodeNotePath(slug || ''), [slug]);
+
+  // The Note component is reused between slugs. Enter loading state and jump
+  // before paint so the outgoing document never visibly scrolls.
+  useLayoutEffect(() => {
+    if (!decodedSlug || !isMobile) return;
+    scrollPositions.isNoteLoading = true;
+    setLoading(true);
+    jumpToScrollPosition(0);
+  }, [decodedSlug, isMobile]);
 
   // 图谱数据较大，笔记正文先到达；关系、双链增强在浏览器空闲后补上。
   useEffect(() => {
@@ -3035,6 +3140,9 @@ export default function Note() {
           if (progressTextRef.current) {
             progressTextRef.current.textContent = `${Math.round(clampedProgress)}%`;
           }
+          if (dockProgressFillRef.current) {
+            dockProgressFillRef.current.style.transform = `scaleX(${clampedProgress / 100})`;
+          }
 
           ticking = false;
         });
@@ -3122,6 +3230,33 @@ export default function Note() {
     return { body, properties: buildProperties(data) };
   }, [markdown]);
   const headings = useMemo(() => extractHeadings(parsedNote.body), [parsedNote.body]);
+  const activeHeading = useMemo(
+    () => headings.find((heading) => heading.id === activeHeadingId) || headings[0] || null,
+    [activeHeadingId, headings]
+  );
+
+  useEffect(() => {
+    if (!isMobile || loading || headings.length === 0) return undefined;
+
+    const elements = headings
+      .map((heading) => document.getElementById(heading.id))
+      .filter(Boolean);
+    if (elements.length === 0) return undefined;
+
+    setActiveHeadingId((current) => current || elements[0].id);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) setActiveHeadingId(visible[0].target.id);
+      },
+      { rootMargin: '-12% 0px -72% 0px', threshold: 0 }
+    );
+
+    elements.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, [headings, isMobile, loading]);
   const hasGallery = useMemo(() => {
     return extractLifestyleImages(parsedNote.body).length >= 2;
   }, [parsedNote.body]);
@@ -3359,19 +3494,26 @@ export default function Note() {
     };
   }, [decodedSlug, loading, location.hash, parsedNote.body]);
 
-  // 恢复笔记页面历史滚动高度
-  useEffect(() => {
+  // Restore before paint. Deliberate TOC navigation can stay smooth, while
+  // history restoration never exposes a long scrolling animation.
+  useLayoutEffect(() => {
     if (!loading && !location.hash) {
       const savedScroll = scrollPositions[location.key] || 0;
-      const timer = setTimeout(() => {
+      if (isMobile) {
+        jumpToScrollPosition(savedScroll);
+        return undefined;
+      }
+
+      const timer = window.setTimeout(() => {
         window.scrollTo({
           top: savedScroll,
           behavior: 'auto'
         });
       }, 50);
-      return () => clearTimeout(timer);
+      return () => window.clearTimeout(timer);
     }
-  }, [loading, location.key, location.hash]);
+    return undefined;
+  }, [isMobile, loading, location.key, location.hash]);
 
   if (loading) {
     if (galleryOnly) {
@@ -3522,7 +3664,7 @@ export default function Note() {
             </PropertyGrid>
           </PropertyPanel>
         )}
-        <MarkdownBody $theme={theme}>
+        <MarkdownBody key={decodedSlug} $theme={theme}>
           <ReactMarkdown
             remarkPlugins={remarkPlugins}
             rehypePlugins={rehypePlugins}
@@ -3619,8 +3761,8 @@ export default function Note() {
         <>
           {!isEmbed && (
             <MobileFloatingDock
-              initial={{ y: 80, x: '-50%' }}
-              animate={{ y: 0, x: '-50%' }}
+              initial={{ y: 80, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
               transition={{ type: 'spring', damping: 22, stiffness: 180 }}
             >
               <button 
@@ -3633,28 +3775,40 @@ export default function Note() {
                   <line x1="19" y1="12" x2="5" y2="12"></line>
                   <polyline points="12 19 5 12 12 5"></polyline>
                 </svg>
+                <span>返回</span>
               </button>
-              
-              <div className="dock-divider" />
-              <div className="dock-progress" ref={progressTextRef}>{Math.round(initProg)}%</div>
+
+              <div className="dock-context" aria-live="polite">
+                <div className="dock-section-title">
+                  {activeHeading?.text || mainText || '正文'}
+                </div>
+                <div className="dock-progress-row">
+                  <div className="dock-progress-track" aria-hidden="true">
+                    <div
+                      className="dock-progress-fill"
+                      ref={dockProgressFillRef}
+                      style={{ transform: `scaleX(${initProg / 100})` }}
+                    />
+                  </div>
+                  <div className="dock-progress" ref={progressTextRef}>{Math.round(initProg)}%</div>
+                </div>
+              </div>
               
               {headings.length > 0 && (
-                <>
-                  <div className="dock-divider" />
-                  <button 
-                    type="button"
-                    onClick={() => { triggerVibration(10); setIsMobileTocOpen(true); }} 
-                    className="dock-btn" 
-                    aria-label="目录"
-                  >
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                      <line x1="21" y1="10" x2="7" y2="10"></line>
-                      <line x1="21" y1="6" x2="3" y2="6"></line>
-                      <line x1="21" y1="14" x2="3" y2="14"></line>
-                      <line x1="21" y1="18" x2="7" y2="18"></line>
-                    </svg>
-                  </button>
-                </>
+                <button 
+                  type="button"
+                  onClick={() => { triggerVibration(10); setIsMobileTocOpen(true); }} 
+                  className="dock-btn" 
+                  aria-label="打开目录"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
+                    <line x1="21" y1="10" x2="8" y2="10"></line>
+                    <line x1="21" y1="6" x2="3" y2="6"></line>
+                    <line x1="21" y1="14" x2="3" y2="14"></line>
+                    <line x1="21" y1="18" x2="8" y2="18"></line>
+                  </svg>
+                  <span>目录</span>
+                </button>
               )}
             </MobileFloatingDock>
           )}
@@ -3676,16 +3830,22 @@ export default function Note() {
                   transition={{ type: 'spring', damping: 25, stiffness: 220 }}
                 >
                   <div className="drawer-header">
-                    <h4 className="drawer-title">✦ 笈中纲要</h4>
-                    <button className="drawer-close" onClick={() => setIsMobileTocOpen(false)}>✕</button>
+                    <div>
+                      <h4 className="drawer-title">笈中纲要</h4>
+                      <span className="drawer-count">{headings.length} 个章节 · 点按即可定位</span>
+                    </div>
+                    <button className="drawer-close" onClick={() => setIsMobileTocOpen(false)} aria-label="关闭目录">✕</button>
                   </div>
                   <div className="drawer-content">
                     {headings.map((h, i) => (
-                      <DrawerTocItem key={i} $level={h.level}>
+                      <DrawerTocItem key={i} $level={h.level} $active={h.id === activeHeadingId}>
+                        <span className="toc-index">{String(i + 1).padStart(2, '0')}</span>
                         <a 
                           href={`#${h.id}`} 
+                          aria-current={h.id === activeHeadingId ? 'location' : undefined}
                           onClick={() => {
                             triggerVibration(10);
+                            setActiveHeadingId(h.id);
                             setIsMobileTocOpen(false);
                           }}
                         >
