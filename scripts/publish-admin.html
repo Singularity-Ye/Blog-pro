@@ -297,6 +297,60 @@
     .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
     .modal-msg { font-size: .85rem; line-height: 1.7; color: var(--ink); }
 
+    .folder-picker-overlay { z-index: 240; }
+    .folder-picker-box {
+      width: min(640px, calc(100vw - 40px));
+      padding: 20px;
+    }
+    .folder-picker-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 14px;
+    }
+    .folder-picker-head h3 { margin: 0; }
+    .folder-picker-close {
+      width: 34px; height: 34px; padding: 0; border: 0; border-radius: 6px;
+      color: var(--muted); background: transparent; cursor: pointer; font-size: 1.2rem;
+    }
+    .folder-picker-close:hover { color: var(--ink); background: rgba(255,255,255,.06); }
+    .folder-picker-nav { display: grid; grid-template-columns: auto 1fr; gap: 8px; margin-bottom: 10px; }
+    .folder-breadcrumb {
+      min-width: 0; height: 36px; display: flex; align-items: center; gap: 4px;
+      padding: 0 10px; border: 1px solid rgba(231,199,126,.18); border-radius: 6px;
+      background: rgba(4,12,10,.5); overflow-x: auto; white-space: nowrap;
+    }
+    .folder-crumb {
+      border: 0; padding: 3px 5px; color: var(--muted); background: transparent;
+      cursor: pointer; font-size: .78rem;
+    }
+    .folder-crumb:hover, .folder-crumb.current { color: var(--gold); }
+    .folder-separator { color: var(--muted2); }
+    .folder-search {
+      width: 100%; height: 38px; margin-bottom: 10px; padding: 0 12px;
+      border: 1px solid rgba(231,199,126,.18); border-radius: 6px;
+      background: rgba(4,12,10,.5); outline: none;
+    }
+    .folder-search:focus { border-color: rgba(231,199,126,.5); }
+    .folder-list {
+      height: min(380px, 48vh); overflow-y: auto; padding: 4px;
+      border: 1px solid rgba(231,199,126,.14); border-radius: 8px;
+      background: rgba(3,10,8,.42);
+    }
+    .folder-row {
+      width: 100%; min-height: 42px; display: grid; grid-template-columns: 28px 1fr 24px;
+      align-items: center; gap: 8px; padding: 7px 10px; border: 0; border-radius: 6px;
+      color: var(--ink); background: transparent; cursor: pointer; text-align: left;
+    }
+    .folder-row:hover, .folder-row:focus-visible { background: rgba(90,163,143,.13); outline: none; }
+    .folder-row-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .folder-row-arrow { color: var(--muted2); text-align: right; }
+    .folder-empty { padding: 36px 16px; color: var(--muted); text-align: center; font-size: .82rem; }
+    .folder-selection {
+      margin-top: 10px; color: var(--muted); font-size: .78rem;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .folder-selection strong { color: var(--ink); }
+    .folder-picker-box .modal-actions { margin-top: 14px; }
+
     /* ── Toast ── */
     .toast-container {
       position: fixed; top: 16px; right: 16px; z-index: 300;
@@ -359,6 +413,26 @@
     </div>
   </div>
 
+  <div id="folderPicker" class="modal-overlay folder-picker-overlay hidden">
+    <div class="modal-box folder-picker-box" role="dialog" aria-modal="true" aria-labelledby="folderPickerTitle">
+      <div class="folder-picker-head">
+        <h3 id="folderPickerTitle">选择 Vault 目录</h3>
+        <button type="button" class="folder-picker-close" id="folderPickerClose" title="关闭" aria-label="关闭">×</button>
+      </div>
+      <div class="folder-picker-nav">
+        <button type="button" class="btn btn-sm" id="folderPickerUp" title="返回上一级">↑ 上一级</button>
+        <div class="folder-breadcrumb" id="folderBreadcrumb"></div>
+      </div>
+      <input class="folder-search" id="folderSearch" autocomplete="off" placeholder="搜索当前目录中的文件夹" />
+      <div class="folder-list" id="folderList"></div>
+      <div class="folder-selection">当前选择：<strong id="folderSelection">Vault 根目录</strong></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="folderPickerCancel">取消</button>
+        <button type="button" class="btn btn-primary" id="folderPickerConfirm">使用此目录</button>
+      </div>
+    </div>
+  </div>
+
   <div class="app">
     <aside class="sidebar">
       <div class="brand">
@@ -402,7 +476,7 @@
              <label>Vault 目录
                <div class="input-group">
                  <input id="root" list="vaultDirs" autocomplete="off" />
-                 <button type="button" class="btn btn-sm" id="selectRootDirBtn" style="height: 36px; padding: 0 8px;" title="打开系统目录选择器">选择</button>
+                 <button type="button" class="btn btn-sm" id="selectRootDirBtn" style="height: 36px; padding: 0 8px;" title="浏览 Obsidian Vault 目录">浏览</button>
                </div>
              </label>
              <label>分类标识<input id="kind" /></label>
@@ -462,12 +536,25 @@
       activeTab: 'preview'
     };
 
+    var folderPickerState = {
+      current: '',
+      folders: [],
+      onSelected: null
+    };
+
     var $ = function(id) { return document.getElementById(id); };
 
     /* ── API helper ── */
     function api(path, options) {
       return fetch(path, options).then(function(res) {
-        if (!res.ok) return res.text().then(function(t) { throw new Error(t); });
+        if (!res.ok) return res.text().then(function(t) {
+          var message = t || ('HTTP ' + res.status);
+          try {
+            var parsed = JSON.parse(t);
+            message = parsed.error || message;
+          } catch (e) {}
+          throw new Error(message);
+        });
         return res.json();
       });
     }
@@ -971,19 +1058,102 @@
       $('logPane').classList.toggle('hidden', tab !== 'log');
     }
 
-    function selectFolderApi(onSelected) {
-      api('/api/select-folder', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' }
-      }).then(function(data) {
-        if (data.ok && data.relativePath !== undefined) {
-          onSelected(data.relativePath);
-        } else if (data.error) {
-          showToast(data.error, 'error');
-        }
-      }).catch(function(err) {
-        showToast('选择失败: ' + err.message, 'error');
+    function closeFolderPicker() {
+      $('folderPicker').classList.add('hidden');
+      $('folderSearch').value = '';
+    }
+
+    function getParentFolder(relativePath) {
+      var parts = (relativePath || '').split('/').filter(Boolean);
+      parts.pop();
+      return parts.join('/');
+    }
+
+    function renderFolderBreadcrumb(vaultName, relativePath) {
+      var parts = (relativePath || '').split('/').filter(Boolean);
+      var html = '<button type="button" class="folder-crumb' + (parts.length ? '' : ' current')
+        + '" data-path="">' + esc(vaultName || 'Obsidian Vault') + '</button>';
+      var accumulated = [];
+      parts.forEach(function(part, index) {
+        accumulated.push(part);
+        html += '<span class="folder-separator">/</span>'
+          + '<button type="button" class="folder-crumb' + (index === parts.length - 1 ? ' current' : '')
+          + '" data-path="' + esc(accumulated.join('/')) + '">' + esc(part) + '</button>';
       });
+      $('folderBreadcrumb').innerHTML = html;
+      $('folderBreadcrumb').querySelectorAll('.folder-crumb').forEach(function(button) {
+        button.onclick = function() { loadFolderLevel(button.dataset.path); };
+      });
+      $('folderBreadcrumb').scrollLeft = $('folderBreadcrumb').scrollWidth;
+    }
+
+    function renderFolderRows() {
+      var query = $('folderSearch').value.trim().toLowerCase();
+      var visible = folderPickerState.folders.filter(function(folder) {
+        return !query || folder.name.toLowerCase().indexOf(query) !== -1;
+      });
+
+      if (!visible.length) {
+        $('folderList').innerHTML = '<div class="folder-empty">'
+          + (query ? '当前层级没有匹配的文件夹' : '此目录下没有子文件夹，可以直接使用当前目录')
+          + '</div>';
+        return;
+      }
+
+      $('folderList').innerHTML = visible.map(function(folder) {
+        return '<button type="button" class="folder-row" data-path="' + esc(folder.path) + '">'
+          + '<span aria-hidden="true">▰</span>'
+          + '<span class="folder-row-name">' + esc(folder.name) + '</span>'
+          + '<span class="folder-row-arrow" aria-hidden="true">›</span>'
+          + '</button>';
+      }).join('');
+      $('folderList').querySelectorAll('.folder-row').forEach(function(row) {
+        row.onclick = function() { loadFolderLevel(row.dataset.path); };
+      });
+    }
+
+    function loadFolderLevel(relativePath, allowFallback) {
+      $('folderList').innerHTML = '<div class="folder-empty"><span class="spinner"></span> 正在读取目录...</div>';
+      return api('/api/vault-folders?parent=' + encodeURIComponent(relativePath || ''))
+        .then(function(data) {
+          folderPickerState.current = data.parent || '';
+          folderPickerState.folders = data.folders || [];
+          $('folderSearch').value = '';
+          $('folderSelection').textContent = folderPickerState.current || '请选择 Vault 下的子目录';
+          $('folderPickerConfirm').disabled = !folderPickerState.current;
+          $('folderPickerUp').disabled = !folderPickerState.current;
+          renderFolderBreadcrumb(data.vaultName, folderPickerState.current);
+          renderFolderRows();
+        })
+        .catch(function(err) {
+          if (allowFallback !== false && relativePath) {
+            return loadFolderLevel('', false);
+          }
+          $('folderList').innerHTML = '<div class="folder-empty">目录读取失败：' + esc(err.message) + '</div>';
+          showToast('目录读取失败: ' + err.message, 'error');
+        });
+    }
+
+    function openVaultFolderPicker(initialPath, onSelected) {
+      folderPickerState.onSelected = onSelected;
+      $('folderPicker').classList.remove('hidden');
+      $('folderPickerClose').onclick = closeFolderPicker;
+      $('folderPickerCancel').onclick = closeFolderPicker;
+      $('folderPickerUp').onclick = function() {
+        loadFolderLevel(getParentFolder(folderPickerState.current));
+      };
+      $('folderSearch').oninput = renderFolderRows;
+      $('folderPickerConfirm').onclick = function() {
+        if (!folderPickerState.current) return;
+        var selected = folderPickerState.current;
+        var callback = folderPickerState.onSelected;
+        closeFolderPicker();
+        if (callback) callback(selected);
+      };
+      $('folderPicker').onclick = function(event) {
+        if (event.target === $('folderPicker')) closeFolderPicker();
+      };
+      loadFolderLevel(initialPath || '');
     }
 
     /* ── Add collection ── */
@@ -994,7 +1164,7 @@
         '  <label>Vault 目录名',
         '    <div class="input-group">',
         '      <input id="newRoot" list="vaultDirs" autocomplete="off" placeholder="如：旅行日记" />',
-        '      <button type="button" class="btn btn-sm" id="selectNewRootDirBtn" style="height: 36px; padding: 0 8px;">选择</button>',
+        '      <button type="button" class="btn btn-sm" id="selectNewRootDirBtn" style="height: 36px; padding: 0 8px;">浏览</button>',
         '    </div>',
         '  </label>',
         '  <label>分类标识 <input id="newKind" placeholder="如：travel" /></label>',
@@ -1020,7 +1190,7 @@
       var btn = document.getElementById('selectNewRootDirBtn');
       if (btn) {
         btn.onclick = function() {
-          selectFolderApi(function(relativePath) {
+          openVaultFolderPicker(document.getElementById('newRoot').value.trim(), function(relativePath) {
             document.getElementById('newRoot').value = relativePath;
           });
         };
@@ -1070,7 +1240,7 @@
       $('addCollBtn').onclick = addCollectionModal;
       $('deleteCollBtn').onclick = removeCollectionModal;
       $('selectRootDirBtn').onclick = function() {
-        selectFolderApi(function(relativePath) {
+        openVaultFolderPicker($('root').value.trim(), function(relativePath) {
           $('root').value = relativePath;
           readFormToManifest();
           render();

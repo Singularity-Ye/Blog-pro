@@ -269,6 +269,16 @@
         "**/*.md"
       ],
       "exclude": []
+    },
+    {
+      "enabled": true,
+      "label": "冒险包——涟漪之篇",
+      "root": "03_生活簿（生活区）/游艺录（游戏与娱乐）/我的世界/整合包/涟漪之篇",
+      "kind": "game",
+      "include": [
+        "**/*.md"
+      ],
+      "exclude": []
     }
   ],
   "publicFrontmatterFields": [

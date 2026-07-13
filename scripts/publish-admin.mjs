@@ -135,10 +135,19 @@ function checkAuth(req, res) {
 
 function runSync() {
   return new Promise((resolve) => {
-    const child = spawn(process.execPath, [BUILD_SCRIPT], { cwd: ROOT, shell: false, windowsHide: true });
     let output = '';
+    let child;
+    try {
+      child = spawn(process.execPath, [BUILD_SCRIPT], { cwd: ROOT, shell: false, windowsHide: true });
+    } catch (error) {
+      resolve({ ok: false, code: null, output: `无法启动同步进程: ${error.message}` });
+      return;
+    }
     child.stdout.on('data', (chunk) => { output += chunk.toString(); });
     child.stderr.on('data', (chunk) => { output += chunk.toString(); });
+    child.on('error', (error) => {
+      resolve({ ok: false, code: null, output: `${output}\n同步进程启动失败: ${error.message}`.trim() });
+    });
     child.on('close', (code) => { resolve({ ok: code === 0, code, output }); });
   });
 }
@@ -159,6 +168,40 @@ function getVaultFiles(collectionIndex = 0) {
       const included = matchesAny(rel, include) && !matchesAny(rel, exclude);
       return { rel, included };
     }),
+  };
+}
+
+function getVaultFolders(parent = '') {
+  const manifest = readJson(MANIFEST_PATH);
+  const vaultRoot = path.resolve(manifest.vaultPath);
+  const relativeParent = normalizeRelPath(String(parent || ''))
+    .replace(/^\/+|\/+$/g, '');
+  const target = path.resolve(vaultRoot, relativeParent);
+
+  if (!isPathWithin(vaultRoot, target)) {
+    throw new Error('目录必须位于 Obsidian Vault 内');
+  }
+  if (!fs.existsSync(target) || !fs.statSync(target).isDirectory()) {
+    throw new Error('目录不存在或已被移动');
+  }
+
+  const excluded = new Set([
+    ...(manifest.excludeDirs || []),
+    '.trash'
+  ]);
+  const folders = fs.readdirSync(target, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .filter((entry) => !entry.name.startsWith('.') && !excluded.has(entry.name))
+    .map((entry) => ({
+      name: entry.name,
+      path: normalizeRelPath(path.relative(vaultRoot, path.join(target, entry.name)))
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'zh-CN', { numeric: true }));
+
+  return {
+    parent: relativeParent,
+    vaultName: path.basename(vaultRoot),
+    folders
   };
 }
 
@@ -251,89 +294,6 @@ function removeCollection(index) {
   return manifest;
 }
 
-function selectFolder(defaultPath) {
-  return new Promise((resolve, reject) => {
-    const tempFile = path.join(__dirname, `.temp_select_${Date.now()}.ps1`);
-    const psScript = `
-Add-Type -AssemblyName System.Windows.Forms
-$Assembly = [System.Reflection.Assembly]::LoadWithPartialName('System.Windows.Forms')
-$OpenFileDialog = New-Object System.Windows.Forms.OpenFileDialog
-
-$OpenFileDialog.AddExtension = $false
-$OpenFileDialog.CheckFileExists = $false
-$OpenFileDialog.DereferenceLinks = $true
-$OpenFileDialog.Filter = "Folders|\`n"
-$OpenFileDialog.Title = "请选择笔记目录 (必须在 Obsidian Vault 目录下)"
-$OpenFileDialog.InitialDirectory = '${defaultPath.replace(/'/g, "''")}'
-
-$OpenFileDialogType = $OpenFileDialog.GetType()
-$FileDialogInterfaceType = $Assembly.GetType('System.Windows.Forms.FileDialogNative+IFileDialog')
-$flags = [System.Reflection.BindingFlags]'NonPublic, Public, Static, Instance'
-
-$IFileDialog = $OpenFileDialogType.GetMethod('CreateVistaDialog', $flags).Invoke($OpenFileDialog, $null)
-$null = $OpenFileDialogType.GetMethod('OnBeforeVistaDialog', $flags).Invoke($OpenFileDialog, $IFileDialog)
-
-$FOS = $Assembly.GetType('System.Windows.Forms.FileDialogNative+FOS')
-$PickFoldersOption = $FOS.GetField('FOS_PICKFOLDERS', $flags).GetValue($null)
-
-$FolderOptions = $OpenFileDialogType.GetMethod('get_Options', $flags).Invoke($OpenFileDialog, $null) -bor $PickFoldersOption
-$null = $FileDialogInterfaceType.GetMethod('SetOptions', $flags).Invoke($IFileDialog, $FolderOptions)
-
-$dummy = New-Object System.Windows.Forms.Form
-$dummy.TopMost = $true
-$dummy.TopLevel = $true
-
-$Result = $FileDialogInterfaceType.GetMethod('Show', $flags).Invoke($IFileDialog, $dummy.Handle)
-
-if ($Result -eq 0) {
-    $ResultItem = $FileDialogInterfaceType.GetMethod('GetResult', $flags).Invoke($IFileDialog, $null)
-    $Path = $ResultItem.GetType().GetMethod('GetDisplayName').Invoke($ResultItem, [System.Windows.Forms.FileDialogNative+SIGDN]::FILESYSPATH)
-    Write-Output $Path
-}
-$dummy.Dispose()
-$OpenFileDialog.Dispose()
-`;
-    try {
-      fs.writeFileSync(tempFile, '\ufeff' + psScript, 'utf-8');
-    } catch (err) {
-      return reject(new Error('无法创建临时脚本: ' + err.message));
-    }
-
-    const child = spawn('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-Sta', '-File', tempFile], {
-      windowsHide: true
-    });
-
-    let stdout = '';
-    let stderr = '';
-
-    child.stdout.on('data', (chunk) => { stdout += chunk.toString(); });
-    child.stderr.on('data', (chunk) => { stderr += chunk.toString(); });
-
-    child.on('close', (code) => {
-      try {
-        if (fs.existsSync(tempFile)) {
-          fs.unlinkSync(tempFile);
-        }
-      } catch (e) {
-        console.error('删除临时脚本失败:', e);
-      }
-      if (code !== 0) {
-        reject(new Error(stderr || 'PowerShell 脚本运行出错，退出码: ' + code));
-      } else {
-        resolve(stdout.trim());
-      }
-    });
-
-    child.on('error', (err) => {
-      try {
-        if (fs.existsSync(tempFile)) {
-          fs.unlinkSync(tempFile);
-        }
-      } catch (e) {}
-      reject(err);
-    });
-  });
-}
 
 
 /* ── HTML SPA ──────────────────────────────────────────────── */
@@ -380,6 +340,15 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'GET' && url.pathname === '/api/files') {
       const collection = Number(url.searchParams.get('collection') || 0);
       send(res, 200, getVaultFiles(collection));
+      return;
+    }
+
+    if (req.method === 'GET' && url.pathname === '/api/vault-folders') {
+      try {
+        send(res, 200, getVaultFolders(url.searchParams.get('parent') || ''));
+      } catch (err) {
+        send(res, 400, { error: err.message });
+      }
       return;
     }
 
@@ -460,34 +429,6 @@ const server = http.createServer(async (req, res) => {
       send(res, 200, { dirs });
       return;
     }
-
-    if (req.method === 'POST' && url.pathname === '/api/select-folder') {
-      const manifest = readJson(MANIFEST_PATH);
-      const vaultRoot = path.resolve(manifest.vaultPath);
-      try {
-        const selectedPath = await selectFolder(vaultRoot);
-        if (!selectedPath) {
-          send(res, 200, { ok: false, error: '用户取消了选择' });
-          return;
-        }
-
-        const resolvedSelected = path.resolve(selectedPath);
-        if (!isPathWithin(vaultRoot, resolvedSelected)) {
-          send(res, 200, { ok: false, error: '选择的目录必须在 Obsidian Vault 目录内！' });
-          return;
-        }
-
-        let relPath = path.relative(vaultRoot, resolvedSelected);
-        relPath = normalizeRelPath(relPath);
-
-        send(res, 200, { ok: true, relativePath: relPath });
-      } catch (err) {
-        console.error('selectFolder error:', err);
-        send(res, 500, { error: '打开文件夹选择器失败: ' + err.message });
-      }
-      return;
-    }
-
 
     if (req.method === 'GET' && url.pathname === '/api/preview') {
       const collIdx = Number(url.searchParams.get('collection') || 0);
