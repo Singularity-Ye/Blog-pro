@@ -250,7 +250,7 @@ const BLOG_SCENES = {
         label: '建站秘辛', 
         collection: 'blog-design', 
         transform: 'rotate(-12deg)',
-        filter: (notes) => notes.find(n => n.slug === '博客网站/05_闲情 (幕后与手札)/松果灵感书屋的诞生记')
+        filter: (notes) => notes.find(n => n.slug.includes('松果灵感书屋的诞生记') || n.title.includes('松果灵感书屋的诞生记'))
       },
       { 
         id: 'gold-2', 
@@ -261,7 +261,7 @@ const BLOG_SCENES = {
         label: '屋主札记', 
         collection: 'blog-design', 
         transform: 'rotate(8deg)',
-        filter: (notes) => notes.find(n => n.slug === '01_藏经阁（知识库）/思辨录（认知与方法论）/屋主札记：在林间对抗知识腐化')
+        filter: (notes) => notes.find(n => n.slug.includes('在林间对抗知识腐化') || n.title.includes('在林间对抗知识腐化'))
       },
       { 
         id: 'green-1', 
@@ -283,7 +283,7 @@ const BLOG_SCENES = {
         label: '修真见闻', 
         collection: 'travel', 
         transform: 'rotate(15deg)',
-        filter: (notes) => notes.find(n => n.slug === '知识杂货铺/你吃的每一根香蕉都是同一棵树的克隆体')
+        filter: (notes) => notes.find(n => n.slug.includes('你吃的每一根香蕉都是同一棵树的克隆体') || n.title.includes('你吃的每一根香蕉都是同一棵树的克隆体'))
       },
       { 
         id: 'green-3', 
@@ -292,9 +292,9 @@ const BLOG_SCENES = {
         top: '38%', 
         width: '70px', 
         label: '心境碎片', 
-        collection: 'desk-thoughts', 
+        collection: 'guanxin-pavilion', 
         transform: 'rotate(-20deg)',
-        filter: (notes) => notes.filter(n => n.collection === 'desk-thoughts' && !n.title.includes('索引'))[0] || notes.filter(n => n.collection === 'desk-thoughts')[0] 
+        filter: (notes) => notes.filter(n => n.collection === 'guanxin-pavilion' && !n.title.includes('索引'))[0] || notes.filter(n => n.collection === 'guanxin-pavilion')[0] 
       },
       { 
         id: 'green-4', 
@@ -303,9 +303,9 @@ const BLOG_SCENES = {
         top: '56%', 
         width: '70px', 
         label: '松果碎语', 
-        collection: 'desk-thoughts', 
+        collection: 'guanxin-pavilion', 
         transform: 'rotate(10deg)',
-        filter: (notes) => notes.filter(n => n.collection === 'desk-thoughts' && !n.title.includes('索引'))[1] || notes.filter(n => n.collection === 'desk-thoughts')[1] 
+        filter: (notes) => notes.filter(n => n.collection === 'guanxin-pavilion' && !n.title.includes('索引'))[1] || notes.filter(n => n.collection === 'guanxin-pavilion')[1] 
       },
     ],
   },
@@ -4045,6 +4045,37 @@ function remarkWikilinks(options = {}) {
   };
 }
 
+const resolveNoteSlug = (searchKey, notes) => {
+  if (!notes || !searchKey) return searchKey;
+  
+  // 1. Try to find by exact slug
+  let found = notes.find(n => n.slug === searchKey);
+  if (found) return found.slug;
+  
+  // 2. Try to find by title matching the last segment of the searchKey, or exact title
+  const title = searchKey.split('/').pop();
+  found = notes.find(n => n.title === title || n.title === searchKey);
+  if (found) return found.slug;
+  
+  // 3. Try to find by matching the slug suffix (ignoring index folders/numbers)
+  const normSearchKey = searchKey.toLowerCase().replace(/\s+/g, '');
+  found = notes.find(n => {
+    const normSlug = n.slug.toLowerCase().replace(/\s+/g, '');
+    return normSlug.endsWith(normSearchKey) || normSearchKey.endsWith(normSlug);
+  });
+  if (found) return found.slug;
+
+  // 4. Try to find if the searchKey contains a part of the slug or vice versa
+  found = notes.find(n => {
+    const normSlug = n.slug.toLowerCase().replace(/\s+/g, '');
+    const cleanKey = normSearchKey.split('/').pop();
+    return normSlug.includes(cleanKey);
+  });
+  if (found) return found.slug;
+
+  return searchKey;
+};
+
 // -------------------------------------------------------------------------
 // 主组件 (Blog)
 // -------------------------------------------------------------------------
@@ -4618,7 +4649,8 @@ export default function Blog() {
     }
 
     if (item.articleSlug) {
-      setSelectedArticleSlug(item.articleSlug);
+      const realSlug = resolveNoteSlug(item.articleSlug, notesData) || item.articleSlug;
+      setSelectedArticleSlug(realSlug);
       setActiveScrollTitle(item.label || '旅行攻略');
       setActiveScrollMeta(item.articleMeta || 'TRAVEL · HANGZHOU');
       setModalNotes([]);
