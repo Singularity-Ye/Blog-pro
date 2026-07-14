@@ -283,7 +283,7 @@ const BLOG_SCENES = {
         label: '修真见闻', 
         collection: 'travel', 
         transform: 'rotate(15deg)',
-        filter: (notes) => notes.find(n => n.slug.includes('你吃的每一根香蕉都是同一棵树的克隆体') || n.title.includes('你吃的每一根香蕉都是同一棵树的克隆体'))
+        filter: (notes) => notes.find(n => n.slug.includes('你吃的每一根香蕉') || n.title.includes('你吃的每一根香蕉'))
       },
       { 
         id: 'green-3', 
