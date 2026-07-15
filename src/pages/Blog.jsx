@@ -4045,6 +4045,7 @@ function remarkWikilinks(options = {}) {
   };
 }
 
+// eslint-disable-next-line no-unused-vars
 const resolveNoteSlug = (searchKey, notes) => {
   if (!notes || !searchKey) return searchKey;
   
