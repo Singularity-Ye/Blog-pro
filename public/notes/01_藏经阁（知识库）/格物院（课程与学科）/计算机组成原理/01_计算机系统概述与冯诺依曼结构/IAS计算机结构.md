@@ -29,7 +29,7 @@ source:
 
 ## 2. 结构图
 
-![Week_01_02_IAS计算机结构图.png](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/01_%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0%E4%B8%8E%E5%86%AF%E8%AF%BA%E4%BE%9D%E6%9B%BC%E7%BB%93%E6%9E%84/assets/Week_01_02_IAS%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%93%E6%9E%84%E5%9B%BE.png)
+![[assets/Week_01_02_IAS计算机结构图.png]]
 
 这张图要抓住三条线：
 
@@ -54,7 +54,7 @@ source:
 
 ## 4. IAS 字格式
 
-![Week_01_02_IAS数据字与指令字格式.png](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/01_%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0%E4%B8%8E%E5%86%AF%E8%AF%BA%E4%BE%9D%E6%9B%BC%E7%BB%93%E6%9E%84/assets/Week_01_02_IAS%E6%95%B0%E6%8D%AE%E5%AD%97%E4%B8%8E%E6%8C%87%E4%BB%A4%E5%AD%97%E6%A0%BC%E5%BC%8F.png)
+![[assets/Week_01_02_IAS数据字与指令字格式.png]]
 
 > [!example] 经典演练：指令字拆分 / Instruction Word Format
 > 一个 IAS instruction word 共 40 bit：

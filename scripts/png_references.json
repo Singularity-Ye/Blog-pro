@@ -1,0 +1,3067 @@
+[
+  {
+    "file": "public\\index.html",
+    "line": 10,
+    "content": "<link rel=\"apple-touch-icon\" href=\"%PUBLIC_URL%/logo192.webp\" />"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\思辨录（认知与方法论）\\05_屋主手札\\Obsidian本质理解：Markdown、HTML 与 AI 时代的知识工作流.md",
+    "line": 63,
+    "content": "│  ├── A.md    ├── B.md    ├── 图片.webp   │"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Lab\\树莓派SSH与VNC实验日志.md",
+    "line": 162,
+    "content": "> ![Pasted image 20260524233212.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E5%B5%8C%E5%85%A5%E5%BC%8F/Pasted%20image%2020260524233212.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Lab\\树莓派SSH与VNC实验日志.md",
+    "line": 218,
+    "content": "![Pasted image 20260524233312.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E5%B5%8C%E5%85%A5%E5%BC%8F/Pasted%20image%2020260524233312.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Lab\\树莓派视觉手势识别与Web_3D交互系统\\03_边缘端性能评测与数据分析报告.md",
+    "line": 86,
+    "content": "![pi_gesture_skip_vs_fps.webp](/notes/attachments/attachments/pi_gesture_skip_vs_fps.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Lab\\树莓派视觉手势识别与Web_3D交互系统\\03_边缘端性能评测与数据分析报告.md",
+    "line": 89,
+    "content": "![pi_gesture_skip_vs_loop.webp](/notes/attachments/attachments/pi_gesture_skip_vs_loop.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Lab\\树莓派视觉手势识别与Web_3D交互系统\\03_边缘端性能评测与数据分析报告.md",
+    "line": 92,
+    "content": "![pi_gesture_skip_vs_temp_cpu.webp](/notes/attachments/attachments/pi_gesture_skip_vs_temp_cpu.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Lab\\树莓派视觉手势识别与Web_3D交互系统\\03_边缘端性能评测与数据分析报告.md",
+    "line": 93,
+    "content": "![pi_gesture_cpu_temp_fps.webp](/notes/attachments/attachments/pi_gesture_cpu_temp_fps.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.12_正规式转NFA与DFA.md",
+    "line": 70,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.12_%E6%AD%A3%E8%A7%84%E5%BC%8F%E8%BD%ACNFA%E4%B8%8EDFA_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.12_正规式转NFA与DFA.md",
+    "line": 73,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.12_%E6%AD%A3%E8%A7%84%E5%BC%8F%E8%BD%ACNFA%E4%B8%8EDFA_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.12_正规式转NFA与DFA.md",
+    "line": 80,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex2.12_%E6%AD%A3%E8%A7%84%E5%BC%8F%E8%BD%ACNFA%E4%B8%8EDFA_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.14_子集构造.md",
+    "line": 62,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.14_%E5%AD%90%E9%9B%86%E6%9E%84%E9%80%A0_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.14_子集构造.md",
+    "line": 65,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.14_%E5%AD%90%E9%9B%86%E6%9E%84%E9%80%A0_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.14_子集构造.md",
+    "line": 72,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex2.14_%E5%AD%90%E9%9B%86%E6%9E%84%E9%80%A0_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.16_DFA状态最小化.md",
+    "line": 86,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.16_DFA%E7%8A%B6%E6%80%81%E6%9C%80%E5%B0%8F%E5%8C%96_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.16_DFA状态最小化.md",
+    "line": 89,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.16_DFA%E7%8A%B6%E6%80%81%E6%9C%80%E5%B0%8F%E5%8C%96_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.16_DFA状态最小化.md",
+    "line": 96,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex2.16_DFA%E7%8A%B6%E6%80%81%E6%9C%80%E5%B0%8F%E5%8C%96_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.1_正规式构造.md",
+    "line": 81,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.1_%E6%AD%A3%E8%A7%84%E5%BC%8F%E6%9E%84%E9%80%A0_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.1_正规式构造.md",
+    "line": 84,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.1_%E6%AD%A3%E8%A7%84%E5%BC%8F%E6%9E%84%E9%80%A0_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.1_正规式构造.md",
+    "line": 91,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex2.1_%E6%AD%A3%E8%A7%84%E5%BC%8F%E6%9E%84%E9%80%A0_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.2_正规式语言描述.md",
+    "line": 73,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.2_%E6%AD%A3%E8%A7%84%E5%BC%8F%E8%AF%AD%E8%A8%80%E6%8F%8F%E8%BF%B0_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.2_正规式语言描述.md",
+    "line": 76,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.2_%E6%AD%A3%E8%A7%84%E5%BC%8F%E8%AF%AD%E8%A8%80%E6%8F%8F%E8%BF%B0_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.2_正规式语言描述.md",
+    "line": 83,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex2.2_%E6%AD%A3%E8%A7%84%E5%BC%8F%E8%AF%AD%E8%A8%80%E6%8F%8F%E8%BF%B0_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.9_DFA构造.md",
+    "line": 62,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.9_DFA%E6%9E%84%E9%80%A0_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.9_DFA构造.md",
+    "line": 65,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex2.9_DFA%E6%9E%84%E9%80%A0_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\代表例题\\Ex2.9_DFA构造.md",
+    "line": 72,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter2_%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex2.9_DFA%E6%9E%84%E9%80%A0_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.1_无二义性文法构造.md",
+    "line": 65,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.1_%E6%97%A0%E4%BA%8C%E4%B9%89%E6%80%A7%E6%96%87%E6%B3%95%E6%9E%84%E9%80%A0_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.1_无二义性文法构造.md",
+    "line": 68,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.1_%E6%97%A0%E4%BA%8C%E4%B9%89%E6%80%A7%E6%96%87%E6%B3%95%E6%9E%84%E9%80%A0_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.1_无二义性文法构造.md",
+    "line": 75,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex3.1_%E6%97%A0%E4%BA%8C%E4%B9%89%E6%80%A7%E6%96%87%E6%B3%95%E6%9E%84%E9%80%A0_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.20_正规式与文法等价转换.md",
+    "line": 84,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.20_%E6%AD%A3%E8%A7%84%E5%BC%8F%E4%B8%8E%E6%96%87%E6%B3%95%E7%AD%89%E4%BB%B7%E8%BD%AC%E6%8D%A2_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.20_正规式与文法等价转换.md",
+    "line": 87,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.20_%E6%AD%A3%E8%A7%84%E5%BC%8F%E4%B8%8E%E6%96%87%E6%B3%95%E7%AD%89%E4%BB%B7%E8%BD%AC%E6%8D%A2_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.20_正规式与文法等价转换.md",
+    "line": 94,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex3.20_%E6%AD%A3%E8%A7%84%E5%BC%8F%E4%B8%8E%E6%96%87%E6%B3%95%E7%AD%89%E4%BB%B7%E8%BD%AC%E6%8D%A2_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"学生手写解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.20_正规式与文法等价转换.md",
+    "line": 97,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex3.20_%E6%AD%A3%E8%A7%84%E5%BC%8F%E4%B8%8E%E6%96%87%E6%B3%95%E7%AD%89%E4%BB%B7%E8%BD%AC%E6%8D%A2_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_02.webp\" alt=\"手绘 NFA 转换图\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.20_正规式与文法等价转换.md",
+    "line": 105,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.20_%E6%AD%A3%E8%A7%84%E5%BC%8F%E4%B8%8E%E6%96%87%E6%B3%95%E7%AD%89%E4%BB%B7%E8%BD%AC%E6%8D%A2_%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E_01.webp\" alt=\"NFA机械构造\" width=\"450\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.20_%E6%AD%A3%E8%A7%84%E5%BC%8F%E4%B8%8E%E6%96%87%E6%B3%95%E7%AD%89%E4%BB%B7%E8%BD%AC%E6%8D%A2_%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E_02.webp\" alt=\"转换规则表\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.2_二义性判定.md",
+    "line": 69,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.2_%E4%BA%8C%E4%B9%89%E6%80%A7%E5%88%A4%E5%AE%9A_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.2_二义性判定.md",
+    "line": 72,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.2_%E4%BA%8C%E4%B9%89%E6%80%A7%E5%88%A4%E5%AE%9A_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.2_二义性判定.md",
+    "line": 79,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex3.2_%E4%BA%8C%E4%B9%89%E6%80%A7%E5%88%A4%E5%AE%9A_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.6_LISP表达式推导.md",
+    "line": 80,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.6_LISP%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%8E%A8%E5%AF%BC_%E5%8E%9F%E9%A2%98_01.webp\" alt=\"原题内容\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.6_LISP表达式推导.md",
+    "line": 83,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.6_LISP%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%8E%A8%E5%AF%BC_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"标准答案第1页\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.6_LISP表达式推导.md",
+    "line": 86,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.6_LISP%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%8E%A8%E5%AF%BC_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_02.webp\" alt=\"标准答案第2页\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.6_LISP表达式推导.md",
+    "line": 89,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ex3.6_LISP%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%8E%A8%E5%AF%BC_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_03.webp\" alt=\"标准答案第3页\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.6_LISP表达式推导.md",
+    "line": 96,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex3.6_LISP%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%8E%A8%E5%AF%BC_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答推导\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\代表例题\\Ex3.6_LISP表达式推导.md",
+    "line": 99,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter3_CFG%E4%B8%8E%E8%AF%AD%E6%B3%95%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ex3.6_LISP%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%8E%A8%E5%AF%BC_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_02.webp\" alt=\"我的解答分析树\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.21_判断文法不是LL1.md",
+    "line": 47,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1_Ex4.21_%E5%8E%9F%E9%A2%98.webp\" alt=\"原题图片\" width=\"595\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.21_判断文法不是LL1.md",
+    "line": 64,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1_Ex4.21_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.5_LL1分析过程追踪.md",
+    "line": 47,
+    "content": "![原题图片](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E5%8E%9F%E9%A2%98.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.5_LL1分析过程追踪.md",
+    "line": 77,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"220\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_02.webp\" alt=\"我的解答\" width=\"220\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_03.webp\" alt=\"我的解答\" width=\"220\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_04.webp\" alt=\"我的解答\" width=\"220\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.5_LL1分析过程追踪.md",
+    "line": 83,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1%E5%88%86%E6%9E%90%E8%BF%87%E7%A8%8B%E8%BF%BD%E8%B8%AA_Ex4.5_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"标准答案\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.8_LL1综合题.md",
+    "line": 90,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E7%BB%BC%E5%90%88%E9%A2%98_Ex4.8_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" width=\"220\"> <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E7%BB%BC%E5%90%88%E9%A2%98_Ex4.8_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_02.webp\" width=\"220\"> <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_LL1%E7%BB%BC%E5%90%88%E9%A2%98_Ex4.8_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_03.webp\" width=\"220\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1%E7%BB%BC%E5%90%88%E9%A2%98_Ex4.8_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" width=\"340\"> <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_LL1%E7%BB%BC%E5%90%88%E9%A2%98_Ex4.8_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_02.webp\" width=\"340\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Ex4.9_LL1分析表_左递归与Nullable.md",
+    "line": 82,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_FIRST_FOLLOW_LL1%E5%88%86%E6%9E%90%E8%A1%A8.webp\" width=\"450\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch4_FIRST_FOLLOW_LL1%E5%88%86%E6%9E%90%E8%A1%A8_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Practice_提取左因子.md",
+    "line": 41,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_Practice_%E6%8F%90%E5%8F%96%E5%B7%A6%E5%9B%A0%E5%AD%90_%E5%8E%9F%E9%A2%98.webp\" alt=\"原题图片\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Practice_提取左因子.md",
+    "line": 63,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_Practice_%E6%8F%90%E5%8F%96%E5%B7%A6%E5%9B%A0%E5%AD%90_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Practice_消除左递归.md",
+    "line": 42,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_Practice_%E6%B6%88%E9%99%A4%E5%B7%A6%E9%80%92%E5%BD%92_%E5%8E%9F%E9%A2%98.webp\" alt=\"原题图片\" width=\"465\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\代表例题\\Practice_消除左递归.md",
+    "line": 66,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter4_%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch4_Practice_%E6%B6%88%E9%99%A4%E5%B7%A6%E9%80%92%E5%BD%92_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"官方标准答案\" width=\"650\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\代表例题\\Ex5.2_SLR分析与LR0冲突_空产生式文法.md",
+    "line": 334,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch5_SLR%E5%88%86%E6%9E%90%E4%B8%8ELR0%E5%86%B2%E7%AA%81_%E7%A9%BA%E4%BA%A7%E7%94%9F%E5%BC%8F%E6%96%87%E6%B3%95_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"300\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch5_SLR%E5%88%86%E6%9E%90%E4%B8%8ELR0%E5%86%B2%E7%AA%81_%E7%A9%BA%E4%BA%A7%E7%94%9F%E5%BC%8F%E6%96%87%E6%B3%95_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_02.webp\" alt=\"我的解答\" width=\"300\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch5_SLR%E5%88%86%E6%9E%90%E4%B8%8ELR0%E5%86%B2%E7%AA%81_%E7%A9%BA%E4%BA%A7%E7%94%9F%E5%BC%8F%E6%96%87%E6%B3%95_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_03.webp\" alt=\"我的解答\" width=\"300\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\代表例题\\Ex5.2_SLR分析与LR0冲突_空产生式文法.md",
+    "line": 340,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch5_SLR%E5%88%86%E6%9E%90%E4%B8%8ELR0%E5%86%B2%E7%AA%81_%E7%A9%BA%E4%BA%A7%E7%94%9F%E5%BC%8F%E6%96%87%E6%B3%95_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"标准答案\" width=\"450\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch5_SLR%E5%88%86%E6%9E%90%E4%B8%8ELR0%E5%86%B2%E7%AA%81_%E7%A9%BA%E4%BA%A7%E7%94%9F%E5%BC%8F%E6%96%87%E6%B3%95_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_02.webp\" alt=\"标准答案\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\代表例题\\Ex5_SLR综合题_括号文法.md",
+    "line": 291,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch5_SLR%E7%BB%BC%E5%90%88%E9%A2%98_%E6%8B%AC%E5%8F%B7%E6%96%87%E6%B3%95_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_DFA.webp\" alt=\"DFA手绘\" width=\"450\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch5_SLR%E7%BB%BC%E5%90%88%E9%A2%98_%E6%8B%AC%E5%8F%B7%E6%96%87%E6%B3%95_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_Table.webp\" alt=\"分析表手绘\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\代表例题\\Ex5_SLR综合题_括号文法.md",
+    "line": 297,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter5_%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch5_LR0_DFA_SLR%E5%88%86%E6%9E%90%E8%A1%A8_Ex5.7.webp\" alt=\"标准答案\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\代表例题\\Ex6.13_属性文法依赖图.md",
+    "line": 191,
+    "content": "![Ch6_属性文法依赖图_Ex6.13_我的答案_01.webp|330](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter6_%E8%AF%AD%E4%B9%89%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch6_%E5%B1%9E%E6%80%A7%E6%96%87%E6%B3%95%E4%BE%9D%E8%B5%96%E5%9B%BE_Ex6.13_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\代表例题\\Ex6.2_属性文法_表达式后缀式转换.md",
+    "line": 68,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter6_%E8%AF%AD%E4%B9%89%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch6_%E5%B1%9E%E6%80%A7%E6%96%87%E6%B3%95_%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%90%8E%E7%BC%80%E5%BC%8F%E8%BD%AC%E6%8D%A2_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\代表例题\\Ex6.2_属性文法_表达式后缀式转换.md",
+    "line": 71,
+    "content": "<img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter6_%E8%AF%AD%E4%B9%89%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch6_%E5%B1%9E%E6%80%A7%E6%96%87%E6%B3%95_%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%90%8E%E7%BC%80%E5%BC%8F%E8%BD%AC%E6%8D%A2_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"标准答案\" width=\"600\">"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\代表例题\\Ex6.3_属性文法_二叉搜索树有序性判定.md",
+    "line": 77,
+    "content": "| <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter6_%E8%AF%AD%E4%B9%89%E5%88%86%E6%9E%90/%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88%E5%9B%BE%E7%89%87/Ch6_%E5%B1%9E%E6%80%A7%E6%96%87%E6%B3%95_%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E6%9C%89%E5%BA%8F%E6%80%A7%E5%88%A4%E5%AE%9A_%E6%88%91%E7%9A%84%E7%AD%94%E6%A1%88_01.webp\" alt=\"我的解答\" width=\"450\"> | <img src=\"/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/05_%E8%A7%A3%E9%A2%98%E5%A5%97%E8%B7%AF%E4%B8%8E%E4%BE%8B%E9%A2%98/Chapter6_%E8%AF%AD%E4%B9%89%E5%88%86%E6%9E%90/%E5%8E%9F%E9%A2%98%E5%9B%BE%E7%89%87/Ch6_%E5%B1%9E%E6%80%A7%E6%96%87%E6%B3%95_%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E6%9C%89%E5%BA%8F%E6%80%A7%E5%88%A4%E5%AE%9A_%E6%A0%87%E5%87%86%E7%AD%94%E6%A1%88_01.webp\" alt=\"标准答案\" width=\"450\"> |"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\01_计算机系统概述与冯诺依曼结构\\IAS计算机结构.md",
+    "line": 32,
+    "content": "![Week_01_02_IAS计算机结构图.webp](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/01_%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0%E4%B8%8E%E5%86%AF%E8%AF%BA%E4%BE%9D%E6%9B%BC%E7%BB%93%E6%9E%84/assets/Week_01_02_IAS%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%93%E6%9E%84%E5%9B%BE.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\01_计算机系统概述与冯诺依曼结构\\IAS计算机结构.md",
+    "line": 57,
+    "content": "![Week_01_02_IAS数据字与指令字格式.webp](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/01_%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0%E4%B8%8E%E5%86%AF%E8%AF%BA%E4%BE%9D%E6%9B%BC%E7%BB%93%E6%9E%84/assets/Week_01_02_IAS%E6%95%B0%E6%8D%AE%E5%AD%97%E4%B8%8E%E6%8C%87%E4%BB%A4%E5%AD%97%E6%A0%BC%E5%BC%8F.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\01_计算机系统概述与冯诺依曼结构\\现代计算机硬件层级.md",
+    "line": 19,
+    "content": "![Week_01_02_现代计算机硬件层级图.webp](/notes/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/01_%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%BF%B0%E4%B8%8E%E5%86%AF%E8%AF%BA%E4%BE%9D%E6%9B%BC%E7%BB%93%E6%9E%84/assets/Week_01_02_%E7%8E%B0%E4%BB%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A1%AC%E4%BB%B6%E5%B1%82%E7%BA%A7%E5%9B%BE.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计.md",
+    "line": 119,
+    "content": "![D900截图.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/D900%E6%88%AA%E5%9B%BE.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计.md",
+    "line": 167,
+    "content": "![U800截图.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/U800%E6%88%AA%E5%9B%BE.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计.md",
+    "line": 247,
+    "content": "![U820截图.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/U820%E6%88%AA%E5%9B%BE.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计.md",
+    "line": 278,
+    "content": "![DA00截图.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/DA00%E6%88%AA%E5%9B%BE.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计（写回ADDR1版）.md",
+    "line": 99,
+    "content": "![D900 查看写回 ADDR1 版本微程序代码.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/D900%20%E6%9F%A5%E7%9C%8B%E5%86%99%E5%9B%9E%20ADDR1%20%E7%89%88%E6%9C%AC%E5%BE%AE%E7%A8%8B%E5%BA%8F%E4%BB%A3%E7%A0%81.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计（写回ADDR1版）.md",
+    "line": 205,
+    "content": "![U820 查看测试程序及相关指令.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/U820%20%E6%9F%A5%E7%9C%8B%E6%B5%8B%E8%AF%95%E7%A8%8B%E5%BA%8F%E5%8F%8A%E7%9B%B8%E5%85%B3%E6%8C%87%E4%BB%A4.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2实验三：微程序设计（写回ADDR1版）.md",
+    "line": 237,
+    "content": "![DA00 查看运行结果.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/DA00%20%E6%9F%A5%E7%9C%8B%E8%BF%90%E8%A1%8C%E7%BB%93%E6%9E%9C.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵传送指令：从单元素原型到完整循环版.md",
+    "line": 297,
+    "content": "![矩阵传送D980.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81D980.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵传送指令：从单元素原型到完整循环版.md",
+    "line": 306,
+    "content": "![矩阵传送U800.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81U800.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵传送指令：从单元素原型到完整循环版.md",
+    "line": 315,
+    "content": "![矩阵传送DA00.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81DA00.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵传送指令：从单元素原型到完整循环版.md",
+    "line": 324,
+    "content": "![矩阵传送U840.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81U840.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵传送指令：从单元素原型到完整循环版.md",
+    "line": 333,
+    "content": "![矩阵传送DA30.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81DA30.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵加法指令：从单元素原型到完整循环版.md",
+    "line": 461,
+    "content": "![矩阵加法D900.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95D900.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵加法指令：从单元素原型到完整循环版.md",
+    "line": 470,
+    "content": "![矩阵加法U800.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95U800.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵加法指令：从单元素原型到完整循环版.md",
+    "line": 479,
+    "content": "![矩阵加法U820.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95U820.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵加法指令：从单元素原型到完整循环版.md",
+    "line": 488,
+    "content": "![矩阵加法DA00.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA00.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵加法指令：从单元素原型到完整循环版.md",
+    "line": 497,
+    "content": "![矩阵加法DA10.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA10.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2矩阵加法指令：从单元素原型到完整循环版.md",
+    "line": 506,
+    "content": "![矩阵加法DA20.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA20.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D5XX减法指令.md",
+    "line": 94,
+    "content": "![TEC2_CD_D5XX_D900_Check.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D5XX_D900_Check.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D5XX减法指令.md",
+    "line": 108,
+    "content": "![TEC2_CD_D5XX_U800_Loader.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D5XX_U800_Loader.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D5XX减法指令.md",
+    "line": 146,
+    "content": "![TEC2_CD_D5XX_U820_Test.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D5XX_U820_Test.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D5XX减法指令.md",
+    "line": 152,
+    "content": "![TEC2_CD_D5XX_DA00_Result.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D5XX_DA00_Result.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D5XX减法指令.md",
+    "line": 185,
+    "content": "![TEC2_CD_D5XX_Sub_Dir_Error.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D5XX_Sub_Dir_Error.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D8XX立即数传送指令.md",
+    "line": 88,
+    "content": "![TEC2_CD_D8XX_D940_Check.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D8XX_D940_Check.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D8XX立即数传送指令.md",
+    "line": 102,
+    "content": "![TEC2_CD_D8XX_U800_Loader.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D8XX_U800_Loader.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D8XX立即数传送指令.md",
+    "line": 135,
+    "content": "![TEC2_CD_D8XX_U840_Test.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D8XX_U840_Test.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：D8XX立即数传送指令.md",
+    "line": 141,
+    "content": "![TEC2_CD_D8XX_DA10_Result.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_D8XX_DA10_Result.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：E1条件转移指令.md",
+    "line": 101,
+    "content": "![TEC2_CD_E5_U800_Loader.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U800_Loader.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：E1条件转移指令.md",
+    "line": 134,
+    "content": "![TEC2_CD_E5_U820_Test.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U820_Test.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：E1条件转移指令.md",
+    "line": 140,
+    "content": "![TEC2_CD_E5_Equality_Result.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_Equality_Result.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：E1条件转移指令.md",
+    "line": 166,
+    "content": "![TEC2_CD_E5_U820_Non_Equality_Test.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U820_Non_Equality_Test.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：E1条件转移指令.md",
+    "line": 172,
+    "content": "![TEC2_CD_E5_Non_Equality_Result.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_Non_Equality_Result.webp)"
+  },
+  {
+    "file": "public\\notes\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\Lab+Course-design\\TEC-2课程设计：E1条件转移指令.md",
+    "line": 199,
+    "content": "![TEC2_CD_E5_E101_Abs_Addr_Failure.webp](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_E101_Abs_Addr_Failure.webp)"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 64,
+    "content": "已导入为 3D 地球 `sc_map.webp` 等文件。参考素材已在首页星球中使用。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 68,
+    "content": "| 大陆底色贴图 | ✅ | `sc_map.webp` |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 69,
+    "content": "| 法线贴图 | ✅ | `sc_normal_map.webp` |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 70,
+    "content": "| 法线贴图（备用） | ✅ | `sc_normal_map1.webp` |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 71,
+    "content": "| 置换贴图 | ✅ | `sc_displacement_map.webp` |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 73,
+    "content": "> 存放位置：`地图插件/sc-datav-main/src/assets/sc_*.png`"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 85,
+    "content": "| `master.webp` | ✅ | 松果书屋全景主视角 |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 86,
+    "content": "| `left-shelf.webp` | ✅ | 左侧书架特写 |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 87,
+    "content": "| `center-desk.webp` | ✅ | 中央书桌区域 |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 88,
+    "content": "| `travel-zone.webp` | ✅ | 旅行主题区域 |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 89,
+    "content": "| `right-shelf.webp` | ✅ | 右侧书架特写 |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\02_楼阁 (页面与开发)\\视觉资产清单.md",
+    "line": 90,
+    "content": "| `scroll-zone.webp` | ✅ | 卷轴/地图区域 |"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\04_秘术 (技术札记)\\01_首页\\海洋Shader：三贴图混合与海岸泡沫.md",
+    "line": 26,
+    "content": "- `ocean_albedo.webp` — 海洋基础色"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\04_秘术 (技术札记)\\01_首页\\海洋Shader：三贴图混合与海岸泡沫.md",
+    "line": 27,
+    "content": "- `ocean_noise.webp` — 水面波纹噪声"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\04_秘术 (技术札记)\\01_首页\\海洋Shader：三贴图混合与海岸泡沫.md",
+    "line": 28,
+    "content": "- `ocean_foam_mask.webp` — 海岸泡沫遮罩"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\04_秘术 (技术札记)\\02_笔记图谱\\日夜主题联动：localStorage跨页面无闪烁换肤.md",
+    "line": 66,
+    "content": "大厅页使用原生高清原画——`Celestial-Sands-Field-Light.webp`（日间）和 `Celestial-Sands-Field-Dark.webp`（夜间），弃用反色滤镜，原画画质无损。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\04_秘术 (技术札记)\\02_笔记图谱\\日夜主题联动：localStorage跨页面无闪烁换肤.md",
+    "line": 68,
+    "content": "笔记阅读页使用专属壁纸——`note-reading-light.webp`（日间暖沙）和 `note-reading-dark.webp`（夜间星轨）。夜间模式下配合软渐变遮罩（40%~60% 遮蔽度），隐藏强对比干扰的同时保留星尘与图纸隐现细节。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\书本项目节点.md",
+    "line": 78,
+    "content": "const path = getAssetPath('mapbook', 'hover'); // → /assets/blog/object/mapbook/hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页空间长廊重构方案v0.2.md",
+    "line": 86,
+    "content": "* 使用 [bg-hallway.webp](file:///d:/Yhx06/Documents/全栈学习模板/个人博客网站/personal-blog/src/assets/images/blog/bg-hallway.webp) 作为背景图。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 28,
+    "content": "Start[\"/blog 页面入口\"] -->|载入主背景 bg-main.webp| Overview[\"全景总览 (Overview Scene)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 30,
+    "content": "Overview -->|点击左侧/屋内热区| Indoor[\"松果屋内：碎叶符纸区 (bg-wall.webp)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 31,
+    "content": "Overview -->|点击右侧/屋外热区| Outdoor[\"叶间书林：灵木卷轴区 (bg-fores.webp)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 34,
+    "content": "Leaves[\"悬挂符纸 (leaf-green.webp / leaf-gold.webp)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 35,
+    "content": "Leaves -->|点击符纸| ShortRead[\"展开短札 (scroll-open.webp 面板)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 39,
+    "content": "Scrolls[\"挂树卷轴 (scroll-bamboo.webp / scroll-jade.webp)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 40,
+    "content": "Scrolls -->|点击卷轴| ScrollList[\"展示文章列表 (scroll-open.webp 面板)\"]"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 49,
+    "content": "- **背景贴图**：`bg-main.webp`。展现松果屋与森林相交融的完整画卷。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 55,
+    "content": "- **背景贴图**：`bg-wall.webp`（古木墙壁与暖光窗台）。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 58,
+    "content": "- `leaf-green.webp`（普通短札）：对应随笔感悟、生活小碎屑、建站记录日记。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 59,
+    "content": "- `leaf-gold.webp`（精选短札）：对应置顶想法、最近更新或屋主的座右铭。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 60,
+    "content": "- **动态效果**：悬停时叶片微微发光、在风中摇曳摆动（使用 Framer Motion `rotate` 与 `scale` 动效），点击后直接以**展开的卷轴面板**（`scroll-open.webp`）作为背景弹出，加载并阅读这篇短札内容。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 64,
+    "content": "- **背景贴图**：`bg-fores.webp`（巨树枝桠与深绿夜林）。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 67,
+    "content": "- `scroll-bamboo.webp`（竹简长文）：代表技术总结、建站指南、前端实验项目等硬核造物。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 68,
+    "content": "- `scroll-jade.webp`（玉简专题）：代表 Obsidian 知识库整理、系统性编译原理、代号《织墨》等设定文档。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 69,
+    "content": "- **动态效果**：鼠标移近时卷轴上下浮动、发生轻微物理晃动。点击卷轴，会在屏幕中央横向拉开**卷轴面板**（`scroll-open.webp`）。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 82,
+    "content": "import bgMain from '../assets/images/blog/bg-main.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 83,
+    "content": "import bgWall from '../assets/images/blog/bg-wall.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 84,
+    "content": "import bgFores from '../assets/images/blog/bg-fores.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 85,
+    "content": "import leafGreen from '../assets/images/blog/leaf-green.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 86,
+    "content": "import leafGold from '../assets/images/blog/leaf-gold.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 87,
+    "content": "import scrollBamboo from '../assets/images/blog/scroll-bamboo.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 88,
+    "content": "import scrollJade from '../assets/images/blog/scroll-jade.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 89,
+    "content": "import scrollOpen from '../assets/images/blog/scroll-open.webp';"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 98,
+    "content": "- 使用 `scroll-open.webp` 作为 Modal 的羊皮纸底图。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 103,
+    "content": "- 移除已经冗余的 `BookFlipUI` 引用（因为我们有了更符合设定且可容纳任意内容的 `scroll-open.webp` 卷轴弹出面板）。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\博客页重制说明书v0.1.md",
+    "line": 127,
+    "content": "- 测试点击符纸或卷轴时，`scroll-open.webp` 卷轴展开的平滑过渡动画，以及文章列表与 Markdown 渲染字体的易读性。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\右上角折叠式交互“游园星图”方案.md",
+    "line": 39,
+    "content": "* **背景设计**：设计一幅融合中世纪天文占星图、星座连线、暗金墨水与暗夜靛蓝的羊皮纸贴图（`bg-minimap.webp`）作为小地图水印背景（透明度 0.15），呈现复古法阵实感。"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\右上角折叠式交互“游园星图”方案.md",
+    "line": 62,
+    "content": "#### [NEW] [bg-minimap.webp](file:///d:/Yhx06/Documents/全栈学习模板/个人博客网站/personal-blog/src/assets/images/blog/bg-minimap.webp)"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 6,
+    "content": "mb_c.pngib_h.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 19,
+    "content": "items/mapbook/closed.pngitems/mapbook/hover.pngitems/mapbook/open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 25,
+    "content": "travel-mapbook-closed.pngtravel-mapbook-hover.pngtravel-mapbook-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 41,
+    "content": "travel-mapbook-closed.pngtravel-mapbook-hover.pngtravel-mapbook-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 55,
+    "content": "closed.pnghover.pngopen.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 61,
+    "content": "/items/mapbook/closed.png/items/mapbook/hover.png/items/mapbook/open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 71,
+    "content": "obsidian-index-book-closed.pngobsidian-index-book-hover.pngobsidian-index-book-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 85,
+    "content": "closed.pnghover.pngopen.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 91,
+    "content": "/items/index-book/closed.png/items/index-book/hover.png/items/index-book/open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 101,
+    "content": "fantasy-scroll-rolled.pngfantasy-scroll-hover.pngfantasy-scroll-half-open.pngfantasy-scroll-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 115,
+    "content": "rolled.pnghover.pnghalf.pngopen.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 121,
+    "content": "/items/scroll/rolled.png/items/scroll/hover.png/items/scroll/half.png/items/scroll/open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 131,
+    "content": "mechanism-book-closed.pngmechanism-book-hover.pngmechanism-book-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 145,
+    "content": "closed.pnghover.pngopen.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 151,
+    "content": "/items/mech-book/closed.png/items/mech-book/hover.png/items/mech-book/open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 161,
+    "content": "archive-drawer-closed.pngarchive-drawer-hover.pngarchive-drawer-open.pngarchive-cards-stack.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 175,
+    "content": "closed.pnghover.pngopen.pngcards.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 181,
+    "content": "/items/drawer/closed.png/items/drawer/hover.png/items/drawer/open.png/items/drawer/cards.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 191,
+    "content": "library-pass-front.pnglibrary-pass-hover.pnglibrary-pass-back.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 205,
+    "content": "front.pnghover.pngback.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 211,
+    "content": "/items/pass/front.png/items/pass/hover.png/items/pass/back.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 221,
+    "content": "frog-librarian-reading.pngfrog-librarian-map.pngfrog-librarian-look-up.pngfrog-librarian-guide.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 235,
+    "content": "read.pngmap.pnglook.pngguide.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 241,
+    "content": "/items/frog/read.png/items/frog/map.png/items/frog/look.png/items/frog/guide.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 257,
+    "content": "tooltip-paper-small.pngtooltip-paper-wide.pngwooden-label-small.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 271,
+    "content": "paper-s.pngpaper-w.pngwood-s.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 277,
+    "content": "/items/tooltip/paper-s.png/items/tooltip/paper-w.png/items/tooltip/wood-s.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 287,
+    "content": "article-card-single.pngarticle-card-stack.pngindex-card-blank.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 301,
+    "content": "single.pngstack.pngblank.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 307,
+    "content": "/items/card/single.png/items/card/stack.png/items/card/blank.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 325,
+    "content": "tech.pngnotes.pnglearn.pngproj.pngessay.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 331,
+    "content": "/items/bookmark/tech.png/items/bookmark/notes.png/items/bookmark/learn.png/items/bookmark/proj.png/items/bookmark/essay.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 343,
+    "content": "master.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 344,
+    "content": "left-shelf.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 345,
+    "content": "center-desk.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 346,
+    "content": "travel-zone.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 347,
+    "content": "right-shelf.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 348,
+    "content": "scroll-zone.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 352,
+    "content": "closed.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 353,
+    "content": "hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 354,
+    "content": "open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 357,
+    "content": "closed.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 358,
+    "content": "hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 359,
+    "content": "open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 362,
+    "content": "rolled.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 363,
+    "content": "hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 364,
+    "content": "half.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 365,
+    "content": "open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 368,
+    "content": "closed.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 369,
+    "content": "hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 370,
+    "content": "open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 373,
+    "content": "closed.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 374,
+    "content": "hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 375,
+    "content": "open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 376,
+    "content": "cards.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 379,
+    "content": "front.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 380,
+    "content": "hover.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 381,
+    "content": "back.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 384,
+    "content": "read.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 385,
+    "content": "map.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 386,
+    "content": "look.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 387,
+    "content": "guide.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 390,
+    "content": "paper-s.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 391,
+    "content": "paper-w.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 392,
+    "content": "wood-s.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 395,
+    "content": "single.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 396,
+    "content": "stack.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 397,
+    "content": "blank.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 400,
+    "content": "tech.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 401,
+    "content": "notes.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 402,
+    "content": "learn.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 403,
+    "content": "proj.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 404,
+    "content": "essay.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 418,
+    "content": "master: \"/images/blog/interior/master.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 419,
+    "content": "leftShelf: \"/images/blog/interior/left-shelf.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 420,
+    "content": "centerDesk: \"/images/blog/interior/center-desk.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 421,
+    "content": "travelZone: \"/images/blog/interior/travel-zone.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 422,
+    "content": "rightShelf: \"/images/blog/interior/right-shelf.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 423,
+    "content": "scrollZone: \"/images/blog/interior/scroll-zone.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 427,
+    "content": "closed: \"/images/blog/items/mapbook/closed.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 428,
+    "content": "hover: \"/images/blog/items/mapbook/hover.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 429,
+    "content": "open: \"/images/blog/items/mapbook/open.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 432,
+    "content": "closed: \"/images/blog/items/index-book/closed.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 433,
+    "content": "hover: \"/images/blog/items/index-book/hover.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 434,
+    "content": "open: \"/images/blog/items/index-book/open.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 437,
+    "content": "rolled: \"/images/blog/items/scroll/rolled.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 438,
+    "content": "hover: \"/images/blog/items/scroll/hover.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 439,
+    "content": "half: \"/images/blog/items/scroll/half.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\交互物件命名规则更新.md",
+    "line": 440,
+    "content": "open: \"/images/blog/items/scroll/open.webp\","
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 45,
+    "content": "travel-mapbook-closed.pngtravel-mapbook-hover.pngtravel-mapbook-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 80,
+    "content": "obsidian-index-book-closed.pngobsidian-index-book-hover.pngobsidian-index-book-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 116,
+    "content": "fantasy-scroll-rolled.pngfantasy-scroll-hover.pngfantasy-scroll-half-open.pngfantasy-scroll-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 152,
+    "content": "mechanism-book-closed.pngmechanism-book-hover.pngmechanism-book-open.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 189,
+    "content": "archive-drawer-closed.pngarchive-drawer-hover.pngarchive-drawer-open.pngarchive-cards-stack.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 226,
+    "content": "library-pass-front.pnglibrary-pass-hover.pnglibrary-pass-back.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 266,
+    "content": "frog-librarian-reading.pngfrog-librarian-map.pngfrog-librarian-look-up.pngfrog-librarian-guide.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 300,
+    "content": "category-bookmark-tech.pngcategory-bookmark-notes.pngcategory-bookmark-learning.pngcategory-bookmark-projects.pngcategory-bookmark-essays.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 315,
+    "content": "tooltip-paper-small.pngtooltip-paper-wide.pngwooden-label-small.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 331,
+    "content": "article-card-single.pngarticle-card-stack.pngindex-card-blank.webp"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 408,
+    "content": "博客页/  松果书屋设计素材/    内部场景图/      pinecone-interior-master.webp      pinecone-left-shelf-closeup.webp      pinecone-center-desk-closeup.webp      pinecone-travel-zone-closeup.webp      pinecone-right-shelf-closeup.webp      pinecone-scroll-zone-closeup.webp    交互物件/      地图册/      节点索引册/      世界观卷轴/      机关技术书/      档案抽屉/      借阅证/      青蛙馆长/      书签与纸卡/"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果书屋设计素材\\松果书屋交互素材清单 v1.md",
+    "line": 418,
+    "content": "const interactiveItems = [  {    id: \"travel-mapbook\",    title: \"旅行地图册\",    type: \"book\",    zone: \"travel\",    assets: {      default: \"/images/blog-items/travel-mapbook-closed.webp\",      hover: \"/images/blog-items/travel-mapbook-hover.webp\",      open: \"/images/blog-items/travel-mapbook-open.webp\"    }  },  {    id: \"obsidian-index-book\",    title: \"节点索引册\",    type: \"notebook\",    zone: \"leftShelf\",    assets: {      default: \"/images/blog-items/obsidian-index-book-closed.webp\",      hover: \"/images/blog-items/obsidian-index-book-hover.webp\",      open: \"/images/blog-items/obsidian-index-book-open.webp\"    }  },  {    id: \"fantasy-scroll\",    title: \"旧地图卷轴\",    type: \"scroll\",    zone: \"scrollCorner\",    assets: {      default: \"/images/blog-items/fantasy-scroll-rolled.webp\",      hover: \"/images/blog-items/fantasy-scroll-hover.webp\",      open: \"/images/blog-items/fantasy-scroll-open.webp\"    }  }];"
+  },
+  {
+    "file": "public\\notes\\02_丹炉间（项目区）\\松果屋·博客\\99_遗迹 (历史陈迹)\\博客页-废弃方案\\松果灵感书屋.md",
+    "line": 10,
+    "content": "![image_插画小青蛙呱呱呱呱呱。 卡通头像..._2 1.webp](/notes/attachments/attachments/02_%E4%B8%B9%E7%82%89%E9%97%B4%EF%BC%88%E9%A1%B9%E7%9B%AE%E5%8C%BA%EF%BC%89/%E6%9D%BE%E6%9E%9C%E5%B1%8B%C2%B7%E5%8D%9A%E5%AE%A2/image_%E6%8F%92%E7%94%BB%E5%B0%8F%E9%9D%92%E8%9B%99%E5%91%B1%E5%91%B1%E5%91%B1%E5%91%B1%E5%91%B1%E3%80%82%20%E5%8D%A1%E9%80%9A%E5%A4%B4%E5%83%8F..._2%201.webp)"
+  },
+  {
+    "file": "README.md",
+    "line": 67,
+    "content": "![浮生道途屿](./images/about_me_rpg.webp)"
+  },
+  {
+    "file": "README.md",
+    "line": 70,
+    "content": "![环形菜单展开](./images/about_me_rpg_menu.webp)"
+  },
+  {
+    "file": "scripts\\analyze-vault-issues.mjs",
+    "line": 108,
+    "content": "const uniqueRawImages = [...new Set(rawImages)].filter(img => img.endsWith('.jpg') || img.endsWith('.png'));"
+  },
+  {
+    "file": "scripts\\analyze-vault-issues.mjs",
+    "line": 114,
+    "content": "const uniqueStyledImages = [...new Set(styledImages)].filter(img => img.endsWith('.jpg') || img.endsWith('.png'));"
+  },
+  {
+    "file": "scripts\\analyze_png_usage.mjs",
+    "line": 16,
+    "content": "if (['.png', '.jpg', '.jpeg', '.webp', '.gif', '.ico', '.pdf', '.zip'].includes(ext)) return;"
+  },
+  {
+    "file": "scripts\\analyze_png_usage.mjs",
+    "line": 20,
+    "content": "if (content.toLowerCase().includes('.png')) {"
+  },
+  {
+    "file": "scripts\\analyze_png_usage.mjs",
+    "line": 23,
+    "content": "if (line.toLowerCase().includes('.png')) {"
+  },
+  {
+    "file": "scripts\\analyze_png_usage.mjs",
+    "line": 53,
+    "content": "console.log(`Found ${pngUsages.length} references to '.png' across files:`);"
+  },
+  {
+    "file": "scripts\\analyze_png_usage.mjs",
+    "line": 55,
+    "content": "console.log(`Unique files containing '.png': ${filesSet.size}`);"
+  },
+  {
+    "file": "scripts\\build-graph.mjs",
+    "line": 230,
+    "content": "// Use lookbehind to avoid matching ![[image.webp]]"
+  },
+  {
+    "file": "scripts\\build-graph.mjs",
+    "line": 317,
+    "content": "const IMAGE_EXTENSIONS = new Set(['.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp']);"
+  },
+  {
+    "file": "scripts\\build-graph.mjs",
+    "line": 396,
+    "content": "// 1. Process Obsidian-style image links: ![[image.webp]] or ![[image.webp|width]]"
+  },
+  {
+    "file": "scripts\\cleanup-and-restore.mjs",
+    "line": 378,
+    "content": "if (imgFile && (imgFile.endsWith('.jpg') || imgFile.endsWith('.png'))) {"
+  },
+  {
+    "file": "scripts\\consolidate-galleries-groq.mjs",
+    "line": 74,
+    "content": "if (imgFile && (imgFile.endsWith('.jpg') || imgFile.endsWith('.png') || imgFile.endsWith('.jpeg'))) {"
+  },
+  {
+    "file": "scripts\\consolidate-galleries.mjs",
+    "line": 48,
+    "content": "if (imgFile && (imgFile.endsWith('.jpg') || imgFile.endsWith('.png'))) {"
+  },
+  {
+    "file": "scripts\\fix-images-paths.mjs",
+    "line": 31,
+    "content": "} else if (entry.isFile() && (entry.name.endsWith('.jpg') || entry.name.endsWith('.png'))) {"
+  },
+  {
+    "file": "scripts\\fix-remaining-images.mjs",
+    "line": 28,
+    "content": "suffix: '.png',"
+  },
+  {
+    "file": "scripts\\measure-alpha-bounds.mjs",
+    "line": 9,
+    "content": "console.error('Usage: node scripts/measure-alpha-bounds.mjs <image.webp> [...more.webp]');"
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 24,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter6_语义分析\\\\我的答案图片\\\\Ch6_属性文法依赖图_Ex6.13_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 28,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\scroll-open.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 32,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\pinecone-observatory-bg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 36,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\section-01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 40,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 44,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\archive-drawer.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 48,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\ocean-map.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 52,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\section-02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 56,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 60,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_about.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 66,
+    "content": "\"path\": \"images\\\\about_me_rpg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 71,
+    "content": "\"path\": \"images\\\\about_me_rpg_menu.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 76,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.12_正规式转NFA与DFA_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 81,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.12_正规式转NFA与DFA_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 86,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.14_子集构造_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 91,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.14_子集构造_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 96,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.16_DFA状态最小化_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 101,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.16_DFA状态最小化_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 106,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.1_正规式构造_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 111,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.1_正规式构造_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 116,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.2_正规式语言描述_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 121,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.2_正规式语言描述_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 126,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.9_DFA构造_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 131,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\原题图片\\\\Ex2.9_DFA构造_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 136,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\我的答案图片\\\\Ex2.12_正规式转NFA与DFA_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 141,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\我的答案图片\\\\Ex2.14_子集构造_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 146,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\我的答案图片\\\\Ex2.16_DFA状态最小化_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 151,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\我的答案图片\\\\Ex2.1_正规式构造_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 156,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\我的答案图片\\\\Ex2.2_正规式语言描述_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 161,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter2_词法分析\\\\我的答案图片\\\\Ex2.9_DFA构造_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 166,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.1_无二义性文法构造_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 171,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.1_无二义性文法构造_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 176,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.20_正规式与文法等价转换_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 181,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.20_正规式与文法等价转换_方法说明_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 186,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.20_正规式与文法等价转换_方法说明_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 191,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.20_正规式与文法等价转换_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 196,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.2_二义性判定_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 201,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.2_二义性判定_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 206,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.6_LISP表达式推导_原题_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 211,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.6_LISP表达式推导_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 216,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.6_LISP表达式推导_标准答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 221,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\原题图片\\\\Ex3.6_LISP表达式推导_标准答案_03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 226,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\我的答案图片\\\\Ex3.1_无二义性文法构造_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 231,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\我的答案图片\\\\Ex3.20_正规式与文法等价转换_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 236,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\我的答案图片\\\\Ex3.20_正规式与文法等价转换_我的答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 241,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\我的答案图片\\\\Ex3.2_二义性判定_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 246,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\我的答案图片\\\\Ex3.6_LISP表达式推导_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 251,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter3_CFG与语法分析基础\\\\我的答案图片\\\\Ex3.6_LISP表达式推导_我的答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 256,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_FIRST_FOLLOW_LL1分析表.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 261,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_LL1_Ex4.21_原题.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 266,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_LL1_Ex4.21_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 271,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_LL1分析过程追踪_Ex4.5_原题.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 276,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_LL1分析过程追踪_Ex4.5_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 281,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_LL1综合题_Ex4.8_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 286,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_LL1综合题_Ex4.8_标准答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 291,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_Practice_提取左因子_原题.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 296,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_Practice_提取左因子_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 301,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_Practice_消除左递归_原题.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 306,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\原题图片\\\\Ch4_Practice_消除左递归_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 311,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_FIRST_FOLLOW_LL1分析表_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 316,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 321,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 326,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 331,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_04.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 336,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1综合题_Ex4.8_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 341,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1综合题_Ex4.8_我的答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 346,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter4_自顶向下分析\\\\我的答案图片\\\\Ch4_LL1综合题_Ex4.8_我的答案_03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 351,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\原题图片\\\\Ch5_LR0_DFA_SLR分析表_Ex5.7.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 356,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\原题图片\\\\Ch5_SLR分析与LR0冲突_空产生式文法_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 361,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\原题图片\\\\Ch5_SLR分析与LR0冲突_空产生式文法_标准答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 366,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\我的答案图片\\\\Ch5_SLR分析与LR0冲突_空产生式文法_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 371,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\我的答案图片\\\\Ch5_SLR分析与LR0冲突_空产生式文法_我的答案_02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 376,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\我的答案图片\\\\Ch5_SLR分析与LR0冲突_空产生式文法_我的答案_03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 381,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\我的答案图片\\\\Ch5_SLR综合题_括号文法_我的答案_DFA.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 386,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter5_自底向上分析\\\\我的答案图片\\\\Ch5_SLR综合题_括号文法_我的答案_Table.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 391,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter6_语义分析\\\\原题图片\\\\Ch6_属性文法_二叉搜索树有序性判定_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 396,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter6_语义分析\\\\原题图片\\\\Ch6_属性文法_表达式后缀式转换_标准答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 401,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter6_语义分析\\\\我的答案图片\\\\Ch6_属性文法_二叉搜索树有序性判定_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 406,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter6_语义分析\\\\我的答案图片\\\\Ch6_属性文法_表达式后缀式转换_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 411,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\编译原理\\\\05_解题套路与例题\\\\Chapter6_语义分析\\\\我的答案图片\\\\Ch6_属性文法依赖图_Ex6.13_我的答案_01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 416,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\01_计算机系统概述与冯诺依曼结构\\\\assets\\\\Week_01_02_IAS数据字与指令字格式.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 421,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\01_计算机系统概述与冯诺依曼结构\\\\assets\\\\Week_01_02_IAS计算机结构图.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 426,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\01_计算机系统概述与冯诺依曼结构\\\\assets\\\\Week_01_02_现代计算机硬件层级图.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 431,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\嵌入式\\\\Pasted image 20260524233212.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 436,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\嵌入式\\\\Pasted image 20260524233312.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 441,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\D900 查看写回 ADDR1 版本微程序代码.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 446,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\D900截图.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 451,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\DA00 查看运行结果.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 456,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\DA00截图.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 461,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D5XX_D900_Check.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 466,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D5XX_DA00_Result.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 471,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D5XX_Sub_Dir_Error.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 476,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D5XX_U800_Loader.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 481,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D5XX_U820_Test.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 486,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D8XX_D940_Check.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 491,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D8XX_DA10_Result.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 496,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D8XX_U800_Loader.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 501,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_D8XX_U840_Test.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 506,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_E5_E101_Abs_Addr_Failure.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 511,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_E5_Equality_Result.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 516,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_E5_Non_Equality_Result.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 521,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_E5_U800_Loader.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 526,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_E5_U820_Non_Equality_Test.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 531,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\TEC2_CD_E5_U820_Test.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 536,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\U800截图.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 541,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\U820 查看测试程序及相关指令.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 546,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\U820截图.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 551,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵传送D980.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 556,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵传送DA00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 561,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵传送DA30.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 566,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵传送U800.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 571,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵传送U840.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 576,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵加法D900.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 581,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵加法DA00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 586,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵加法DA10.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 591,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵加法DA20.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 596,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵加法U800.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 601,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\01_藏经阁（知识库）\\\\格物院（课程与学科）\\\\计算机组成原理\\\\矩阵加法U820.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 606,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\02_丹炉间（项目区）\\\\松果屋·博客\\\\image_插画小青蛙呱呱呱呱呱。 卡通头像..._2 1.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 611,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\pi_gesture_cpu_temp_fps.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 616,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\pi_gesture_skip_vs_fps.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 621,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\pi_gesture_skip_vs_loop.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 626,
+    "content": "\"path\": \"public\\\\notes\\\\attachments\\\\attachments\\\\pi_gesture_skip_vs_temp_cpu.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 631,
+    "content": "\"path\": \"src\\\\assets\\\\backgrounds\\\\hero-map-background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 636,
+    "content": "\"path\": \"src\\\\assets\\\\backgrounds\\\\magical_underwater_aquarium_fantasy_scene.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 641,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\Astrolabe-Background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 646,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\Celestial-Sands-Field-Dark.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 651,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\Celestial-Sands-Field-Light.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 656,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\Celestial-Sands-Field.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 661,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\note-reading-dark.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 666,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\note-reading-light.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 671,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\pinecone-archive-bg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 676,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\atlas\\\\pinecone-observatory-bg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 681,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\bilibili.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 686,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\archive-drawer.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 691,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 696,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\drawer-stack01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 701,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\drawer-stack02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 706,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\drawer.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 711,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\archive\\\\note-box.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 716,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\bg-hallway.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 721,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\exterior-fog-noise.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 726,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\exterior-house-main.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 731,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\exterior-house.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 736,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\exterior-mask-glow.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 741,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\exterior-platform-foreground.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 746,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\exterior-sky-bg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 751,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\frog.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 756,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\frog01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 761,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\frogg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 766,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\exterior\\\\froggg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 771,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\indoor\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 776,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\indoor\\\\leaf-gold.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 781,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\indoor\\\\leaf-green.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 786,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\center-desk.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 791,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\left-shelf.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 796,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\left-shelf01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 801,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\left-shelf02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 806,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\master.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 811,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\right-shelf.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 816,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\right-shelf01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 821,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\scroll-zone.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 826,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\scroll-zone01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 831,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\travel-zone.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 836,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\interior\\\\travel-zone00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 841,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\junction\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 846,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\outdoor\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 851,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\outdoor\\\\scroll-bamboo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 856,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\outdoor\\\\scroll-jade.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 861,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\overview\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 866,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\mapbook\\\\source.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 871,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\mapbook\\\\source00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 876,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\mapbook\\\\source01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 881,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\notes\\\\notes001.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 886,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\notes\\\\source.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 891,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\notes\\\\stack-old.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 896,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\proto\\\\notes\\\\stack.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 901,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\blueprint.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 906,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\drawer.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 911,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\map-book.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 916,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\minimap-background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 921,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\note-box.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 926,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\ocean-map.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 931,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\parchment-reader.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 936,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\scroll-open.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 941,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\scroll-open01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 946,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\scroll-open02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 951,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\shared\\\\scroll.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 956,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\travel\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 961,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\travel\\\\map-cutout.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 966,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\travel\\\\map-open.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 971,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\travel\\\\map-scroll.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 976,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\travel\\\\travel-map.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 981,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\travel\\\\travel-scroll.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 986,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\workshop\\\\astrolabe.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 991,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\workshop\\\\background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 996,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\workshop\\\\blueprint-map.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1001,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\workshop\\\\potions.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1006,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\workshop\\\\workshop-blueprint-old.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1011,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\blog\\\\workshop\\\\workshop-scroll-old.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1016,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\card.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1021,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\card1.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1026,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\cloudmusic.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1031,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\contact_bg.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1036,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\frog01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1041,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\frog02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1046,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\glowing_lotus.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1051,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\lily_pad.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1056,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\section-01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1061,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\section-02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1066,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\section-03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1071,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\contact\\\\stone_lantern.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1076,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\github.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1081,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\card-about.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1086,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\card-city.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1091,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\card-desert.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1096,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\card-forest.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1101,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\card-ocean.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1106,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\card-snow.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1111,
+    "content": "\"path\": \"src\\\\assets\\\\images\\\\home\\\\hero-map-background.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1116,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\biomes\\\\desert_rock_albedo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1121,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\biomes\\\\desert_sand_albedo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1126,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\biomes\\\\forest_ground_albedo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1131,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\biomes\\\\leaf_canopy_albedo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1136,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\biomes\\\\snow_albedo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1141,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_about.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1146,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_atlas.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1151,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1156,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1161,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city01.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1166,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city02.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1171,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_city03.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1176,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_desert.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1181,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_desert.webp (2).png\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1186,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_desert.webp (3).png\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1191,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_desert00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1196,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_forest (2).png\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1201,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_forest.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1206,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_green.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1211,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_snow (2).png\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1216,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_snow (3).png\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1221,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_snow.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1226,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\continents\\\\continent_snow00.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1231,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\ocean\\\\ocean_albedo.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1236,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\ocean\\\\ocean_foam_mask.webp\","
+  },
+  {
+    "file": "scripts\\png_scan_report.json",
+    "line": 1241,
+    "content": "\"path\": \"src\\\\assets\\\\textures\\\\ocean\\\\ocean_noise.webp\","
+  },
+  {
+    "file": "scripts\\process-all-inbox.mjs",
+    "line": 82,
+    "content": "// 1. Match Obsidian Wikilink image: ![[image.webp]]"
+  },
+  {
+    "file": "scripts\\retrofit-carousels.mjs",
+    "line": 26,
+    "content": "if (['.png', '.jpg', '.jpeg', '.webp', '.gif'].includes(ext)) {"
+  },
+  {
+    "file": "scripts\\retrofit-carousels.mjs",
+    "line": 105,
+    "content": "// 1. Match Obsidian Wikilink image: ![[image.webp]]"
+  },
+  {
+    "file": "scripts\\scan-links.mjs",
+    "line": 49,
+    "content": "// We ignore test_img1.png/test_img2.webp since they are image attachments, not notes"
+  },
+  {
+    "file": "scripts\\scan-links.mjs",
+    "line": 50,
+    "content": "if (!exists && !originalLink.endsWith('.png') && !originalLink.endsWith('.jpg') && !originalLink.endsWith('.jpeg')) {"
+  },
+  {
+    "file": "scripts\\scan_png_assets.mjs",
+    "line": 20,
+    "content": "if (file.name.toLowerCase().endsWith('.png')) {"
+  },
+  {
+    "file": "scripts\\scan_png_assets.mjs",
+    "line": 56,
+    "content": "const top10 = [...webpFiles]"
+  },
+  {
+    "file": "src\\components\\Animations\\Marquee.jsx",
+    "line": 4,
+    "content": "import githubAvatar from '../../assets/images/github.webp';"
+  },
+  {
+    "file": "src\\components\\Animations\\Marquee.jsx",
+    "line": 5,
+    "content": "import bilibiliAvatar from '../../assets/images/bilibili.webp';"
+  },
+  {
+    "file": "src\\components\\Animations\\Marquee.jsx",
+    "line": 6,
+    "content": "import cloudmusicAvatar from '../../assets/images/cloudmusic.webp';"
+  },
+  {
+    "file": "src\\components\\GraphView\\GraphView.css",
+    "line": 6,
+    "content": "background-image: url('../../assets/images/atlas/Astrolabe-Background.webp');"
+  },
+  {
+    "file": "src\\components\\GraphView\\GraphView.css",
+    "line": 38,
+    "content": "background-image: url('../../assets/images/atlas/Astrolabe-Background.webp');"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\biomeConfig.js",
+    "line": 1,
+    "content": "import bgOcean from '../../../assets/images/home/card-ocean.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\biomeConfig.js",
+    "line": 2,
+    "content": "import bgForest from '../../../assets/images/home/card-forest.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\biomeConfig.js",
+    "line": 3,
+    "content": "import bgDesert from '../../../assets/images/home/card-desert.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\biomeConfig.js",
+    "line": 4,
+    "content": "import bgSnow from '../../../assets/images/home/card-snow.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\biomeConfig.js",
+    "line": 5,
+    "content": "import bgCity from '../../../assets/images/home/card-city.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\biomeConfig.js",
+    "line": 6,
+    "content": "import bgAbout from '../../../assets/images/home/card-about.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\ContinentPatch.jsx",
+    "line": 4,
+    "content": "import continentCityUrl from '../../../assets/textures/continents/continent_city.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\ContinentPatch.jsx",
+    "line": 5,
+    "content": "import continentDesertUrl from '../../../assets/textures/continents/continent_desert.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\ContinentPatch.jsx",
+    "line": 6,
+    "content": "import continentForestUrl from '../../../assets/textures/continents/continent_forest.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\ContinentPatch.jsx",
+    "line": 7,
+    "content": "import continentSnowUrl from '../../../assets/textures/continents/continent_snow.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\ContinentPatch.jsx",
+    "line": 8,
+    "content": "import continentAboutUrl from '../../../assets/textures/continents/continent_about.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\PlanetBase.jsx",
+    "line": 4,
+    "content": "import oceanAlbedoUrl from '../../../assets/textures/ocean/ocean_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\PlanetBase.jsx",
+    "line": 5,
+    "content": "import oceanFoamUrl from '../../../assets/textures/ocean/ocean_foam_mask.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\PlanetBase.jsx",
+    "line": 6,
+    "content": "import oceanNoiseUrl from '../../../assets/textures/ocean/ocean_noise.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\SurfaceTile.jsx",
+    "line": 4,
+    "content": "import desertSandUrl from '../../../assets/textures/biomes/desert_sand_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\SurfaceTile.jsx",
+    "line": 5,
+    "content": "import forestGroundUrl from '../../../assets/textures/biomes/forest_ground_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\SurfaceTile.jsx",
+    "line": 6,
+    "content": "import snowUrl from '../../../assets/textures/biomes/snow_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\VoxelMountain.jsx",
+    "line": 4,
+    "content": "import snowUrl from '../../../assets/textures/biomes/snow_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\VoxelRock.jsx",
+    "line": 4,
+    "content": "import desertRockUrl from '../../../assets/textures/biomes/desert_rock_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\BlogPlanet\\VoxelTree.jsx",
+    "line": 4,
+    "content": "import leafCanopyUrl from '../../../assets/textures/biomes/leaf_canopy_albedo.webp';"
+  },
+  {
+    "file": "src\\components\\HeroSection3D\\index.jsx",
+    "line": 8,
+    "content": "import heroMapBackground from '../../assets/images/home/hero-map-background.webp';"
+  },
+  {
+    "file": "src\\components\\Lanyard\\Lanyard.jsx",
+    "line": 19,
+    "content": "import frogImage from '../../assets/images/contact/frog01.webp';"
+  },
+  {
+    "file": "src\\components\\Lanyard\\Lanyard.jsx",
+    "line": 22,
+    "content": "import avatarImage from '../../assets/images/github.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 1,
+    "content": "import master from '../assets/images/blog/interior/master.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 2,
+    "content": "import leftShelf from '../assets/images/blog/interior/left-shelf.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 3,
+    "content": "import centerDesk from '../assets/images/blog/interior/center-desk.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 4,
+    "content": "import travelZone from '../assets/images/blog/interior/travel-zone.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 5,
+    "content": "import rightShelf from '../assets/images/blog/interior/right-shelf.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 6,
+    "content": "import scrollZone from '../assets/images/blog/interior/scroll-zone.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 7,
+    "content": "import exteriorSkyBg from '../assets/images/blog/exterior/exterior-sky-bg.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 8,
+    "content": "import exteriorHouseMain from '../assets/images/blog/exterior/exterior-house-main.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 9,
+    "content": "import exteriorPlatformForeground from '../assets/images/blog/exterior/exterior-platform-foreground.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 10,
+    "content": "import exteriorFrog from '../assets/images/blog/exterior/frogg.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 11,
+    "content": "import exteriorFrogGuide from '../assets/images/blog/exterior/frog.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 12,
+    "content": "import exteriorFrogLantern from '../assets/images/blog/exterior/froggg.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 13,
+    "content": "import notesSource from '../assets/images/blog/proto/notes/notes001.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 14,
+    "content": "import notesStack from '../assets/images/blog/proto/notes/stack.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 15,
+    "content": "import mapbookSource from '../assets/images/blog/proto/mapbook/source.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 18,
+    "content": "import bgMain from '../assets/images/blog/overview/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 19,
+    "content": "import bgWall from '../assets/images/blog/indoor/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 20,
+    "content": "import bgFores from '../assets/images/blog/outdoor/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 21,
+    "content": "import bgTravel from '../assets/images/blog/travel/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 22,
+    "content": "import bgArchive from '../assets/images/blog/archive/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 23,
+    "content": "import bgWorkshop from '../assets/images/blog/workshop/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 24,
+    "content": "import bgHallway from '../assets/images/blog/junction/background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 25,
+    "content": "import bgMinimap from '../assets/images/blog/shared/minimap-background.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 27,
+    "content": "import leafGreen from '../assets/images/blog/indoor/leaf-green.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 28,
+    "content": "import leafGold from '../assets/images/blog/indoor/leaf-gold.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 29,
+    "content": "import scrollBamboo from '../assets/images/blog/outdoor/scroll-bamboo.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 30,
+    "content": "import scrollJade from '../assets/images/blog/outdoor/scroll-jade.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 31,
+    "content": "import scrollOpen from '../assets/images/blog/shared/scroll-open.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 33,
+    "content": "import mapBook from '../assets/images/blog/shared/map-book.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 34,
+    "content": "import mapCutout from '../assets/images/blog/travel/map-cutout.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 35,
+    "content": "import mapOpen from '../assets/images/blog/travel/map-open.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 36,
+    "content": "import noteBox from '../assets/images/blog/shared/note-box.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 37,
+    "content": "import drawer from '../assets/images/blog/shared/drawer.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 38,
+    "content": "import blueprint from '../assets/images/blog/shared/blueprint.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 39,
+    "content": "import scroll from '../assets/images/blog/shared/scroll.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 40,
+    "content": "import mapScroll from '../assets/images/blog/travel/map-scroll.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 41,
+    "content": "import parchmentReader from '../assets/images/blog/shared/parchment-reader.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 42,
+    "content": "import oceanMap from '../assets/images/blog/shared/ocean-map.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 45,
+    "content": "import travelMap from '../assets/images/blog/travel/travel-map.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 46,
+    "content": "import travelScroll from '../assets/images/blog/travel/travel-scroll.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 47,
+    "content": "import archiveDrawer from '../assets/images/blog/archive/drawer.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 48,
+    "content": "import archiveNoteBox from '../assets/images/blog/archive/note-box.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 49,
+    "content": "import archiveIndexBg from '../assets/images/blog/archive/archive-drawer.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 50,
+    "content": "import archiveDrawerStack01 from '../assets/images/blog/archive/drawer-stack01.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 51,
+    "content": "import archiveDrawerStack02 from '../assets/images/blog/archive/drawer-stack02.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 52,
+    "content": "import workshopBlueprint from '../assets/images/blog/workshop/workshop-blueprint-old.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 53,
+    "content": "import workshopScroll from '../assets/images/blog/workshop/workshop-scroll-old.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 54,
+    "content": "import workshopBlueprintMap from '../assets/images/blog/workshop/blueprint-map.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 55,
+    "content": "import workshopPotions from '../assets/images/blog/workshop/potions.webp';"
+  },
+  {
+    "file": "src\\constants\\blogAssets.js",
+    "line": 56,
+    "content": "import workshopAstrolabe from '../assets/images/blog/workshop/astrolabe.webp';"
+  },
+  {
+    "file": "src\\global.d.ts",
+    "line": 3,
+    "content": "declare module '*.png';"
+  },
+  {
+    "file": "src\\pages\\About.jsx",
+    "line": 6,
+    "content": "import atlasArchiveBg from '../assets/images/atlas/pinecone-observatory-bg.webp';"
+  },
+  {
+    "file": "src\\pages\\About.jsx",
+    "line": 7,
+    "content": "import avatarImage from '../assets/images/github.webp';"
+  },
+  {
+    "file": "src\\pages\\Atlas.jsx",
+    "line": 11,
+    "content": "import atlasArchiveBgLight from '../assets/images/atlas/Celestial-Sands-Field-Light.webp';"
+  },
+  {
+    "file": "src\\pages\\Atlas.jsx",
+    "line": 12,
+    "content": "import atlasArchiveBgDark from '../assets/images/atlas/Celestial-Sands-Field-Dark.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 15,
+    "content": "import avatarImage from '../assets/images/github.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 18,
+    "content": "import stoneLanternImg from '../assets/images/contact/stone_lantern.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 19,
+    "content": "import glowingLotusImg from '../assets/images/contact/glowing_lotus.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 20,
+    "content": "import lilyPadImg from '../assets/images/contact/lily_pad.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 21,
+    "content": "import section01Img from '../assets/images/contact/section-01.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 22,
+    "content": "import section02Img from '../assets/images/contact/section-02.webp';"
+  },
+  {
+    "file": "src\\pages\\Contact.jsx",
+    "line": 23,
+    "content": "import section03Img from '../assets/images/contact/section-03.webp';"
+  },
+  {
+    "file": "src\\pages\\Home.jsx",
+    "line": 4,
+    "content": "import heroMapBackground from '../assets/images/home/hero-map-background.webp';"
+  },
+  {
+    "file": "src\\pages\\Note.jsx",
+    "line": 22,
+    "content": "import noteReadingBgLight from '../assets/images/atlas/note-reading-light.webp';"
+  },
+  {
+    "file": "src\\pages\\Note.jsx",
+    "line": 23,
+    "content": "import noteReadingBgDark from '../assets/images/atlas/note-reading-dark.webp';"
+  },
+  {
+    "file": "src\\vite-env.d.ts",
+    "line": 2,
+    "content": "declare module '*.png';"
+  }
+]

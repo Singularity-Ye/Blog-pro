@@ -19,8 +19,8 @@ import { encodeNotePath, safeDecodeNotePath, toNoteHref } from '../utils/notePat
 import { normalizeMarkdownMath } from '../utils/markdownMath';
 import MouseLeafDrift from '../components/MouseEffects/MouseLeafDrift';
 import { jumpToScrollPosition, scrollPositions } from '../utils/scrollCache';
-import noteReadingBgLight from '../assets/images/atlas/note-reading-light.png';
-import noteReadingBgDark from '../assets/images/atlas/note-reading-dark.png';
+import noteReadingBgLight from '../assets/images/atlas/note-reading-light.webp';
+import noteReadingBgDark from '../assets/images/atlas/note-reading-dark.webp';
 const normalizeComparePath = (p) => {
   return String(p || '')
     .toLowerCase()

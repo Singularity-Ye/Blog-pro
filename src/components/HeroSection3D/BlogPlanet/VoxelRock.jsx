@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
-import desertRockUrl from '../../../assets/textures/biomes/desert_rock_albedo.png';
+import desertRockUrl from '../../../assets/textures/biomes/desert_rock_albedo.webp';
 import SafeTextureLoader from './SafeTextureLoader';
 
 function RockMaterial({ color }) {

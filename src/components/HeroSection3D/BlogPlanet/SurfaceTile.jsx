@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
 import { useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
-import desertSandUrl from '../../../assets/textures/biomes/desert_sand_albedo.png';
-import forestGroundUrl from '../../../assets/textures/biomes/forest_ground_albedo.png';
-import snowUrl from '../../../assets/textures/biomes/snow_albedo.png';
+import desertSandUrl from '../../../assets/textures/biomes/desert_sand_albedo.webp';
+import forestGroundUrl from '../../../assets/textures/biomes/forest_ground_albedo.webp';
+import snowUrl from '../../../assets/textures/biomes/snow_albedo.webp';
 import { BIOMES } from './biomeConfig';
 import { getPointOnSphere, normalToQuaternion } from './sphereUtils';
 import SafeTextureLoader from './SafeTextureLoader';

@@ -1,9 +1,9 @@
-import bgOcean from '../../../assets/images/home/card-ocean.png';
-import bgForest from '../../../assets/images/home/card-forest.png';
-import bgDesert from '../../../assets/images/home/card-desert.png';
-import bgSnow from '../../../assets/images/home/card-snow.png';
-import bgCity from '../../../assets/images/home/card-city.png';
-import bgAbout from '../../../assets/images/home/card-about.png';
+import bgOcean from '../../../assets/images/home/card-ocean.webp';
+import bgForest from '../../../assets/images/home/card-forest.webp';
+import bgDesert from '../../../assets/images/home/card-desert.webp';
+import bgSnow from '../../../assets/images/home/card-snow.webp';
+import bgCity from '../../../assets/images/home/card-city.webp';
+import bgAbout from '../../../assets/images/home/card-about.webp';
 
 export const BIOMES = {
   ocean: {

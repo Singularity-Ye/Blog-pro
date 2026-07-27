@@ -98,7 +98,7 @@ RET
 ```
 使用 `U800` 进行反汇编检查：
 
-![TEC2_CD_E5_U800_Loader.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U800_Loader.png)
+![TEC2_CD_E5_U800_Loader.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U800_Loader.webp)
 *图 1: U800 检查 E501 微码装载程序（3条微指令写入 140H 入口）*
 
 输入 `G800` 执行微码加载。确保系统未出现 `Dead cycle!` 错误提示。
@@ -131,13 +131,13 @@ RET
 
 使用 `U820` 检查测试程序反汇编：
 
-![TEC2_CD_E5_U820_Test.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U820_Test.png)
+![TEC2_CD_E5_U820_Test.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U820_Test.webp)
 *图 2: U820 查看测试程序（E501 指令插入预留 NOP 段，参数 0005 正常占据字长）*
 
 #### 运行并观察寄存器
 执行 `G820` 运行测试程序，运行结束后使用 `R` 查看内部寄存器：
 
-![TEC2_CD_E5_Equality_Result.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_Equality_Result.png)
+![TEC2_CD_E5_Equality_Result.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_Equality_Result.webp)
 *图 3: 相等情况下跳转测试结果（R2=1111，IP=082B，验证相等跳转成功）*
 
 ### 5.2 不相等顺序执行测试
@@ -163,13 +163,13 @@ RET
 
 使用 `U820` 检查不相等测试程序反汇编：
 
-![TEC2_CD_E5_U820_Non_Equality_Test.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U820_Non_Equality_Test.png)
+![TEC2_CD_E5_U820_Non_Equality_Test.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_U820_Non_Equality_Test.webp)
 *图 4: U820 查看不相等测试程序反汇编（R1 已初始化为 0022H）*
 
 #### 运行并观察寄存器
 执行 `G820` 运行测试程序，运行结束后使用 `R` 查看内部寄存器：
 
-![TEC2_CD_E5_Non_Equality_Result.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_Non_Equality_Result.png)
+![TEC2_CD_E5_Non_Equality_Result.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_Non_Equality_Result.webp)
 *图 5: 不相等情况下顺序执行测试结果（R2=2222，IP=0828，验证不跳转成功）*
 
 * **观察结果**:
@@ -196,7 +196,7 @@ RET
 * $IP = 0848$
 * 结果证明，即便 $R0 = R1$ 满足相等条件，指令仍然顺序执行了 `0846: MOV R2, 2222`，绝对跳转宣告失败。
 
-![TEC2_CD_E5_E101_Abs_Addr_Failure.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_E101_Abs_Addr_Failure.png)
+![TEC2_CD_E5_E101_Abs_Addr_Failure.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/TEC2_CD_E5_E101_Abs_Addr_Failure.webp)
 *图 6: E101 绝对跳转失败记录（R2仍为 2222，说明未发生跳转动作）*
 
 ### 6.2 机理排查与工程修正

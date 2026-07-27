@@ -1,9 +1,9 @@
 import React, { useRef } from 'react';
 import styled, { keyframes } from 'styled-components';
 import { motion } from 'framer-motion';
-import githubAvatar from '../../assets/images/github.png';
-import bilibiliAvatar from '../../assets/images/bilibili.png';
-import cloudmusicAvatar from '../../assets/images/cloudmusic.png';
+import githubAvatar from '../../assets/images/github.webp';
+import bilibiliAvatar from '../../assets/images/bilibili.webp';
+import cloudmusicAvatar from '../../assets/images/cloudmusic.webp';
 
 const scrollX = keyframes`
   from { transform: translateX(0); }

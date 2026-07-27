@@ -1,0 +1,85 @@
+{
+  "beforeTotalMB": "251.43 MB",
+  "afterTotalMB": "76.88 MB",
+  "savedMB": "174.55 MB",
+  "compressionRatio": "69.4%",
+  "dirSummary": [
+    {
+      "dir": "images",
+      "count": 2,
+      "totalMB": "0.08 MB"
+    },
+    {
+      "dir": "public",
+      "count": 294,
+      "totalMB": "56.71 MB"
+    },
+    {
+      "dir": "src",
+      "count": 123,
+      "totalMB": "20.09 MB"
+    }
+  ],
+  "topCompare": [
+    {
+      "file": "Ch6_属性文法依赖图_Ex6.13_我的答案_01.webp",
+      "beforeSize": "3.72 MB",
+      "afterSize": "N/A",
+      "reduction": "N/A"
+    },
+    {
+      "file": "scroll-open.webp",
+      "beforeSize": "2.97 MB",
+      "afterSize": "0.20 MB",
+      "reduction": "↓ 93.3%"
+    },
+    {
+      "file": "pinecone-observatory-bg.webp",
+      "beforeSize": "2.94 MB",
+      "afterSize": "0.36 MB",
+      "reduction": "↓ 87.9%"
+    },
+    {
+      "file": "section-01.webp",
+      "beforeSize": "2.93 MB",
+      "afterSize": "0.39 MB",
+      "reduction": "↓ 86.7%"
+    },
+    {
+      "file": "continent_city.webp",
+      "beforeSize": "2.90 MB",
+      "afterSize": "0.35 MB",
+      "reduction": "↓ 87.8%"
+    },
+    {
+      "file": "archive-drawer.webp",
+      "beforeSize": "2.87 MB",
+      "afterSize": "0.15 MB",
+      "reduction": "↓ 94.7%"
+    },
+    {
+      "file": "ocean-map.webp",
+      "beforeSize": "2.83 MB",
+      "afterSize": "0.13 MB",
+      "reduction": "↓ 95.3%"
+    },
+    {
+      "file": "section-02.webp",
+      "beforeSize": "2.82 MB",
+      "afterSize": "0.38 MB",
+      "reduction": "↓ 86.5%"
+    },
+    {
+      "file": "continent_city03.webp",
+      "beforeSize": "2.81 MB",
+      "afterSize": "0.33 MB",
+      "reduction": "↓ 88.2%"
+    },
+    {
+      "file": "continent_about.webp",
+      "beforeSize": "2.80 MB",
+      "afterSize": "0.36 MB",
+      "reduction": "↓ 87.1%"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { useFrame, useLoader, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
-import continentCityUrl from '../../../assets/textures/continents/continent_city.png';
-import continentDesertUrl from '../../../assets/textures/continents/continent_desert.png';
-import continentForestUrl from '../../../assets/textures/continents/continent_forest.png';
-import continentSnowUrl from '../../../assets/textures/continents/continent_snow.png';
-import continentAboutUrl from '../../../assets/textures/continents/continent_about.png';
+import continentCityUrl from '../../../assets/textures/continents/continent_city.webp';
+import continentDesertUrl from '../../../assets/textures/continents/continent_desert.webp';
+import continentForestUrl from '../../../assets/textures/continents/continent_forest.webp';
+import continentSnowUrl from '../../../assets/textures/continents/continent_snow.webp';
+import continentAboutUrl from '../../../assets/textures/continents/continent_about.webp';
 import { BIOMES } from './biomeConfig';
 import { normalFromLatLon, normalToQuaternion, getPointOnSphere } from './sphereUtils';
 import SafeTextureLoader from './SafeTextureLoader';

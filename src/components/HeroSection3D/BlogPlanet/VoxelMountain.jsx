@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
-import snowUrl from '../../../assets/textures/biomes/snow_albedo.png';
+import snowUrl from '../../../assets/textures/biomes/snow_albedo.webp';
 import SafeTextureLoader from './SafeTextureLoader';
 
 function SnowMaterial() {

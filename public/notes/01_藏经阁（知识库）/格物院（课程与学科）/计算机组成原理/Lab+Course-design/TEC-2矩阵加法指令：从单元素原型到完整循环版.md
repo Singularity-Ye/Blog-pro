@@ -458,7 +458,7 @@ D4AB 0A00 0A10 0A20
 
 首先需要确认编写的 MADD 完整微程序段（共 29 条微指令）已存放在主存中。
 
-![矩阵加法D900.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95D900.png)
+![矩阵加法D900.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95D900.webp)
 *图 1: MADD 矩阵加法微程序代码检查*
 
 > **图注**：图 1 展示了通过 D900 命令对存放在主存 0900H 起始地址处的 MADD 微程序段进行代码检查。每条 56 位微指令按 4 个 16 位字展开，覆盖至 0970H 之后。该微程序完整包含了读取行列参数、读取三个矩阵首地址、逐元素加法、地址指针自增、行列双层循环以及状态位粘滞聚合等控制过程。这证明完整 MADD 微码已正确写入主存。
@@ -467,7 +467,7 @@ D4AB 0A00 0A10 0A20
 
 运行装载程序，将主存中的微程序段写入到控存 CM 对应的入口。
 
-![矩阵加法U800.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95U800.png)
+![矩阵加法U800.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95U800.webp)
 *图 2: MADD 微程序装载程序反汇编*
 
 > **图注**：图 2 展示了通过 U800 命令反汇编装载程序。其中 `R1=0900H` 为微码在主存中的源地址，`R2=001DH` (29) 表示装载 29 条微指令，`R3=0100H` 表示装入以 D4H 机器操作码对应的控制存储器入口。在 Monitor 中执行 `G800` 后即可完成装载。
@@ -476,7 +476,7 @@ D4AB 0A00 0A10 0A20
 
 测试程序主要负责初始化矩阵行列计数寄存器并执行自定义的 D4AB 机器指令。
 
-![矩阵加法U820.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95U820.png)
+![矩阵加法U820.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95U820.webp)
 *图 3: MADD 测试程序与参数配置*
 
 > **图注**：图 3 展示了通过 U820 命令查看的测试程序。R10=0003H 设定列数，R11=0002H 设定行数。0824H 处的 D4AB 机器操作码后依次紧跟源矩阵 A (0A00H)、源矩阵 B (0A10H) 及目标矩阵 C (0A20H) 的地址参数（反汇编器将其静态翻译为 ADC 属于正常解析局限，执行时将按微程序读取）。
@@ -485,7 +485,7 @@ D4AB 0A00 0A10 0A20
 
 在指令运行前后，查看数据区各字段的状态。
 
-![矩阵加法DA00.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA00.png)
+![矩阵加法DA00.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA00.webp)
 *图 4: MADD 测试数据与结果区总览*
 
 > **图注**：图 4 展示了通过 DA00 观察源矩阵数据与运算后结果区的总体分布。其中 0A00H~0A05H 为矩阵 A 数据，0A10H~0A15H 为矩阵 B 数据，0A20H~0A25H 为计算后得出的结果矩阵 C 数据。此总览图可一屏直观对比源数据与生成结果。
@@ -494,7 +494,7 @@ D4AB 0A00 0A10 0A20
 
 单独对源矩阵 B 数据段和结果矩阵 C 头部进行细化比对。
 
-![矩阵加法DA10.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA10.png)
+![矩阵加法DA10.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA10.webp)
 *图 5: 源矩阵 B 与结果区补充显示*
 
 > **图注**：图 5 显示了 0A10H 起始处的源矩阵 B 的 6 个元素与 0A20H 处的矩阵 C 结果。用于在报告或分析中作为辅助细节支撑。
@@ -503,7 +503,7 @@ D4AB 0A00 0A10 0A20
 
 最后，通过 G820 运行测试程序，检查结果矩阵 C 的数据是否完全符合数学预期。
 
-![矩阵加法DA20.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA20.png)
+![矩阵加法DA20.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E5%8A%A0%E6%B3%95DA20.webp)
 *图 6: MADD 矩阵加法最终运行结果*
 
 > **图注**：图 6 展示了执行 D4AB 指令后 0A20H~0A25H 区域的结果。实际存入的数据为 `0003H, 8000H, 0000H, 0000H, 0000H, 000DH`。计算结果与预期完全相符，且状态寄存器的进位标志 C 和溢出标志 V 在聚合寄存器 R9 中得以保留，成功证明了矩阵加法完整循环版逻辑的正确性与完整性。

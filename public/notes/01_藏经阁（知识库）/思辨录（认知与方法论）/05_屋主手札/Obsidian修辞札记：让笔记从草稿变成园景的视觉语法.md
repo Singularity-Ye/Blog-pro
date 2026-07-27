@@ -268,7 +268,7 @@ const full = path.join(manifest.vaultPath, collection.root, ...rel.split('/'));
 ### 内嵌图片
 
 ```text
-![图片未找到: #](#)
+![[松果屋全景.png]]
 ```
 
 图片放在 `临时素材/` 或 vault 的任意位置，一个叹号加双链语法就能嵌入。我在笔记里用得不多——我的笔记偏文字，图片只在"这个东西必须看图"的时候才放。

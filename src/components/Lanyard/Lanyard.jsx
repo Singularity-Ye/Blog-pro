@@ -16,10 +16,10 @@ import { MeshLineGeometry, MeshLineMaterial } from 'meshline';
 import * as THREE from 'three';
 import './Lanyard.css';
 
-import frogImage from '../../assets/images/contact/frog01.png';
+import frogImage from '../../assets/images/contact/frog01.webp';
 import cardWateryImage from '../../assets/images/contact/card_watery.jpg';
 import cardBackImage from '../../assets/images/contact/cardback_watery.jpg';
-import avatarImage from '../../assets/images/github.png';
+import avatarImage from '../../assets/images/github.webp';
 
 extend({ MeshLineGeometry, MeshLineMaterial });
 

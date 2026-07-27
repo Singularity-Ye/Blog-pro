@@ -3,8 +3,8 @@ import styled, { keyframes } from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
 
 // 导入与 Atlas、Note 页面保持一致的精美背景图，以及 GitHub 头像作为法师卡头像
-import atlasArchiveBg from '../assets/images/atlas/pinecone-observatory-bg.png';
-import avatarImage from '../assets/images/github.png';
+import atlasArchiveBg from '../assets/images/atlas/pinecone-observatory-bg.webp';
+import avatarImage from '../assets/images/github.webp';
 
 // 导入通用的鼠标粒子跟随特效
 import { MouseConstellationTrail } from '../components/MouseEffects';

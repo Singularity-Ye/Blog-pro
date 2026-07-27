@@ -14,6 +14,7 @@
 import fs from 'fs';
 import path from 'path';
 import { normalizeMarkdownMath } from '../src/utils/markdownMath.js';
+import sharp from 'sharp';
 
 const VAULT_PATH = process.env.VAULT_PATH || String.raw`C:\Users\Yhx06\Documents\Obsidian Vault`;
 const PUBLIC_DIR = path.resolve('public');
@@ -384,63 +385,99 @@ function resolveImage(refPath, sourceFile, imageList) {
   return candidates[0];
 }
 
-function copyAttachment(srcFull, destRel) {
-  const destFull = path.join(PUBLIC_DIR, 'notes', 'attachments', ...destRel.split('/'));
-  ensureDir(path.dirname(destFull));
-  fs.copyFileSync(srcFull, destFull);
+async function copyAndConvertAttachment(srcFull, destRel) {
+  const ext = path.extname(srcFull).toLowerCase();
+  let finalRel = destRel;
+
+  if (['.png', '.jpg', '.jpeg'].includes(ext)) {
+    finalRel = destRel.replace(/\.(png|jpg|jpeg)$/i, '.webp');
+    const destFull = path.join(PUBLIC_DIR, 'notes', 'attachments', ...finalRel.split('/'));
+    ensureDir(path.dirname(destFull));
+
+    if (!fs.existsSync(destFull)) {
+      try {
+        await sharp(srcFull)
+          .webp({ quality: 82, effort: 4 })
+          .toFile(destFull);
+      } catch (err) {
+        console.error(`Error converting ${srcFull} to WebP:`, err);
+        const origDestFull = path.join(PUBLIC_DIR, 'notes', 'attachments', ...destRel.split('/'));
+        fs.copyFileSync(srcFull, origDestFull);
+        return destRel;
+      }
+    }
+  } else {
+    const destFull = path.join(PUBLIC_DIR, 'notes', 'attachments', ...destRel.split('/'));
+    ensureDir(path.dirname(destFull));
+    if (!fs.existsSync(destFull)) {
+      fs.copyFileSync(srcFull, destFull);
+    }
+  }
+
+  return finalRel;
 }
 
-function processMarkdownImages(content, fileRecord, imageList) {
+async function processMarkdownImages(content, fileRecord, imageList) {
   let newContent = content;
 
   // 1. Process Obsidian-style image links: ![[image.png]] or ![[image.png|width]]
-  const obsidianImgRegex = /!\[\[([^\]|#]+)(?:\|([^\]]*))?\]\]/g;
-  newContent = newContent.replace(obsidianImgRegex, (match, refPath, widthPart) => {
+  const obsidianMatches = [...content.matchAll(/!\[\[([^\]|#]+)(?:\|([^\]]*))?\]\]/g)];
+  for (const match of obsidianMatches) {
+    const fullMatch = match[0];
+    const refPath = match[1];
+    const widthPart = match[2];
     const resolved = resolveImage(refPath, fileRecord, imageList);
     if (resolved) {
-      copyAttachment(resolved.full, resolved.rel);
-      const destUrl = encodeURI(`/notes/attachments/${resolved.rel}`);
+      const finalRel = await copyAndConvertAttachment(resolved.full, resolved.rel);
+      const destUrl = encodeURI(`/notes/attachments/${finalRel}`);
       const altText = widthPart ? `${path.basename(refPath)}|${widthPart.trim()}` : path.basename(refPath);
-      return `![${altText}](${destUrl})`;
+      const replacement = `![${altText}](${destUrl})`;
+      newContent = newContent.replace(fullMatch, replacement);
     } else {
       console.warn(`[Image Sync] Cannot resolve Obsidian image: "${refPath}" in "${fileRecord.slug}"`);
-      return `![图片未找到: ${refPath}](#)`;
     }
-  });
+  }
 
   // 2. Process standard markdown image links: ![alt](url)
-  const standardImgRegex = /!\[([^\]]*)\]\(([^)]+)\)/g;
-  newContent = newContent.replace(standardImgRegex, (match, altText, imgUrl) => {
+  const standardMatches = [...newContent.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)];
+  for (const match of standardMatches) {
+    const fullMatch = match[0];
+    const altText = match[1];
+    const imgUrl = match[2];
     if (imgUrl.startsWith('http://') || imgUrl.startsWith('https://') || imgUrl.startsWith('/')) {
-      return match;
+      continue;
     }
     const resolved = resolveImage(imgUrl, fileRecord, imageList);
     if (resolved) {
-      copyAttachment(resolved.full, resolved.rel);
-      const destUrl = encodeURI(`/notes/attachments/${resolved.rel}`);
-      return `![${altText}](${destUrl})`;
+      const finalRel = await copyAndConvertAttachment(resolved.full, resolved.rel);
+      const destUrl = encodeURI(`/notes/attachments/${finalRel}`);
+      const replacement = `![${altText}](${destUrl})`;
+      newContent = newContent.replace(fullMatch, replacement);
     } else {
       console.warn(`[Image Sync] Cannot resolve standard image: "${imgUrl}" in "${fileRecord.slug}"`);
-      return `![图片未找到: ${imgUrl}](#)`;
     }
-  });
+  }
 
   // 3. Process HTML img tags: <img ... src="url" ...>
-  const htmlImgRegex = /<img\s+([^>]*?)src=["']([^"']+)["']([^>]*?)>/gi;
-  newContent = newContent.replace(htmlImgRegex, (match, beforeSrc, imgUrl, afterSrc) => {
+  const htmlMatches = [...newContent.matchAll(/<img\s+([^>]*?)src=["']([^"']+)["']([^>]*?)>/gi)];
+  for (const match of htmlMatches) {
+    const fullMatch = match[0];
+    const beforeSrc = match[1];
+    const imgUrl = match[2];
+    const afterSrc = match[3];
     if (imgUrl.startsWith('http://') || imgUrl.startsWith('https://') || imgUrl.startsWith('/')) {
-      return match;
+      continue;
     }
     const resolved = resolveImage(imgUrl, fileRecord, imageList);
     if (resolved) {
-      copyAttachment(resolved.full, resolved.rel);
-      const destUrl = encodeURI(`/notes/attachments/${resolved.rel}`);
-      return `<img ${beforeSrc}src="${destUrl}"${afterSrc}>`;
+      const finalRel = await copyAndConvertAttachment(resolved.full, resolved.rel);
+      const destUrl = encodeURI(`/notes/attachments/${finalRel}`);
+      const replacement = `<img ${beforeSrc}src="${destUrl}"${afterSrc}>`;
+      newContent = newContent.replace(fullMatch, replacement);
     } else {
       console.warn(`[Image Sync] Cannot resolve HTML image: "${imgUrl}" in "${fileRecord.slug}"`);
-      return match;
     }
-  });
+  }
 
   return newContent;
 }
@@ -567,7 +604,7 @@ for (const file of fileRecords) {
 }
 
 for (const file of fileRecords) {
-  const processedContent = normalizeMarkdownMath(processMarkdownImages(file.content, file, allImages));
+  const processedContent = normalizeMarkdownMath(await processMarkdownImages(file.content, file, allImages));
   const targetPath = path.join(NOTES_OUT, ...file.slug.split('/')) + '.md';
   ensureDir(path.dirname(targetPath));
   fs.writeFileSync(targetPath, processedContent, 'utf-8');

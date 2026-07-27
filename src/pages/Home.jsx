@@ -1,7 +1,7 @@
 import React, { Suspense, lazy, useState, useEffect } from 'react';
 import styled from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
-import heroMapBackground from '../assets/images/home/hero-map-background.png';
+import heroMapBackground from '../assets/images/home/hero-map-background.webp';
 import MouseBubbleBurst from '../components/MouseEffects/MouseBubbleBurst';
 
 const HeroSection3D = lazy(() => import('../components/HeroSection3D'));

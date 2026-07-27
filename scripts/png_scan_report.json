@@ -1,0 +1,1246 @@
+{
+  "totalCount": 236,
+  "totalSizeBytes": 263642397,
+  "totalSizeMB": "251.43 MB",
+  "dirSummary": [
+    {
+      "dir": "images",
+      "count": 2,
+      "totalMB": "1.19 MB"
+    },
+    {
+      "dir": "public",
+      "count": 111,
+      "totalMB": "35.45 MB"
+    },
+    {
+      "dir": "src",
+      "count": 123,
+      "totalMB": "214.79 MB"
+    }
+  ],
+  "top10": [
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\我的答案图片\\Ch6_属性文法依赖图_Ex6.13_我的答案_01.webp",
+      "size": "3.72 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\scroll-open.webp",
+      "size": "2.97 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\pinecone-observatory-bg.webp",
+      "size": "2.94 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\section-01.webp",
+      "size": "2.93 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city.webp",
+      "size": "2.90 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\archive-drawer.webp",
+      "size": "2.87 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\ocean-map.webp",
+      "size": "2.83 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\section-02.webp",
+      "size": "2.82 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city03.webp",
+      "size": "2.81 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_about.webp",
+      "size": "2.80 MB"
+    }
+  ],
+  "files": [
+    {
+      "path": "images\\about_me_rpg.webp",
+      "sizeBytes": 645873,
+      "sizeMB": "0.62 MB"
+    },
+    {
+      "path": "images\\about_me_rpg_menu.webp",
+      "sizeBytes": 603429,
+      "sizeMB": "0.58 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.12_正规式转NFA与DFA_原题_01.webp",
+      "sizeBytes": 39585,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.12_正规式转NFA与DFA_标准答案_01.webp",
+      "sizeBytes": 107163,
+      "sizeMB": "0.10 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.14_子集构造_原题_01.webp",
+      "sizeBytes": 305074,
+      "sizeMB": "0.29 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.14_子集构造_标准答案_01.webp",
+      "sizeBytes": 82981,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.16_DFA状态最小化_原题_01.webp",
+      "sizeBytes": 105206,
+      "sizeMB": "0.10 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.16_DFA状态最小化_标准答案_01.webp",
+      "sizeBytes": 46759,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.1_正规式构造_原题_01.webp",
+      "sizeBytes": 163529,
+      "sizeMB": "0.16 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.1_正规式构造_标准答案_01.webp",
+      "sizeBytes": 47360,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.2_正规式语言描述_原题_01.webp",
+      "sizeBytes": 52926,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.2_正规式语言描述_标准答案_01.webp",
+      "sizeBytes": 115351,
+      "sizeMB": "0.11 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.9_DFA构造_原题_01.webp",
+      "sizeBytes": 26641,
+      "sizeMB": "0.03 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\原题图片\\Ex2.9_DFA构造_标准答案_01.webp",
+      "sizeBytes": 75466,
+      "sizeMB": "0.07 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\我的答案图片\\Ex2.12_正规式转NFA与DFA_我的答案_01.webp",
+      "sizeBytes": 329454,
+      "sizeMB": "0.31 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\我的答案图片\\Ex2.14_子集构造_我的答案_01.webp",
+      "sizeBytes": 296130,
+      "sizeMB": "0.28 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\我的答案图片\\Ex2.16_DFA状态最小化_我的答案_01.webp",
+      "sizeBytes": 696182,
+      "sizeMB": "0.66 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\我的答案图片\\Ex2.1_正规式构造_我的答案_01.webp",
+      "sizeBytes": 333220,
+      "sizeMB": "0.32 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\我的答案图片\\Ex2.2_正规式语言描述_我的答案_01.webp",
+      "sizeBytes": 401644,
+      "sizeMB": "0.38 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter2_词法分析\\我的答案图片\\Ex2.9_DFA构造_我的答案_01.webp",
+      "sizeBytes": 440335,
+      "sizeMB": "0.42 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.1_无二义性文法构造_原题_01.webp",
+      "sizeBytes": 16440,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.1_无二义性文法构造_标准答案_01.webp",
+      "sizeBytes": 17149,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.20_正规式与文法等价转换_原题_01.webp",
+      "sizeBytes": 21968,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.20_正规式与文法等价转换_方法说明_01.webp",
+      "sizeBytes": 157526,
+      "sizeMB": "0.15 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.20_正规式与文法等价转换_方法说明_02.webp",
+      "sizeBytes": 392739,
+      "sizeMB": "0.37 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.20_正规式与文法等价转换_标准答案_01.webp",
+      "sizeBytes": 81896,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.2_二义性判定_原题_01.webp",
+      "sizeBytes": 13707,
+      "sizeMB": "0.01 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.2_二义性判定_标准答案_01.webp",
+      "sizeBytes": 19922,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.6_LISP表达式推导_原题_01.webp",
+      "sizeBytes": 26310,
+      "sizeMB": "0.03 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.6_LISP表达式推导_标准答案_01.webp",
+      "sizeBytes": 68718,
+      "sizeMB": "0.07 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.6_LISP表达式推导_标准答案_02.webp",
+      "sizeBytes": 76633,
+      "sizeMB": "0.07 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\原题图片\\Ex3.6_LISP表达式推导_标准答案_03.webp",
+      "sizeBytes": 37581,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\我的答案图片\\Ex3.1_无二义性文法构造_我的答案_01.webp",
+      "sizeBytes": 279985,
+      "sizeMB": "0.27 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\我的答案图片\\Ex3.20_正规式与文法等价转换_我的答案_01.webp",
+      "sizeBytes": 313143,
+      "sizeMB": "0.30 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\我的答案图片\\Ex3.20_正规式与文法等价转换_我的答案_02.webp",
+      "sizeBytes": 298523,
+      "sizeMB": "0.28 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\我的答案图片\\Ex3.2_二义性判定_我的答案_01.webp",
+      "sizeBytes": 320723,
+      "sizeMB": "0.31 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\我的答案图片\\Ex3.6_LISP表达式推导_我的答案_01.webp",
+      "sizeBytes": 416770,
+      "sizeMB": "0.40 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter3_CFG与语法分析基础\\我的答案图片\\Ex3.6_LISP表达式推导_我的答案_02.webp",
+      "sizeBytes": 591066,
+      "sizeMB": "0.56 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_FIRST_FOLLOW_LL1分析表.webp",
+      "sizeBytes": 881402,
+      "sizeMB": "0.84 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_LL1_Ex4.21_原题.webp",
+      "sizeBytes": 20640,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_LL1_Ex4.21_标准答案_01.webp",
+      "sizeBytes": 19305,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_LL1分析过程追踪_Ex4.5_原题.webp",
+      "sizeBytes": 41684,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_LL1分析过程追踪_Ex4.5_标准答案_01.webp",
+      "sizeBytes": 86455,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_LL1综合题_Ex4.8_标准答案_01.webp",
+      "sizeBytes": 67974,
+      "sizeMB": "0.06 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_LL1综合题_Ex4.8_标准答案_02.webp",
+      "sizeBytes": 93062,
+      "sizeMB": "0.09 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_Practice_提取左因子_原题.webp",
+      "sizeBytes": 8183,
+      "sizeMB": "0.01 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_Practice_提取左因子_标准答案_01.webp",
+      "sizeBytes": 8377,
+      "sizeMB": "0.01 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_Practice_消除左递归_原题.webp",
+      "sizeBytes": 18496,
+      "sizeMB": "0.02 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\原题图片\\Ch4_Practice_消除左递归_标准答案_01.webp",
+      "sizeBytes": 5768,
+      "sizeMB": "0.01 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_FIRST_FOLLOW_LL1分析表_我的答案_01.webp",
+      "sizeBytes": 789589,
+      "sizeMB": "0.75 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_01.webp",
+      "sizeBytes": 870137,
+      "sizeMB": "0.83 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_02.webp",
+      "sizeBytes": 775246,
+      "sizeMB": "0.74 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_03.webp",
+      "sizeBytes": 482506,
+      "sizeMB": "0.46 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1分析过程追踪_Ex4.5_我的答案_04.webp",
+      "sizeBytes": 290648,
+      "sizeMB": "0.28 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1综合题_Ex4.8_我的答案_01.webp",
+      "sizeBytes": 790612,
+      "sizeMB": "0.75 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1综合题_Ex4.8_我的答案_02.webp",
+      "sizeBytes": 699706,
+      "sizeMB": "0.67 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter4_自顶向下分析\\我的答案图片\\Ch4_LL1综合题_Ex4.8_我的答案_03.webp",
+      "sizeBytes": 775406,
+      "sizeMB": "0.74 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\原题图片\\Ch5_LR0_DFA_SLR分析表_Ex5.7.webp",
+      "sizeBytes": 1444818,
+      "sizeMB": "1.38 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\原题图片\\Ch5_SLR分析与LR0冲突_空产生式文法_标准答案_01.webp",
+      "sizeBytes": 89706,
+      "sizeMB": "0.09 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\原题图片\\Ch5_SLR分析与LR0冲突_空产生式文法_标准答案_02.webp",
+      "sizeBytes": 82772,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\我的答案图片\\Ch5_SLR分析与LR0冲突_空产生式文法_我的答案_01.webp",
+      "sizeBytes": 730653,
+      "sizeMB": "0.70 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\我的答案图片\\Ch5_SLR分析与LR0冲突_空产生式文法_我的答案_02.webp",
+      "sizeBytes": 897425,
+      "sizeMB": "0.86 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\我的答案图片\\Ch5_SLR分析与LR0冲突_空产生式文法_我的答案_03.webp",
+      "sizeBytes": 748681,
+      "sizeMB": "0.71 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\我的答案图片\\Ch5_SLR综合题_括号文法_我的答案_DFA.webp",
+      "sizeBytes": 643421,
+      "sizeMB": "0.61 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter5_自底向上分析\\我的答案图片\\Ch5_SLR综合题_括号文法_我的答案_Table.webp",
+      "sizeBytes": 503653,
+      "sizeMB": "0.48 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\原题图片\\Ch6_属性文法_二叉搜索树有序性判定_标准答案_01.webp",
+      "sizeBytes": 72032,
+      "sizeMB": "0.07 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\原题图片\\Ch6_属性文法_表达式后缀式转换_标准答案_01.webp",
+      "sizeBytes": 14219,
+      "sizeMB": "0.01 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\我的答案图片\\Ch6_属性文法_二叉搜索树有序性判定_我的答案_01.webp",
+      "sizeBytes": 919686,
+      "sizeMB": "0.88 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\我的答案图片\\Ch6_属性文法_表达式后缀式转换_我的答案_01.webp",
+      "sizeBytes": 890873,
+      "sizeMB": "0.85 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\编译原理\\05_解题套路与例题\\Chapter6_语义分析\\我的答案图片\\Ch6_属性文法依赖图_Ex6.13_我的答案_01.webp",
+      "sizeBytes": 3900189,
+      "sizeMB": "3.72 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\01_计算机系统概述与冯诺依曼结构\\assets\\Week_01_02_IAS数据字与指令字格式.webp",
+      "sizeBytes": 46988,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\01_计算机系统概述与冯诺依曼结构\\assets\\Week_01_02_IAS计算机结构图.webp",
+      "sizeBytes": 130450,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\01_计算机系统概述与冯诺依曼结构\\assets\\Week_01_02_现代计算机硬件层级图.webp",
+      "sizeBytes": 109326,
+      "sizeMB": "0.10 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Pasted image 20260524233212.webp",
+      "sizeBytes": 128699,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\嵌入式\\Pasted image 20260524233312.webp",
+      "sizeBytes": 399721,
+      "sizeMB": "0.38 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\D900 查看写回 ADDR1 版本微程序代码.webp",
+      "sizeBytes": 121637,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\D900截图.webp",
+      "sizeBytes": 1948372,
+      "sizeMB": "1.86 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\DA00 查看运行结果.webp",
+      "sizeBytes": 107469,
+      "sizeMB": "0.10 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\DA00截图.webp",
+      "sizeBytes": 2055559,
+      "sizeMB": "1.96 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D5XX_D900_Check.webp",
+      "sizeBytes": 257209,
+      "sizeMB": "0.25 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D5XX_DA00_Result.webp",
+      "sizeBytes": 207280,
+      "sizeMB": "0.20 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D5XX_Sub_Dir_Error.webp",
+      "sizeBytes": 255335,
+      "sizeMB": "0.24 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D5XX_U800_Loader.webp",
+      "sizeBytes": 184824,
+      "sizeMB": "0.18 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D5XX_U820_Test.webp",
+      "sizeBytes": 116321,
+      "sizeMB": "0.11 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D8XX_D940_Check.webp",
+      "sizeBytes": 125182,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D8XX_DA10_Result.webp",
+      "sizeBytes": 121159,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D8XX_U800_Loader.webp",
+      "sizeBytes": 128404,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_D8XX_U840_Test.webp",
+      "sizeBytes": 122736,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_E5_E101_Abs_Addr_Failure.webp",
+      "sizeBytes": 124091,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_E5_Equality_Result.webp",
+      "sizeBytes": 49537,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_E5_Non_Equality_Result.webp",
+      "sizeBytes": 46938,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_E5_U800_Loader.webp",
+      "sizeBytes": 51999,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_E5_U820_Non_Equality_Test.webp",
+      "sizeBytes": 52399,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\TEC2_CD_E5_U820_Test.webp",
+      "sizeBytes": 52078,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\U800截图.webp",
+      "sizeBytes": 2050541,
+      "sizeMB": "1.96 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\U820 查看测试程序及相关指令.webp",
+      "sizeBytes": 110340,
+      "sizeMB": "0.11 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\U820截图.webp",
+      "sizeBytes": 1875729,
+      "sizeMB": "1.79 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵传送D980.webp",
+      "sizeBytes": 246674,
+      "sizeMB": "0.24 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵传送DA00.webp",
+      "sizeBytes": 255573,
+      "sizeMB": "0.24 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵传送DA30.webp",
+      "sizeBytes": 266364,
+      "sizeMB": "0.25 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵传送U800.webp",
+      "sizeBytes": 53037,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵传送U840.webp",
+      "sizeBytes": 52548,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵加法D900.webp",
+      "sizeBytes": 84589,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵加法DA00.webp",
+      "sizeBytes": 58166,
+      "sizeMB": "0.06 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵加法DA10.webp",
+      "sizeBytes": 57404,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵加法DA20.webp",
+      "sizeBytes": 56818,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵加法U800.webp",
+      "sizeBytes": 45670,
+      "sizeMB": "0.04 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\01_藏经阁（知识库）\\格物院（课程与学科）\\计算机组成原理\\矩阵加法U820.webp",
+      "sizeBytes": 49618,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\02_丹炉间（项目区）\\松果屋·博客\\image_插画小青蛙呱呱呱呱呱。 卡通头像..._2 1.webp",
+      "sizeBytes": 112337,
+      "sizeMB": "0.11 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\pi_gesture_cpu_temp_fps.webp",
+      "sizeBytes": 137867,
+      "sizeMB": "0.13 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\pi_gesture_skip_vs_fps.webp",
+      "sizeBytes": 65556,
+      "sizeMB": "0.06 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\pi_gesture_skip_vs_loop.webp",
+      "sizeBytes": 82292,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "public\\notes\\attachments\\attachments\\pi_gesture_skip_vs_temp_cpu.webp",
+      "sizeBytes": 85681,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "src\\assets\\backgrounds\\hero-map-background.webp",
+      "sizeBytes": 2045690,
+      "sizeMB": "1.95 MB"
+    },
+    {
+      "path": "src\\assets\\backgrounds\\magical_underwater_aquarium_fantasy_scene.webp",
+      "sizeBytes": 2085714,
+      "sizeMB": "1.99 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\Astrolabe-Background.webp",
+      "sizeBytes": 1630168,
+      "sizeMB": "1.55 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\Celestial-Sands-Field-Dark.webp",
+      "sizeBytes": 2444688,
+      "sizeMB": "2.33 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\Celestial-Sands-Field-Light.webp",
+      "sizeBytes": 2155801,
+      "sizeMB": "2.06 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\Celestial-Sands-Field.webp",
+      "sizeBytes": 2444688,
+      "sizeMB": "2.33 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\note-reading-dark.webp",
+      "sizeBytes": 2471894,
+      "sizeMB": "2.36 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\note-reading-light.webp",
+      "sizeBytes": 2146872,
+      "sizeMB": "2.05 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\pinecone-archive-bg.webp",
+      "sizeBytes": 2246819,
+      "sizeMB": "2.14 MB"
+    },
+    {
+      "path": "src\\assets\\images\\atlas\\pinecone-observatory-bg.webp",
+      "sizeBytes": 3078741,
+      "sizeMB": "2.94 MB"
+    },
+    {
+      "path": "src\\assets\\images\\bilibili.webp",
+      "sizeBytes": 52424,
+      "sizeMB": "0.05 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\archive-drawer.webp",
+      "sizeBytes": 3012788,
+      "sizeMB": "2.87 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\background.webp",
+      "sizeBytes": 2627860,
+      "sizeMB": "2.51 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\drawer-stack01.webp",
+      "sizeBytes": 178244,
+      "sizeMB": "0.17 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\drawer-stack02.webp",
+      "sizeBytes": 138983,
+      "sizeMB": "0.13 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\drawer.webp",
+      "sizeBytes": 122469,
+      "sizeMB": "0.12 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\archive\\note-box.webp",
+      "sizeBytes": 35624,
+      "sizeMB": "0.03 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\bg-hallway.webp",
+      "sizeBytes": 1304468,
+      "sizeMB": "1.24 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\exterior-fog-noise.webp",
+      "sizeBytes": 1713854,
+      "sizeMB": "1.63 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\exterior-house-main.webp",
+      "sizeBytes": 2029956,
+      "sizeMB": "1.94 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\exterior-house.webp",
+      "sizeBytes": 2567841,
+      "sizeMB": "2.45 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\exterior-mask-glow.webp",
+      "sizeBytes": 873257,
+      "sizeMB": "0.83 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\exterior-platform-foreground.webp",
+      "sizeBytes": 114676,
+      "sizeMB": "0.11 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\exterior-sky-bg.webp",
+      "sizeBytes": 1983451,
+      "sizeMB": "1.89 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\frog.webp",
+      "sizeBytes": 1313089,
+      "sizeMB": "1.25 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\frog01.webp",
+      "sizeBytes": 905084,
+      "sizeMB": "0.86 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\frogg.webp",
+      "sizeBytes": 1268065,
+      "sizeMB": "1.21 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\exterior\\froggg.webp",
+      "sizeBytes": 1240325,
+      "sizeMB": "1.18 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\indoor\\background.webp",
+      "sizeBytes": 2530443,
+      "sizeMB": "2.41 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\indoor\\leaf-gold.webp",
+      "sizeBytes": 867511,
+      "sizeMB": "0.83 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\indoor\\leaf-green.webp",
+      "sizeBytes": 1127728,
+      "sizeMB": "1.08 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\center-desk.webp",
+      "sizeBytes": 2489814,
+      "sizeMB": "2.37 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\left-shelf.webp",
+      "sizeBytes": 2760383,
+      "sizeMB": "2.63 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\left-shelf01.webp",
+      "sizeBytes": 2475141,
+      "sizeMB": "2.36 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\left-shelf02.webp",
+      "sizeBytes": 2654322,
+      "sizeMB": "2.53 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\master.webp",
+      "sizeBytes": 2417514,
+      "sizeMB": "2.31 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\right-shelf.webp",
+      "sizeBytes": 2770293,
+      "sizeMB": "2.64 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\right-shelf01.webp",
+      "sizeBytes": 2638504,
+      "sizeMB": "2.52 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\scroll-zone.webp",
+      "sizeBytes": 2677646,
+      "sizeMB": "2.55 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\scroll-zone01.webp",
+      "sizeBytes": 2300951,
+      "sizeMB": "2.19 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\travel-zone.webp",
+      "sizeBytes": 2448056,
+      "sizeMB": "2.33 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\interior\\travel-zone00.webp",
+      "sizeBytes": 2468767,
+      "sizeMB": "2.35 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\junction\\background.webp",
+      "sizeBytes": 2880163,
+      "sizeMB": "2.75 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\outdoor\\background.webp",
+      "sizeBytes": 2397541,
+      "sizeMB": "2.29 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\outdoor\\scroll-bamboo.webp",
+      "sizeBytes": 1019898,
+      "sizeMB": "0.97 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\outdoor\\scroll-jade.webp",
+      "sizeBytes": 1465530,
+      "sizeMB": "1.40 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\overview\\background.webp",
+      "sizeBytes": 2792371,
+      "sizeMB": "2.66 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\mapbook\\source.webp",
+      "sizeBytes": 2083292,
+      "sizeMB": "1.99 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\mapbook\\source00.webp",
+      "sizeBytes": 1641316,
+      "sizeMB": "1.57 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\mapbook\\source01.webp",
+      "sizeBytes": 2622105,
+      "sizeMB": "2.50 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\notes\\notes001.webp",
+      "sizeBytes": 1452032,
+      "sizeMB": "1.38 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\notes\\source.webp",
+      "sizeBytes": 1563300,
+      "sizeMB": "1.49 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\notes\\stack-old.webp",
+      "sizeBytes": 1401821,
+      "sizeMB": "1.34 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\proto\\notes\\stack.webp",
+      "sizeBytes": 1612606,
+      "sizeMB": "1.54 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\blueprint.webp",
+      "sizeBytes": 2641777,
+      "sizeMB": "2.52 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\drawer.webp",
+      "sizeBytes": 2084499,
+      "sizeMB": "1.99 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\map-book.webp",
+      "sizeBytes": 1905527,
+      "sizeMB": "1.82 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\minimap-background.webp",
+      "sizeBytes": 1449675,
+      "sizeMB": "1.38 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\note-box.webp",
+      "sizeBytes": 1732587,
+      "sizeMB": "1.65 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\ocean-map.webp",
+      "sizeBytes": 2970442,
+      "sizeMB": "2.83 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\parchment-reader.webp",
+      "sizeBytes": 2783168,
+      "sizeMB": "2.65 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\scroll-open.webp",
+      "sizeBytes": 3117327,
+      "sizeMB": "2.97 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\scroll-open01.webp",
+      "sizeBytes": 1821834,
+      "sizeMB": "1.74 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\scroll-open02.webp",
+      "sizeBytes": 2751304,
+      "sizeMB": "2.62 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\shared\\scroll.webp",
+      "sizeBytes": 1996830,
+      "sizeMB": "1.90 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\travel\\background.webp",
+      "sizeBytes": 2616010,
+      "sizeMB": "2.49 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\travel\\map-cutout.webp",
+      "sizeBytes": 384890,
+      "sizeMB": "0.37 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\travel\\map-open.webp",
+      "sizeBytes": 2293955,
+      "sizeMB": "2.19 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\travel\\map-scroll.webp",
+      "sizeBytes": 59002,
+      "sizeMB": "0.06 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\travel\\travel-map.webp",
+      "sizeBytes": 159413,
+      "sizeMB": "0.15 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\travel\\travel-scroll.webp",
+      "sizeBytes": 77040,
+      "sizeMB": "0.07 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\workshop\\astrolabe.webp",
+      "sizeBytes": 85802,
+      "sizeMB": "0.08 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\workshop\\background.webp",
+      "sizeBytes": 2473559,
+      "sizeMB": "2.36 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\workshop\\blueprint-map.webp",
+      "sizeBytes": 153760,
+      "sizeMB": "0.15 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\workshop\\potions.webp",
+      "sizeBytes": 100083,
+      "sizeMB": "0.10 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\workshop\\workshop-blueprint-old.webp",
+      "sizeBytes": 98782,
+      "sizeMB": "0.09 MB"
+    },
+    {
+      "path": "src\\assets\\images\\blog\\workshop\\workshop-scroll-old.webp",
+      "sizeBytes": 71059,
+      "sizeMB": "0.07 MB"
+    },
+    {
+      "path": "src\\assets\\images\\card.webp",
+      "sizeBytes": 788041,
+      "sizeMB": "0.75 MB"
+    },
+    {
+      "path": "src\\assets\\images\\card1.webp",
+      "sizeBytes": 1209844,
+      "sizeMB": "1.15 MB"
+    },
+    {
+      "path": "src\\assets\\images\\cloudmusic.webp",
+      "sizeBytes": 231919,
+      "sizeMB": "0.22 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\contact_bg.webp",
+      "sizeBytes": 1233807,
+      "sizeMB": "1.18 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\frog01.webp",
+      "sizeBytes": 1495349,
+      "sizeMB": "1.43 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\frog02.webp",
+      "sizeBytes": 2728185,
+      "sizeMB": "2.60 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\glowing_lotus.webp",
+      "sizeBytes": 1034758,
+      "sizeMB": "0.99 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\lily_pad.webp",
+      "sizeBytes": 717102,
+      "sizeMB": "0.68 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\section-01.webp",
+      "sizeBytes": 3068161,
+      "sizeMB": "2.93 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\section-02.webp",
+      "sizeBytes": 2954320,
+      "sizeMB": "2.82 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\section-03.webp",
+      "sizeBytes": 2732501,
+      "sizeMB": "2.61 MB"
+    },
+    {
+      "path": "src\\assets\\images\\contact\\stone_lantern.webp",
+      "sizeBytes": 816745,
+      "sizeMB": "0.78 MB"
+    },
+    {
+      "path": "src\\assets\\images\\github.webp",
+      "sizeBytes": 483628,
+      "sizeMB": "0.46 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\card-about.webp",
+      "sizeBytes": 2001647,
+      "sizeMB": "1.91 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\card-city.webp",
+      "sizeBytes": 1788194,
+      "sizeMB": "1.71 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\card-desert.webp",
+      "sizeBytes": 2358031,
+      "sizeMB": "2.25 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\card-forest.webp",
+      "sizeBytes": 2739610,
+      "sizeMB": "2.61 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\card-ocean.webp",
+      "sizeBytes": 2296808,
+      "sizeMB": "2.19 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\card-snow.webp",
+      "sizeBytes": 2134179,
+      "sizeMB": "2.04 MB"
+    },
+    {
+      "path": "src\\assets\\images\\home\\hero-map-background.webp",
+      "sizeBytes": 2045690,
+      "sizeMB": "1.95 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\biomes\\desert_rock_albedo.webp",
+      "sizeBytes": 2224529,
+      "sizeMB": "2.12 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\biomes\\desert_sand_albedo.webp",
+      "sizeBytes": 2201647,
+      "sizeMB": "2.10 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\biomes\\forest_ground_albedo.webp",
+      "sizeBytes": 2294258,
+      "sizeMB": "2.19 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\biomes\\leaf_canopy_albedo.webp",
+      "sizeBytes": 1824115,
+      "sizeMB": "1.74 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\biomes\\snow_albedo.webp",
+      "sizeBytes": 1703638,
+      "sizeMB": "1.62 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_about.webp",
+      "sizeBytes": 2939528,
+      "sizeMB": "2.80 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_atlas.webp",
+      "sizeBytes": 2901261,
+      "sizeMB": "2.77 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city.webp",
+      "sizeBytes": 3037178,
+      "sizeMB": "2.90 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city00.webp",
+      "sizeBytes": 804561,
+      "sizeMB": "0.77 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city01.webp",
+      "sizeBytes": 2653024,
+      "sizeMB": "2.53 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city02.webp",
+      "sizeBytes": 2778431,
+      "sizeMB": "2.65 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_city03.webp",
+      "sizeBytes": 2950315,
+      "sizeMB": "2.81 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_desert.webp",
+      "sizeBytes": 2905058,
+      "sizeMB": "2.77 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_desert.webp (2).png",
+      "sizeBytes": 2657732,
+      "sizeMB": "2.53 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_desert.webp (3).png",
+      "sizeBytes": 2790597,
+      "sizeMB": "2.66 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_desert00.webp",
+      "sizeBytes": 903922,
+      "sizeMB": "0.86 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_forest (2).png",
+      "sizeBytes": 2896388,
+      "sizeMB": "2.76 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_forest.webp",
+      "sizeBytes": 2896163,
+      "sizeMB": "2.76 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_green.webp",
+      "sizeBytes": 787890,
+      "sizeMB": "0.75 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_snow (2).png",
+      "sizeBytes": 2615431,
+      "sizeMB": "2.49 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_snow (3).png",
+      "sizeBytes": 2709937,
+      "sizeMB": "2.58 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_snow.webp",
+      "sizeBytes": 2679570,
+      "sizeMB": "2.56 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\continents\\continent_snow00.webp",
+      "sizeBytes": 852202,
+      "sizeMB": "0.81 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\ocean\\ocean_albedo.webp",
+      "sizeBytes": 1647111,
+      "sizeMB": "1.57 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\ocean\\ocean_foam_mask.webp",
+      "sizeBytes": 370243,
+      "sizeMB": "0.35 MB"
+    },
+    {
+      "path": "src\\assets\\textures\\ocean\\ocean_noise.webp",
+      "sizeBytes": 1719295,
+      "sizeMB": "1.64 MB"
+    }
+  ]
+}

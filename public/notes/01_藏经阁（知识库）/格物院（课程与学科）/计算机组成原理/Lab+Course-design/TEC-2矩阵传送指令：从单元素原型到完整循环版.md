@@ -294,7 +294,7 @@ E4AB 0A00 0A30
 
 将 24 条微指令代码写入主存 0980H 处并使用 D 命令进行校验。
 
-![矩阵传送D980.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81D980.png)
+![矩阵传送D980.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81D980.webp)
 *图 1: MMOV 矩阵传送指令微程序代码检查*
 
 > **图注**：图 1 展示了通过 D980 命令检查存放在主存 0980H 起始处的 MMOV 控制微码段。24 条微指令（合 0018H 条）已正确录入，包含了行列计数暂存、指针自增控制、Am2910 的跳转定序分支等核心微代码字。
@@ -303,7 +303,7 @@ E4AB 0A00 0A30
 
 编写并执行微码装载引导程序，将微指令烧录到 140H 控存入口中。
 
-![矩阵传送U800.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81U800.png)
+![矩阵传送U800.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81U800.webp)
 *图 2: MMOV 微程序装载程序反汇编*
 
 > **图注**：图 2 展示了通过 U800 命令查看到的微码加载程序。设置 R1=0980H（源主存首地址）、R2=0018H（24条微码）、R3=0140H（控存 140H 入口）。在 Monitor 下执行 `G800` 指令后，直接返回 `>` 提示符且无死循环，表明微码加载成功。
@@ -312,7 +312,7 @@ E4AB 0A00 0A30
 
 在执行测试程序前，检查 0A00H 源矩阵数据和 0A30H 目标矩阵的数据状态。
 
-![矩阵传送DA00.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81DA00.png)
+![矩阵传送DA00.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81DA00.webp)
 *图 3: MMOV 测试数据区总览 (执行后)*
 
 > **图注**：图 3 展示了数据区总览。0A00H~0A05H 存放着测试源矩阵数据（`1234H, ABCDH, 0000H, FFFFH, 8000H, 7FFFH`）。运行测试程序后，可以看到 0A30H~0A35H 的目标矩阵区域已被完全覆盖为与源矩阵相同的内容。
@@ -321,7 +321,7 @@ E4AB 0A00 0A30
 
 测试程序用于设定行列数寄存器并调用自定义矩阵传送机器指令。
 
-![矩阵传送U840.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81U840.png)
+![矩阵传送U840.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81U840.webp)
 *图 4: MMOV 测试程序反汇编*
 
 > **图注**：图 4 展示了通过 U840 查看到的测试程序。R10=0003H 设定列数，R11=0002H 设定行数。0844H 处插入的 `E4AB` 为 MMOV 的操作码与行列寄存器指定，后继紧跟 `0A00` 与 `0A30` 作为源地址和目标地址（反汇编静态显示为 ADC R0, R0 等无实际影响）。
@@ -330,7 +330,7 @@ E4AB 0A00 0A30
 
 使用 G840 运行测试程序，检查目标矩阵 0A30H 起始处的实际数据。
 
-![矩阵传送DA30.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81DA30.png)
+![矩阵传送DA30.png](/notes/attachments/attachments/01_%E8%97%8F%E7%BB%8F%E9%98%81%EF%BC%88%E7%9F%A5%E8%AF%86%E5%BA%93%EF%BC%89/%E6%A0%BC%E7%89%A9%E9%99%A2%EF%BC%88%E8%AF%BE%E7%A8%8B%E4%B8%8E%E5%AD%A6%E7%A7%91%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/%E7%9F%A9%E9%98%B5%E4%BC%A0%E9%80%81DA30.webp)
 *图 5: MMOV 目标矩阵最终数据复制验证*
 
 > **图注**：图 5 显示了目标矩阵 0A30H~0A35H 的最终内容。数据依次为 `1234H, ABCDH, 0000H, FFFFH, 8000H, 7FFFH`。数据与源矩阵完全一致，说明在行列双重循环控制下，矩阵数据已成功、无损地被传送至目标区域，未发生数据溢出或错位。

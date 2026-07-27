@@ -5,7 +5,7 @@ import styled, { keyframes } from 'styled-components';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import * as THREE from 'three';
-import heroMapBackground from '../../assets/images/home/hero-map-background.png';
+import heroMapBackground from '../../assets/images/home/hero-map-background.webp';
 import { BIOMES, BIOME_ORDER } from './BlogPlanet/biomeConfig';
 import Scene from './Scene';
 import ErrorBoundary from '../ErrorBoundary';

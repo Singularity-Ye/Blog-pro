@@ -12,15 +12,15 @@ import CurvedLoop from '../components/Animations/CurvedLoop';
 // 导入名片正面与水色玻璃名片背景
 import cardWateryImage from '../assets/images/contact/card_watery.jpg';
 import cardBackImage from '../assets/images/contact/cardback_watery.jpg';
-import avatarImage from '../assets/images/github.png';
+import avatarImage from '../assets/images/github.webp';
 
 // 导入生成的石灯笼、灯荷、荷叶与大背景分段图片
-import stoneLanternImg from '../assets/images/contact/stone_lantern.png';
-import glowingLotusImg from '../assets/images/contact/glowing_lotus.png';
-import lilyPadImg from '../assets/images/contact/lily_pad.png';
-import section01Img from '../assets/images/contact/section-01.png';
-import section02Img from '../assets/images/contact/section-02.png';
-import section03Img from '../assets/images/contact/section-03.png';
+import stoneLanternImg from '../assets/images/contact/stone_lantern.webp';
+import glowingLotusImg from '../assets/images/contact/glowing_lotus.webp';
+import lilyPadImg from '../assets/images/contact/lily_pad.webp';
+import section01Img from '../assets/images/contact/section-01.webp';
+import section02Img from '../assets/images/contact/section-02.webp';
+import section03Img from '../assets/images/contact/section-03.webp';
 
 const Lanyard = React.lazy(() => import('../components/Lanyard/Lanyard'));
 

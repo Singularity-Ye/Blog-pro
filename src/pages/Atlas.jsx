@@ -8,8 +8,8 @@ import {
   getGraphStats,
   normalizeGraph,
 } from '../utils/graphFilters';
-import atlasArchiveBgLight from '../assets/images/atlas/Celestial-Sands-Field-Light.png';
-import atlasArchiveBgDark from '../assets/images/atlas/Celestial-Sands-Field-Dark.png';
+import atlasArchiveBgLight from '../assets/images/atlas/Celestial-Sands-Field-Light.webp';
+import atlasArchiveBgDark from '../assets/images/atlas/Celestial-Sands-Field-Dark.webp';
 import MouseWakeRipple from '../components/MouseEffects/MouseWakeRipple';
 import { toNoteHref } from '../utils/notePaths';
 

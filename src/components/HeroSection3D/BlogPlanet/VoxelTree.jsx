@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
-import leafCanopyUrl from '../../../assets/textures/biomes/leaf_canopy_albedo.png';
+import leafCanopyUrl from '../../../assets/textures/biomes/leaf_canopy_albedo.webp';
 import SafeTextureLoader from './SafeTextureLoader';
 
 function LeafMaterial({ active, color }) {

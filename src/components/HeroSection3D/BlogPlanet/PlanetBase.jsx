@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { useFrame, useLoader } from '@react-three/fiber';
 import * as THREE from 'three';
-import oceanAlbedoUrl from '../../../assets/textures/ocean/ocean_albedo.png';
-import oceanFoamUrl from '../../../assets/textures/ocean/ocean_foam_mask.png';
-import oceanNoiseUrl from '../../../assets/textures/ocean/ocean_noise.png';
+import oceanAlbedoUrl from '../../../assets/textures/ocean/ocean_albedo.webp';
+import oceanFoamUrl from '../../../assets/textures/ocean/ocean_foam_mask.webp';
+import oceanNoiseUrl from '../../../assets/textures/ocean/ocean_noise.webp';
 import { CONTINENT_PATCHES } from './planetData';
 import { normalFromLatLon } from './sphereUtils';
 import SafeTextureLoader from './SafeTextureLoader';
